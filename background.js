@@ -13,11 +13,13 @@ import { applyLevel, buildRules, buildScripts, effective, LEVEL_NAMES, wouldBloc
 import { initI18n, t, uiLocale } from './lib/i18n.js';
 import { makeFormatter } from './lib/format.js';
 import { planRuleUpdate, planScriptUpdate } from './lib/apply.js';
+import { listen, managedValue, notify, onAndroid, openSip, privateTabs, quietly, setBadge } from './lib/compat.js';
 
 const api = globalThis.browser ?? globalThis.chrome;
 // Firefox reports exact sizes and the frame a request belongs to; Chrome needs content.js.
 const IS_FIREFOX = typeof globalThis.browser?.runtime?.getBrowserInfo === 'function';
 const FLUSH_MS = 20000;
+const ANDROID_FLUSH_MS = 5000;   // Android may stop the browser without warning: keep less unwritten
 const MIN_SAMPLES = 30;     // blocked requests get an estimated size once a kind has this many samples
 const MAX_SAMPLES = 10000;  // then the running sums are halved, so the average follows recent pages
 const SAVER_KEYS = ['saver', 'autoplay', 'trackers', 'images', 'fonts', 'saveData', 'youtube', 'sites'];
@@ -38,6 +40,9 @@ let held = null;            // while stored days are being replaced: requests to
 let lastSummary = '';
 let lastBadge = '';
 let debugCounts = null;
+let flushMs = FLUSH_MS;
+onAndroid(api).then(android => { if (android) flushMs = ANDROID_FLUSH_MS; });
+const privacy = privateTabs(api);   // Android: which requests came from private tabs
 const tabSite = new Map();  // Chrome: tabId -> the site open in it
 const unsized = new Map();  // Chrome: url -> where to add its body size once the page reports it
 
@@ -198,9 +203,11 @@ function redirected(d) {
   if (bytes) add(siteOf(d, fallbackSite(d)), bytes);
 }
 
-api.webRequest.onCompleted.addListener(d => { ready.then(() => completed(d)); }, { urls: ['<all_urls>'] }, ['responseHeaders']);
-api.webRequest.onErrorOccurred.addListener(d => { ready.then(() => failed(d)); }, { urls: ['<all_urls>'] });
-api.webRequest.onBeforeRedirect.addListener(d => { ready.then(() => redirected(d)); }, { urls: ['<all_urls>'] }, ['responseHeaders']);
+// Firefox for Android doesn't say which requests are private; privacy.mark asks their tab.
+api.webRequest.onCompleted.addListener(d => { ready.then(() => privacy.mark(d)).then(completed); }, { urls: ['<all_urls>'] }, ['responseHeaders']);
+api.webRequest.onErrorOccurred.addListener(d => { ready.then(() => privacy.mark(d)).then(failed); }, { urls: ['<all_urls>'] });
+api.webRequest.onBeforeRedirect.addListener(d => { ready.then(() => privacy.mark(d)).then(redirected); }, { urls: ['<all_urls>'] }, ['responseHeaders']);
+listen(api.tabs?.onRemoved, tabId => privacy.forget(tabId));
 
 if (!IS_FIREFOX) {
   api.webRequest.onBeforeRequest.addListener(d => {
@@ -234,7 +241,7 @@ function fillSizes(entries) {
 // ----- Writing and publishing -----------------------------------------------------------------
 
 function scheduleFlush() {
-  if (!flushTimer) flushTimer = setTimeout(() => flush(), FLUSH_MS);
+  if (!flushTimer) flushTimer = setTimeout(() => flush(), flushMs);
 }
 
 function flush() {
@@ -270,7 +277,7 @@ async function flushNow() {
   showBadge(summary, state.todayCounted);
   if (notice.notification) {
     const { id, title, message } = notice.notification;
-    api.notifications.create(id, { type: 'basic', iconUrl: 'icons/icon-128.png', title, message });
+    notify(api, id, { title, message, iconUrl: 'icons/icon-128.png' });
   }
 }
 
@@ -279,10 +286,7 @@ function showBadge(summary, todayCounted) {
   const key = JSON.stringify(badge);
   if (key === lastBadge) return;
   lastBadge = key;
-  api.action.setBadgeText({ text: badge.text });
-  api.action.setBadgeBackgroundColor({ color: badge.color });
-  api.action.setBadgeTextColor?.({ color: '#ffffff' });
-  api.action.setTitle({ title: badge.title });
+  setBadge(api, badge);   // on Android the button is a menu item: what it lacks is skipped
 }
 
 // Replaces stored data: the in-memory days are written first, `compute(stored)` gives what to
@@ -406,18 +410,15 @@ api.storage.onChanged.addListener((changes, area) => {
 
 // ----- Messages from Sip's pages and content scripts ------------------------------------------
 
+// No managed storage (Firefox for Android, or no policy): not Astrelle.
 async function managedAstrelle() {
-  try {
-    return (await api.storage.managed.get('astrelle')).astrelle === true;
-  } catch {
-    return false;   // no managed storage: not Astrelle
-  }
+  return (await managedValue(api, 'astrelle')) === true;
 }
 
 async function makeView({ tabUrl, tabIncognito } = {}) {
   const [privateAllowed, hostAccess, managed] = await Promise.all([
-    api.extension.isAllowedIncognitoAccess(),
-    api.permissions.contains({ origins: ['<all_urls>'] }),
+    quietly(() => api.extension.isAllowedIncognitoAccess()).then(allowed => allowed === true),
+    quietly(() => api.permissions.contains({ origins: ['<all_urls>'] })).then(granted => granted !== false),
     managedAstrelle(),
   ]);
   return buildView({
@@ -542,15 +543,12 @@ api.runtime.onInstalled.addListener(({ reason }) => {
       await new Promise(resolve => setTimeout(resolve, 250));
     }
     if (hostMark === 'astrelle' || settings.firstRunDone) return;
-    api.tabs.create({ url: api.runtime.getURL('options.html?first=1') });
+    quietly(() => api.tabs.create({ url: api.runtime.getURL('options.html?first=1') }));
   });
 });
 
 api.runtime.onStartup?.addListener(() => { ready.then(() => reconcile()); });
 
-// Clicking a warning opens Sip: the popup, or its settings where the browser won't open a popup.
-api.notifications.onClicked.addListener(() => {
-  const options = () => api.runtime.openOptionsPage();
-  if (api.action.openPopup) api.action.openPopup().catch(options);
-  else options();
-});
+// Clicking a warning opens Sip: the popup, or its settings where the browser won't open a popup
+// (Firefox for Android before 149). Where there are no notifications, there's nothing to click.
+listen(api.notifications?.onClicked, () => { openSip(api); });
