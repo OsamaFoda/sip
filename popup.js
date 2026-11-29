@@ -5,7 +5,7 @@ import { MSG } from './lib/messages.js';
 import { plural, t } from './lib/i18n.js';
 import { formatCount, formatDate } from './lib/format.js';
 import { localize } from './ui/i18n-dom.js';
-import { $, $$, budget, drawMeter, el, fill, formatter, PACE_CLASS, radioKeys, send, setRadio, setSwitch, siteLabel, size, tile } from './ui/components.js';
+import { $, $$, budget, drawMeter, el, fill, formatter, PACE_CLASS, PHONE, radioKeys, send, setRadio, setSwitch, siteLabel, size, tile } from './ui/components.js';
 
 const api = globalThis.browser ?? globalThis.chrome;
 const MAX_HEIGHT = 520;
@@ -158,7 +158,10 @@ function render() {
 }
 
 // Firefox cuts popups off at 600 px; Sip keeps to 520 by showing fewer sites, then fewer hints.
+// Firefox for Android opens the popup as a page of its own, as wide as the phone, which scrolls:
+// nothing is cut there.
 function fit() {
+  if (PHONE) return;
   const list = $('#site-list');
   const tall = () => document.body.scrollHeight > MAX_HEIGHT;
   const keep = view.site?.isYoutube ? 2 : 3;

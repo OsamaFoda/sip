@@ -1,8 +1,14 @@
 // Small pieces the popup, settings and first run share. Pure DOM, no framework.
 import { formatBudget, formatBytes, makeFormatter } from '../lib/format.js';
 import { t, uiLocale } from '../lib/i18n.js';
+import { androidAgent } from '../lib/compat.js';
 
 const api = globalThis.browser ?? globalThis.chrome;
+
+// On Firefox for Android Sip's pages are made for touch: the popup fills the phone's screen and
+// every control is at least 44 px to tap (style.css, html[data-phone]). Set before first paint.
+export const PHONE = androidAgent(globalThis.navigator?.userAgent);
+if (PHONE && globalThis.document) document.documentElement.dataset.phone = '';
 
 export const $ = (selector, root = document) => root.querySelector(selector);
 export const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];

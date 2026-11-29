@@ -483,3 +483,52 @@ input:disabled, button:disabled { opacity: 0.45; cursor: not-allowed; }
   .levels, .acc { grid-template-columns: 1fr; }
   .row { flex-wrap: wrap; }
 }
+
+/* ----- Narrow windows: long lines wrap instead of pushing the page sideways. ----- */
+@media (max-width: 480px) {
+  .levels, .acc { grid-template-columns: minmax(0, 1fr); }
+  .acc li { flex-wrap: wrap; }
+  .sitelist .h { min-width: 0; }
+  .slider input { width: auto; flex: 1; min-width: 0; }
+}
+
+/* ----- Firefox for Android (html[data-phone], set by ui/components.js). ----- */
+/* The popup opens as a page of its own there, as wide as the phone, and scrolls. */
+html[data-phone] body.popup { width: auto; max-width: 560px; max-height: none; overflow: visible; margin-inline: auto; }
+html[data-phone] .top { flex-wrap: wrap; row-gap: 8px; }
+html[data-phone] .level-box { flex: 1 1 240px; justify-content: flex-end; }   /* its own line on a small phone */
+html[data-phone] .level-box .seg { display: flex; flex: 1 1 auto; }
+html[data-phone] .level-box .seg button { flex: 1 1 auto; }
+html[data-phone] :is(.tip, .hint, .site-actions, .sites-head) { flex-wrap: wrap; row-gap: 6px; }
+html[data-phone] .private-hint { white-space: normal; }   /* room to wrap: the link stays in view */
+
+/* Touch: everything that can be tapped is at least 44 x 44 px. */
+html[data-phone] :is(.btn, .btn.small, .seg button, .chip, .link, nav.toc a, .savers summary) { min-height: 44px; }
+html[data-phone] :is(.btn, .seg button, .chip) { min-width: 44px; }
+html[data-phone] :is(.btn, .chip, nav.toc a) { display: inline-flex; align-items: center; justify-content: center; }
+html[data-phone] .link { display: inline-flex; align-items: center; min-width: 44px; padding-inline: 4px; }
+html[data-phone] .seg { flex-wrap: wrap; }
+html[data-phone] :is(.seg.q, .seg.qq, .seg.wide) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+html[data-phone] .x { width: 44px; height: 44px; }
+html[data-phone] .input { min-height: 44px; }
+html[data-phone] .input input { align-self: stretch; }
+html[data-phone] .slider { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
+html[data-phone] .slider input { min-height: 44px; }
+/* The switch keeps its look; a clear border around it makes the tap area 44 px tall. */
+html[data-phone] .switch {
+  width: 64px;
+  height: 44px;
+  border: 6px solid transparent;
+  border-radius: 22px;
+  background-clip: padding-box;
+  box-shadow: inset 0 0 0 1px var(--sip-line);
+}
+html[data-phone] .switch::after { top: 2px; inset-inline-start: 2px; width: 28px; height: 28px; }
+html[data-phone] .switch[aria-checked="true"] { box-shadow: none; }
+html[data-phone] .switch[aria-checked="true"]::after { inset-inline-start: 22px; }
+html[data-phone] .foot-note a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 480px) {
+  form.add { flex-wrap: wrap; }
+  form.add .input.wide { flex: 1 1 100%; }
+}
+html[data-phone] select { min-height: 44px; }
