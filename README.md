@@ -1,8 +1,8 @@
 # Sip — Data Saver
 
 Sip is a browser add-on for people on capped data plans. It counts the data this browser uses,
-site by site, warns you before you run out, and saves data where it can. It's built for Firefox
-(and Astrelle, which bundles it). Everything stays on your device.
+site by site, warns you before you run out, and saves data where it can. It's built for Firefox,
+on computers and on Android phones (and Astrelle, which bundles it). Everything stays on your device.
 
 ## What it does
 
@@ -38,7 +38,7 @@ stopped halfway. Each gap below makes Sip read **low**, never high:
 | Redirect hops | Firefox reports no sizes for them, so Sip counts their headers only. |
 
 On Chrome, sizes come from response headers and the page's timing data instead, which misses
-more; Sip 1.0 is built and tested for Firefox.
+more; Sip is built and tested for Firefox.
 
 Your carrier's counter is the official one. Check it now and then, and enter it under Your plan.
 
@@ -52,6 +52,25 @@ alongside Sip; they work well together.
 
 - **Firefox:** from addons.mozilla.org (once it's listed), or, to try this checkout,
   `about:debugging` → This Firefox → Load Temporary Add-on → `manifest.json`.
+- **Firefox for Android** (142 or later): from addons.mozilla.org, in Firefox on the phone. Sip's
+  button is in Firefox's menu under Extensions; its popup opens as a page of its own.
+
+## On Android
+
+Sip does the same on Firefox for Android, with what the phone allows (`lib/compat.js` keeps the
+differences in one place):
+
+- Mobile sites get the savers too. The YouTube limit and the autoplay saver work on
+  m.youtube.com, Shorts included.
+- The popup fills the screen and scrolls; settings and first run fit phones from 320 px wide,
+  and everything is at least 44 px to tap.
+- Clicking a warning opens Sip's settings (before Firefox 149 Android won't open the popup from
+  a notification). Private tabs are still counted with no site names: Android doesn't mark
+  private requests, so Sip asks their tab.
+- Sip writes what it counted every 5 seconds instead of 20, since Android can close the browser
+  without warning.
+
+The end-to-end case `case_ui_phone.py` checks the pages as Firefox for Android at 320 to 480 px.
 - **Astrelle** bundles Sip and turns it on from its welcome screen.
 
 ## Development
@@ -71,7 +90,7 @@ internet.
 |---|---|
 | `manifest.json` | The add-on's manifest (MV3) |
 | `background.js` | Metering, storage, rules and scripts, the summary, badge and warnings |
-| `lib/` | Pure modules (settings, store, meter, period, budget, savers, trackers, summary, view, format, i18n, migrate) |
+| `lib/` | Pure modules (settings, store, meter, period, budget, savers, trackers, summary, view, format, i18n, migrate, and compat: what differs on Android) |
 | `autoplay.js`, `autoplay-main.js` | The autoplay saver, in Sip's world and the page's |
 | `youtube-quality.js`, `youtube-player.js`, `youtube/` | The YouTube quality limit |
 | `content.js` | Chrome only: sizes from the page's timing data |
@@ -81,14 +100,16 @@ internet.
 | `locales/` | Strings by language and part; `_locales/` is generated from them |
 | `tests/` | Unit tests |
 | `tools/e2e/` | End-to-end cases |
-| `store/` | Store listing, permissions, screenshots and the Arabic review sheet |
+| `store/` | Store listing, release notes, permissions, screenshots and the Arabic review sheet |
 | `PRIVACY.md`, `LICENSE` | Privacy statement; the MPL-2.0 |
 
 ## Releasing
 
 1. `python3 tools/release_check.py` passes.
 2. Upload `dist/sip.xpi` to addons.mozilla.org as a listed add-on, with the texts in
-   `store/` and the screenshots in `store/screenshots/`. Review can take days to weeks; don't
+   `store/` and the screenshots in `store/screenshots/` (a new version:
+   `python3 tools/amo_submit.py --version`, which sends the notes in `store/release-notes.md` and
+   marks the version for both Firefox and Firefox for Android). Review can take days to weeks; don't
    upload another version while one is waiting.
 3. Once AMO signs it, copy the signed file into Astrelle as
    `ui/extensions/sip@osamafoda.github.io.xpi` (same version) and commit there.

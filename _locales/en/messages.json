@@ -296,7 +296,7 @@
     "description": "Every N days"
   },
   "opt_footer": {
-    "message": "Sip 1.0 · Free software under the MPL-2.0",
+    "message": "Sip 1.1 · Free software under the MPL-2.0",
     "description": "Footer"
   },
   "opt_from": {

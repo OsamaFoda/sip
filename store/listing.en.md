@@ -41,7 +41,7 @@ Every saver and what it may break
 Nothing leaves your device
 Sip makes no network requests of its own and collects nothing. Your history stays in your browser for two months, and you can delete it any time.
 
-In English and Arabic, light and dark.
+On Firefox for computers and for Android phones. In English and Arabic, light and dark.
 
 **Support:** https://github.com/OsamaFoda/sip/issues
 **Support email:** <developer: fill in>

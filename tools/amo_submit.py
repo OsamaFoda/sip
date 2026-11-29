@@ -3,7 +3,11 @@ store/, using the API keys in ~/.config/astrelle/amo.env (AMO_API_KEY, AMO_API_S
 printed). Only the standard library is used.
 
     python3 tools/amo_submit.py            first submission: upload, create the listing, screenshots
-    python3 tools/amo_submit.py --version  a new version of the existing add-on
+    python3 tools/amo_submit.py --version  a new version of the existing add-on, with its release
+                                           notes from store/release-notes.md
+
+Every version is marked compatible with Firefox and Firefox for Android, from the manifest's
+strict_min_version for each (AMO API v5 "compatibility").
 
 Run tools/release_check.py first. The result goes to store/amo-submission.json.
 """
@@ -91,6 +95,25 @@ def listing(lang):
     return summary, "\n".join(out)
 
 
+def compatibility():
+    """The apps this version runs on, from the manifest: Firefox, and Firefox for Android."""
+    settings = json.load(open(os.path.join(ROOT, "manifest.json")))["browser_specific_settings"]
+    apps = {"firefox": settings["gecko"]["strict_min_version"]}
+    if "gecko_android" in settings:
+        apps["android"] = settings["gecko_android"]["strict_min_version"]
+    return {app: {"min": minimum} for app, minimum in apps.items()}
+
+
+def release_notes(version):
+    """The English notes for this version in store/release-notes.md, or None."""
+    text = open(os.path.join(ROOT, "store", "release-notes.md"), encoding="utf-8").read()
+    section = re.search(rf"^## {re.escape(version)}\n(.*?)(?=^## |\Z)", text, flags=re.M | re.S)
+    if not section:
+        return None
+    english = section.group(1).split("**English:**", 1)[-1].split("\n**", 1)[0].strip()
+    return english.replace("\n- ", "\n• ") or None
+
+
 def wait_for(upload):
     for _ in range(90):
         if upload.get("processed"):
@@ -114,7 +137,11 @@ def main():
         sys.exit("Stopped: AMO's validator rejected the upload.")
 
     if "--version" in sys.argv:
-        result = call("POST", f"/addons/addon/{ADDON_ID}/versions/", data={"upload": upload["uuid"], "license": "MPL-2.0"})
+        data = {"upload": upload["uuid"], "license": "MPL-2.0", "compatibility": compatibility()}
+        notes = release_notes(version)
+        if notes:
+            data["release_notes"] = {"en-US": notes}
+        result = call("POST", f"/addons/addon/{ADDON_ID}/versions/", data=data)
     else:
         en = listing("en")
         result = call("POST", "/addons/addon/", data={
@@ -126,7 +153,7 @@ def main():
             "description": {"en-US": en[1]},
             "homepage": {"en-US": "https://github.com/OsamaFoda/sip"},
             "support_url": {"en-US": "https://github.com/OsamaFoda/sip/issues"},
-            "version": {"upload": upload["uuid"], "license": "MPL-2.0"},
+            "version": {"upload": upload["uuid"], "license": "MPL-2.0", "compatibility": compatibility()},
         })
         for shot in sorted(glob.glob(os.path.join(ROOT, "store", "screenshots", "*.png"))):
             call("POST", f"/addons/addon/{ADDON_ID}/previews/", files={"image": shot})
