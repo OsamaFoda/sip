@@ -1,0 +1,194 @@
+{
+  "level_off": {
+    "message": "Desligado",
+    "description": "Saving level: saving paused"
+  },
+  "level_light": {
+    "message": "Leve",
+    "description": "Saving level"
+  },
+  "level_balanced": {
+    "message": "Equilibrado",
+    "description": "Saving level (the default)"
+  },
+  "level_max": {
+    "message": "Máx",
+    "description": "Saving level"
+  },
+  "level_custom": {
+    "message": "Personalizado",
+    "description": "Your own mix of savers, not one of the levels"
+  },
+  "level_default": {
+    "message": "Padrão",
+    "description": "Marks the default level"
+  },
+  "level_off_desc": {
+    "message": "A economia está pausada. Seu limite do YouTube continua valendo.",
+    "description": "What Off does"
+  },
+  "level_light_desc": {
+    "message": "Bloqueia rastreadores pesados. As páginas aparecem e funcionam como sempre.",
+    "description": "What Light does"
+  },
+  "level_balanced_desc": {
+    "message": "Também impede que vídeos toquem e baixem sozinhos.",
+    "description": "What Balanced does"
+  },
+  "level_max_desc": {
+    "message": "Também bloqueia imagens. As páginas ficam com cara de inacabadas; reative as imagens num site de que você precisa.",
+    "description": "What Max does"
+  },
+  "level_custom_desc": {
+    "message": "Sua própria combinação de recursos de economia.",
+    "description": "What Custom means"
+  },
+  "saver_autoplay_name": {
+    "message": "Parar a reprodução automática",
+    "description": "Saver name"
+  },
+  "saver_autoplay_saves": {
+    "message": "Vídeos e sons não tocam nem baixam até você apertar o play.",
+    "description": "What the autoplay saver saves"
+  },
+  "saver_autoplay_breaks": {
+    "message": "Alguns players precisam de um segundo clique. Vídeos do YouTube que você abre tocam normalmente.",
+    "description": "What the autoplay saver may break"
+  },
+  "saver_trackers_name": {
+    "message": "Bloquear rastreadores pesados",
+    "description": "Saver name"
+  },
+  "saver_trackers_saves": {
+    "message": "Anúncios e scripts de rastreamento que carregam página após página.",
+    "description": "What the trackers saver saves"
+  },
+  "saver_trackers_breaks": {
+    "message": "Quase nunca quebra nada, mas botões \"Entrar com o Facebook\" podem não funcionar. Para bloquear muito mais, use o uBlock Origin.",
+    "description": "What the trackers saver may break"
+  },
+  "saver_images_name": {
+    "message": "Bloquear imagens",
+    "description": "Saver name"
+  },
+  "saver_images_saves": {
+    "message": "Fotos e imagens, muitas vezes a maior parte de uma página.",
+    "description": "What the images saver saves"
+  },
+  "saver_images_breaks": {
+    "message": "As páginas ficam com cara de inacabadas. Reative as imagens de um site com uma regra de site.",
+    "description": "What the images saver may break"
+  },
+  "saver_fonts_name": {
+    "message": "Bloquear fontes da web",
+    "description": "Saver name"
+  },
+  "saver_fonts_saves": {
+    "message": "Arquivos de fonte que um site baixa na sua primeira visita.",
+    "description": "What the fonts saver saves"
+  },
+  "saver_fonts_breaks": {
+    "message": "Ícones podem virar palavras como \"menu\", e o texto usa as fontes do seu sistema.",
+    "description": "What the fonts saver may break"
+  },
+  "saver_saveData_name": {
+    "message": "Pedir páginas mais leves aos sites (Save-Data)",
+    "description": "Saver name"
+  },
+  "saver_saveData_saves": {
+    "message": "Sites que respeitam isso enviam imagens e vídeos menores.",
+    "description": "What Save-Data saves"
+  },
+  "saver_saveData_breaks": {
+    "message": "Poucos sites respeitam, e seu navegador fica um pouco mais fácil de distinguir dos outros.",
+    "description": "Save-Data's drawback (fingerprinting)"
+  },
+  "yt_choice_240": {
+    "message": "240p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_360": {
+    "message": "360p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_480": {
+    "message": "480p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_720": {
+    "message": "720p (HD)",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_1080": {
+    "message": "1080p (Full HD)",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_0": {
+    "message": "Sem limite",
+    "description": "YouTube quality choice"
+  },
+  "yt_cost_240": {
+    "message": "≈ 0,2 GB por hora",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_360": {
+    "message": "≈ 0,3–0,4 GB por hora",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_480": {
+    "message": "≈ 0,5–0,7 GB por hora",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_720": {
+    "message": "≈ 1–1,5 GB por hora",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_1080": {
+    "message": "≈ 1,5–3,3 GB por hora",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_0": {
+    "message": "até 3 GB por hora ou mais",
+    "description": "What an hour of YouTube costs with no limit"
+  },
+  "yt_title": {
+    "message": "Qualidade do YouTube",
+    "description": "Heading"
+  },
+  "yt_your_choice": {
+    "message": "Sua escolha",
+    "description": "Marks the person's YouTube choice"
+  },
+  "yt_applied_now": {
+    "message": "Aplicado agora",
+    "description": "After lowering the limit: the playing video changes now"
+  },
+  "yt_from_next": {
+    "message": "A partir do próximo vídeo",
+    "description": "After raising the limit: it applies from the next video"
+  },
+  "yt_levels_note": {
+    "message": "Os níveis de economia nunca mudam sua qualidade do YouTube.",
+    "description": "Note under the YouTube choices"
+  },
+  "level_everything_light": {
+    "message": "Tudo do Leve",
+    "description": "Max/Balanced card: includes the level below"
+  },
+  "level_everything_balanced": {
+    "message": "Tudo do Equilibrado",
+    "description": "Max card: includes Balanced"
+  },
+  "level_light_breaks": {
+    "message": "Quase nada; \"Entrar com o Facebook\" em outros sites",
+    "description": "What Light may break"
+  },
+  "level_balanced_breaks": {
+    "message": "Alguns players precisam de um segundo clique",
+    "description": "What Balanced may break"
+  },
+  "level_max_breaks": {
+    "message": "Páginas sem imagens; mostre de novo site por site",
+    "description": "What Max may break"
+  }
+}
