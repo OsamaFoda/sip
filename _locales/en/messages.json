@@ -47,6 +47,10 @@
     "message": "Sip's button is in the toolbar: click it to see what's left.",
     "description": "Note"
   },
+  "first_button_android": {
+    "message": "Sip is in Firefox's menu, under Extensions: tap it to see what's left.",
+    "description": "Note, on Firefox for Android"
+  },
   "first_done": {
     "message": "Done",
     "description": "Button"
@@ -430,6 +434,10 @@
   "opt_private_off": {
     "message": "Not counted. To count them, open Add-ons and themes, choose Sip and allow it in private windows.",
     "description": "Private windows not allowed"
+  },
+  "opt_private_off_android": {
+    "message": "Not counted. To count them, open Firefox's menu, then Extensions, choose Sip and allow it in private browsing.",
+    "description": "Private tabs not allowed, on Firefox for Android"
   },
   "opt_private_on": {
     "message": "Counted, as one total with no site names.",

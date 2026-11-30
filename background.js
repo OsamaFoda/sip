@@ -207,7 +207,6 @@ function redirected(d) {
 api.webRequest.onCompleted.addListener(d => { ready.then(() => privacy.mark(d)).then(completed); }, { urls: ['<all_urls>'] }, ['responseHeaders']);
 api.webRequest.onErrorOccurred.addListener(d => { ready.then(() => privacy.mark(d)).then(failed); }, { urls: ['<all_urls>'] });
 api.webRequest.onBeforeRedirect.addListener(d => { ready.then(() => privacy.mark(d)).then(redirected); }, { urls: ['<all_urls>'] }, ['responseHeaders']);
-listen(api.tabs?.onRemoved, tabId => privacy.forget(tabId));
 
 if (!IS_FIREFOX) {
   api.webRequest.onBeforeRequest.addListener(d => {

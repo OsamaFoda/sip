@@ -455,6 +455,10 @@
     "message": "لا تُحسب. لحسابها افتح صفحة الإضافات والسمات، واختر سِب، واسمح له بالعمل في النوافذ الخاصة.",
     "description": "Private windows not allowed"
   },
+  "opt_private_off_android": {
+    "message": "لا تُحسب. لحسابها افتح قائمة فايرفوكس، ثم الإضافات، واختر سِب، واسمح له بالعمل في التصفح الخاص.",
+    "description": "Private tabs not allowed, on Firefox for Android"
+  },
   "opt_lang_auto": {
     "message": "تلقائي",
     "description": "Language: follow the browser"
@@ -566,6 +570,10 @@
   "first_button": {
     "message": "زر سِب في شريط الأدوات: انقر عليه لترى ما تبقّى.",
     "description": "Note"
+  },
+  "first_button_android": {
+    "message": "سِب في قائمة فايرفوكس، تحت الإضافات: اضغط عليه لترى ما تبقّى.",
+    "description": "Note, on Firefox for Android"
   },
   "first_only_browser": {
     "message": "يرى سِب هذا المتصفح فقط. هاتفك والتطبيقات الأخرى تستهلك أيضًا.",

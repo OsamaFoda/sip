@@ -8,7 +8,7 @@ import { applyLevel } from './lib/savers.js';
 import { normalizeHost, YOUTUBE_CHOICES } from './lib/settings.js';
 import { dayKey } from './lib/store.js';
 import { localize } from './ui/i18n-dom.js';
-import { $, $$, budget, el, fill, formatter, radioKeys, send, setRadio, setSwitch, size } from './ui/components.js';
+import { $, $$, budget, el, fill, formatter, PHONE, radioKeys, send, setRadio, setSwitch, size } from './ui/components.js';
 
 const api = globalThis.browser ?? globalThis.chrome;
 const SAVERS = ['autoplay', 'trackers', 'images', 'fonts', 'saveData'];
@@ -178,7 +178,7 @@ function renderCounting() {
   $('#sample-body').textContent = summary.topSite
     ? t('notif_level_body', [isolate(size(left)), days, isolate(summary.topSite.host), isolate(size(summary.topSite.bytes))])
     : t('notif_level_body_plain', [isolate(size(left)), days]);
-  $('#private-status').textContent = t(view.privateAllowed ? 'opt_private_on' : 'opt_private_off');
+  $('#private-status').textContent = t(view.privateAllowed ? 'opt_private_on' : PHONE ? 'opt_private_off_android' : 'opt_private_off');
   setRadio($('#lang'), 'lang', settings.lang);
 }
 
@@ -315,6 +315,8 @@ function wire() {
 }
 
 async function start() {
+  // Firefox for Android has no toolbar and no Add-ons page: Sip is under Extensions in its menu.
+  if (PHONE) for (const node of $$('[data-i18n="first_button"]')) node.dataset.i18n = 'first_button_android';
   await localize();
   wire();
   wireFirst();

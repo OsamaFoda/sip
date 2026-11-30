@@ -103,6 +103,17 @@ test('mobile YouTube: the player is found by its class where there is no #movie_
   assert.equal(none.page.MediaSource.isTypeSupported('video/webm; width=3840; height=2160; framerate=60'), true);
 });
 
+test('Android has its own words where desktop ones would mislead', () => {
+  for (const lang of ['en', 'ar']) {
+    const messages = JSON.parse(readFileSync(new URL(`../_locales/${lang}/messages.json`, import.meta.url), 'utf8'));
+    for (const key of ['first_button_android', 'opt_private_off_android']) assert.ok(messages[key]?.message, `${lang}: ${key}`);
+    assert.doesNotMatch(messages.first_button_android.message, /toolbar|شريط الأدوات/);
+  }
+  const options = readFileSync(new URL('../options.js', import.meta.url), 'utf8');
+  assert.match(options, /PHONE \? 'opt_private_off_android'/);
+  assert.match(options, /'first_button_android'/);
+});
+
 test('Sip knows when it runs on Android', async () => {
   assert.ok(androidAgent('Mozilla/5.0 (Android 14; Mobile; rv:142.0) Gecko/142.0 Firefox/142.0'));
   assert.ok(!androidAgent('Mozilla/5.0 (X11; Linux x86_64; rv:140.0) Gecko/20100101 Firefox/140.0'));
@@ -164,6 +175,13 @@ test('Android: requests from a private tab are counted with no site name', async
   // Desktop says so itself; requests without a tab, or a tab that's gone, pass unchanged.
   assert.equal(siteOf(await privacy.mark({ ...page, incognito: false, tabId: 7 })), 'secret.example');
   assert.equal(siteOf(await privacy.mark({ ...page, tabId: -1 })), 'secret.example');
+  const closed = [];
+  const listening = privateTabs({ tabs: { get: async id => ({ id, incognito: true }), onRemoved: { addListener: fn => closed.push(fn) } } });
+  await listening.mark(page);
+  await listening.mark({ ...page, tabId: 8 });
+  assert.equal(closed.length, 1, 'closed tabs are listened for once, after the first question');
+  closed[0](7);
+  assert.equal(listening.size, 1, 'a closed tab is forgotten');
   const gone = privateTabs({ tabs: { get: async () => { throw new Error('no tab'); } } });
   assert.equal(siteOf(await gone.mark(page)), 'secret.example');
   assert.equal(gone.size, 0, 'a tab that could not be found is asked again later');

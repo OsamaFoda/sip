@@ -47,6 +47,10 @@
     "message": "زر سِب في شريط الأدوات: انقر عليه لترى ما تبقّى.",
     "description": "Note"
   },
+  "first_button_android": {
+    "message": "سِب في قائمة فايرفوكس، تحت الإضافات: اضغط عليه لترى ما تبقّى.",
+    "description": "Note, on Firefox for Android"
+  },
   "first_done": {
     "message": "تم",
     "description": "Button"
@@ -430,6 +434,10 @@
   "opt_private_off": {
     "message": "لا تُحسب. لحسابها افتح صفحة الإضافات والسمات، واختر سِب، واسمح له بالعمل في النوافذ الخاصة.",
     "description": "Private windows not allowed"
+  },
+  "opt_private_off_android": {
+    "message": "لا تُحسب. لحسابها افتح قائمة فايرفوكس، ثم الإضافات، واختر سِب، واسمح له بالعمل في التصفح الخاص.",
+    "description": "Private tabs not allowed, on Firefox for Android"
   },
   "opt_private_on": {
     "message": "تُحسب كإجمالي واحد دون أسماء المواقع.",
