@@ -78,7 +78,8 @@ def main():
     licence = read("LICENSE")
     check(licence.startswith("Mozilla Public License Version 2.0") and "Exhibit B" in licence and len(licence) > 16_000,
           "LICENSE is the complete MPL-2.0")
-    for lang, label in (("en", "Summary"), ("ar", "الملخص")):
+    others = [(lang, "Summary") for lang in ("fr", "de", "es", "pt_BR", "it", "tr", "ru", "zh_CN", "ja")]
+    for lang, label in [("en", "Summary"), ("ar", "الملخص")] + others:
         text = read(f"store/listing.{lang}.md")
         summary = re.search(rf"\*\*{label}\*\*[^\n]*\n(.+)\n", text)
         check(bool(summary) and len(summary.group(1)) <= 250, f"store/listing.{lang}.md: the summary is 250 characters or fewer")
