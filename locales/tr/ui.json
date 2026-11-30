@@ -1,0 +1,602 @@
+{
+  "popup_level_label": {
+    "message": "Tasarruf seviyesi",
+    "description": "The level control's name"
+  },
+  "popup_period_label": {
+    "message": "Bu dönem",
+    "description": "The headline card's name"
+  },
+  "popup_meter_label": {
+    "message": "Bu dönem kullanılan veri",
+    "description": "The bar's name"
+  },
+  "popup_today": {
+    "message": "Bugün",
+    "description": "Today's line, and the top-sites switch"
+  },
+  "popup_this_period": {
+    "message": "Bu dönem",
+    "description": "Top sites over the billing period"
+  },
+  "popup_tip_max": {
+    "message": "Maks tasarrufla daha uzun dayandırın.",
+    "description": "Tip when the pace is too fast"
+  },
+  "popup_use_max": {
+    "message": "Maks'ı kullan",
+    "description": "Button: switch to the Max level"
+  },
+  "popup_over_carrier": {
+    "message": "Operatörünüz hızınızı düşürebilir.",
+    "description": "Shown when the budget is used up"
+  },
+  "popup_renewed_today": {
+    "message": "Bugün yenilendi",
+    "description": "Button: the plan renewed today"
+  },
+  "popup_confirm_again": {
+    "message": "Onaylamak için tekrar tıklayın",
+    "description": "A button asking for a second click"
+  },
+  "popup_set_budget": {
+    "message": "Aylık paketinizi girin",
+    "description": "Link when there is no budget"
+  },
+  "popup_hint_access": {
+    "message": "Sip bu tarayıcının trafiğini henüz göremiyor.",
+    "description": "Shown without site access"
+  },
+  "popup_grant": {
+    "message": "İzin ver",
+    "description": "Button: grant access to all sites"
+  },
+  "popup_hint_setup": {
+    "message": "Sip'e paketinizi anlatın, size zamanında haber versin.",
+    "description": "Shown until first run is done"
+  },
+  "popup_finish_setup": {
+    "message": "Kurulumu bitir",
+    "description": "Button: open the first-run setup"
+  },
+  "popup_site_label": {
+    "message": "Bu site",
+    "description": "The site card's name"
+  },
+  "popup_yt_title": {
+    "message": "Video kalitesi · sizin seçiminiz",
+    "description": "Heading of the YouTube switcher"
+  },
+  "popup_site_savers": {
+    "message": "Site tasarrufları",
+    "description": "Disclosure for a site's savers on YouTube"
+  },
+  "popup_saving_here": {
+    "message": "Bu sitede tasarruf",
+    "description": "The saver chips' group name"
+  },
+  "popup_chip_trackers": {
+    "message": "İzleyiciler",
+    "description": "Saver chip"
+  },
+  "popup_chip_autoplay": {
+    "message": "Otomatik oynatma",
+    "description": "Saver chip"
+  },
+  "popup_chip_images": {
+    "message": "Resimler",
+    "description": "Saver chip"
+  },
+  "popup_chip_fonts": {
+    "message": "Yazı tipleri",
+    "description": "Saver chip"
+  },
+  "popup_site_rule": {
+    "message": "Bu sitenin kendi kuralı var.",
+    "description": "Shown when a site rule applies"
+  },
+  "popup_reset_site": {
+    "message": "Varsayılana dön",
+    "description": "Button: remove this site's rule"
+  },
+  "popup_reload": {
+    "message": "Uygulamak için yenile",
+    "description": "Button: reload the tab after a change"
+  },
+  "popup_private_tab": {
+    "message": "Gizli pencere: site adı olmadan sayılır.",
+    "description": "On a private tab"
+  },
+  "popup_top_sites": {
+    "message": "En çok kullanan siteler",
+    "description": "Heading"
+  },
+  "popup_no_sites": {
+    "message": "Henüz bir şey kullanılmadı.",
+    "description": "Empty top-sites list"
+  },
+  "popup_hint_private": {
+    "message": "Gizli pencereler sayılmıyor.",
+    "description": "Shown when Sip can't run in private windows"
+  },
+  "popup_hint_private_how": {
+    "message": "Nasıl sayılır",
+    "description": "Link to how to allow private windows"
+  },
+  "popup_change": {
+    "message": "Değiştir",
+    "description": "Link to the YouTube setting"
+  },
+  "popup_settings": {
+    "message": "Ayarlar",
+    "description": "Button: open Sip's settings"
+  },
+  "popup_used_period": {
+    "message": "bu dönem kullanıldı",
+    "description": "After the headline figure, without a budget"
+  },
+  "popup_left_of": {
+    "message": "/ $1 kaldı",
+    "description": "After the figure left; $1 the budget"
+  },
+  "popup_over_of": {
+    "message": "fazla · paket $1",
+    "description": "After the figure over; $1 the budget"
+  },
+  "popup_used": {
+    "message": "$1 kullanıldı",
+    "description": "Under the bar; $1 used this period"
+  },
+  "popup_today_share": {
+    "message": "$1 · pay $2",
+    "description": "$1 used today, $2 today's share"
+  },
+  "popup_site_use": {
+    "message": "Bugün $1 · bu dönem $2",
+    "description": "This site's use"
+  },
+  "opt_title": {
+    "message": "Sip ayarları",
+    "description": "Page title"
+  },
+  "opt_subtitle": {
+    "message": "Yalnızca bu tarayıcı için. Telefonunuz ve diğer uygulamalar da veri kullanır.",
+    "description": "Under the title"
+  },
+  "opt_saves_as_you_go": {
+    "message": "Değişiklikler anında kaydedilir",
+    "description": "Note in the header"
+  },
+  "opt_sections": {
+    "message": "Bölümler",
+    "description": "The section list's name"
+  },
+  "opt_plan": {
+    "message": "Paketiniz",
+    "description": "Section"
+  },
+  "opt_level": {
+    "message": "Tasarruf seviyesi",
+    "description": "Section"
+  },
+  "opt_savers": {
+    "message": "Tasarruf özellikleri",
+    "description": "Section"
+  },
+  "opt_sites": {
+    "message": "Site kuralları",
+    "description": "Section"
+  },
+  "opt_counting": {
+    "message": "Sayım",
+    "description": "Section"
+  },
+  "opt_notify": {
+    "message": "Bildirimler",
+    "description": "Section"
+  },
+  "opt_private": {
+    "message": "Gizli pencereler",
+    "description": "Section"
+  },
+  "opt_language": {
+    "message": "Dil",
+    "description": "Section"
+  },
+  "opt_accuracy": {
+    "message": "Bu ne kadar doğru?",
+    "description": "Section"
+  },
+  "opt_data": {
+    "message": "Verileriniz",
+    "description": "Section"
+  },
+  "opt_plan_lead": {
+    "message": "$1 · $2",
+    "description": "$1 'Renews 1 Dec', $2 '18 days left'"
+  },
+  "opt_budget": {
+    "message": "Aylık veri",
+    "description": "Field"
+  },
+  "opt_budget_hint": {
+    "message": "Paketinizin boyutu ya da bu tarayıcının kullanmasını istediğiniz pay. Boş bırakırsanız sınır olmaz.",
+    "description": "Field hint"
+  },
+  "opt_renews": {
+    "message": "Yenilenme",
+    "description": "Field"
+  },
+  "opt_period_monthly": {
+    "message": "Ayın bir gününde",
+    "description": "Period kind"
+  },
+  "opt_period_days": {
+    "message": "Birkaç günde bir",
+    "description": "Period kind"
+  },
+  "opt_day": {
+    "message": "Gün",
+    "description": "Day of the month"
+  },
+  "opt_every": {
+    "message": "Her",
+    "description": "Every N days"
+  },
+  "opt_days_unit": {
+    "message": "günde bir",
+    "description": "After the number of days"
+  },
+  "opt_from": {
+    "message": "Başlangıç",
+    "description": "Start date"
+  },
+  "opt_used_so_far": {
+    "message": "Bu dönem şimdiye kadar kullanılan",
+    "description": "Field"
+  },
+  "opt_used_so_far_hint": {
+    "message": "Operatörünüzün, diğer cihazlar dahil, kullandığınızı söylediği miktar. Sip bundan sonrasını kendisi sayar.",
+    "description": "Field hint"
+  },
+  "opt_counted_elsewhere": {
+    "message": "Başka yerde sayılan: $1",
+    "description": "$1 the correction, e.g. +2.00 GB"
+  },
+  "opt_clear": {
+    "message": "Temizle",
+    "description": "Button"
+  },
+  "opt_set": {
+    "message": "Ayarla",
+    "description": "Button"
+  },
+  "opt_left_now": {
+    "message": "Ya da: operatörünüze göre kalan",
+    "description": "Field"
+  },
+  "opt_left_now_hint": {
+    "message": "Yukarıda aylık verinizi girmeniz gerekir.",
+    "description": "Field hint"
+  },
+  "opt_renewed_early": {
+    "message": "Erken mi yenilendi?",
+    "description": "Field"
+  },
+  "opt_renewed_early_hint": {
+    "message": "Bugünden itibaren yeni bir dönem başlatır. Geçmişiniz korunur.",
+    "description": "Field hint"
+  },
+  "opt_level_lead": {
+    "message": "Sip'in ne kadar tasarruf edeceği için tek bir seçim. Aşağıda her özelliği yine kendiniz ayarlayabilirsiniz.",
+    "description": "Section lead"
+  },
+  "opt_paused": {
+    "message": "Tasarruf duraklatıldı.",
+    "description": "Shown while paused"
+  },
+  "opt_resume": {
+    "message": "Tasarrufa devam et",
+    "description": "Button"
+  },
+  "opt_custom_note": {
+    "message": "Tasarruf özellikleriniz size özel bir karışım, bu yüzden bir seviye seçili değil.",
+    "description": "Shown for a custom mix"
+  },
+  "opt_locked_note": {
+    "message": "Seviyeler YouTube kalitenizi asla değiştirmez. Seçtiğiniz gibi $1 olarak kalır.",
+    "description": "$1 the chosen quality, e.g. 480p"
+  },
+  "opt_saves": {
+    "message": "Tasarruf",
+    "description": "Label before what a saver saves"
+  },
+  "opt_may_break": {
+    "message": "Bozabilir",
+    "description": "Label before what a saver may break"
+  },
+  "opt_astrelle_autoplay": {
+    "message": "Astrelle'de tarayıcının kendi otomatik oynatma ve ön yükleme ayarları da buna uyar.",
+    "description": "Shown in Astrelle"
+  },
+  "opt_savers_lead": {
+    "message": "Her biri ayrı ayrı. Değişiklikler açtığınız ya da yenilediğiniz sayfalarda geçerli olur.",
+    "description": "Section lead"
+  },
+  "opt_youtube_max": {
+    "message": "En yüksek YouTube kalitesi",
+    "description": "Section"
+  },
+  "opt_youtube_lead": {
+    "message": "Sip videoları bu kalitede ya da altında tutar. Bunu yalnızca siz değiştirirsiniz, tasarruf seviyeleri asla. YouTube'dayken Sip penceresinde de bulunur.",
+    "description": "Section lead"
+  },
+  "opt_sites_lead": {
+    "message": "Sip'in yaptığını değiştirdiğiniz siteler. Bunları sitedeyken Sip penceresinden ya da buradan ayarlayın.",
+    "description": "Section lead"
+  },
+  "opt_no_rules": {
+    "message": "Henüz site kuralı yok.",
+    "description": "Empty list"
+  },
+  "opt_add_site": {
+    "message": "Site ekle",
+    "description": "Field name"
+  },
+  "opt_add_placeholder": {
+    "message": "Site ekleyin, örneğin example.com",
+    "description": "Field placeholder"
+  },
+  "opt_add_what": {
+    "message": "Orada neyin değişeceği",
+    "description": "Select name"
+  },
+  "opt_add_all": {
+    "message": "Oradaki tüm tasarrufları kapat",
+    "description": "Preset"
+  },
+  "opt_add_images": {
+    "message": "Resimlerini göster",
+    "description": "Preset"
+  },
+  "opt_add_autoplay": {
+    "message": "Videolarının otomatik oynamasına izin ver",
+    "description": "Preset"
+  },
+  "opt_add_block_images": {
+    "message": "Resimlerini engelle",
+    "description": "Preset"
+  },
+  "opt_add": {
+    "message": "Ekle",
+    "description": "Button"
+  },
+  "opt_add_error": {
+    "message": "Bu bir site adresi değil (örneğin example.com).",
+    "description": "Error"
+  },
+  "opt_remove_site": {
+    "message": "$1 için kuralları kaldır",
+    "description": "$1 a site"
+  },
+  "opt_rule_trackers_on": {
+    "message": "İzleyiciler engellendi",
+    "description": "Rule state"
+  },
+  "opt_rule_trackers_off": {
+    "message": "İzleyicilere izin verildi",
+    "description": "Rule state"
+  },
+  "opt_rule_autoplay_on": {
+    "message": "Otomatik oynatma durduruldu",
+    "description": "Rule state"
+  },
+  "opt_rule_autoplay_off": {
+    "message": "Otomatik oynatmaya izin verildi",
+    "description": "Rule state"
+  },
+  "opt_rule_images_on": {
+    "message": "Resimler engellendi",
+    "description": "Rule state"
+  },
+  "opt_rule_images_off": {
+    "message": "Resimler gösteriliyor",
+    "description": "Rule state"
+  },
+  "opt_rule_fonts_on": {
+    "message": "Yazı tipleri engellendi",
+    "description": "Rule state"
+  },
+  "opt_rule_fonts_off": {
+    "message": "Yazı tipleri gösteriliyor",
+    "description": "Rule state"
+  },
+  "opt_overhead": {
+    "message": "Ağ ek yükü (tahmini)",
+    "description": "Field"
+  },
+  "opt_overhead_hint": {
+    "message": "Operatörünüz, tarayıcının hiç görmediği şifrelemeyi ve paket başlıklarını da sayar. Sip bu payı yalnızca paket hesabına ekler; site rakamları ölçüldüğü gibi kalır.",
+    "description": "Field hint"
+  },
+  "opt_units": {
+    "message": "Birimler",
+    "description": "Field"
+  },
+  "opt_units_line": {
+    "message": "1 GB = 1.000.000.000 bayt, operatörlerin saydığı gibi.",
+    "description": "Read-only units line"
+  },
+  "opt_notify_lead": {
+    "message": "Sip'i açmak için birine tıklayın.",
+    "description": "Section lead"
+  },
+  "opt_notify_levels": {
+    "message": "Paketinizin %75, %90 ve %100'ünde",
+    "description": "Switch"
+  },
+  "opt_notify_pace": {
+    "message": "Bu hızla paketiniz erken bitecekse",
+    "description": "Switch"
+  },
+  "opt_notify_pace_hint": {
+    "message": "Yenilenmeden 3 günden fazla önce; en çok haftada bir kez.",
+    "description": "Switch hint"
+  },
+  "opt_notify_sample": {
+    "message": "Nasıl göründüğü",
+    "description": "Above the sample"
+  },
+  "opt_private_on": {
+    "message": "Sayılıyor; site adı olmadan tek bir toplam olarak.",
+    "description": "Private windows allowed"
+  },
+  "opt_private_off": {
+    "message": "Sayılmıyor. Saymak için Eklentiler ve temalar'ı açın, Sip'i seçin ve gizli pencerelerde çalışmasına izin verin.",
+    "description": "Private windows not allowed"
+  },
+  "opt_private_off_android": {
+    "message": "Sayılmıyor. Saymak için Firefox menüsünü, ardından Uzantılar'ı açın, Sip'i seçin ve gizli gezintide çalışmasına izin verin.",
+    "description": "Private tabs not allowed, on Firefox for Android"
+  },
+  "opt_lang_auto": {
+    "message": "Otomatik",
+    "description": "Language: follow the browser"
+  },
+  "opt_accuracy_lead": {
+    "message": "Sip, bu tarayıcının gönderip aldığını Firefox'un kendi bayt sayaçlarından sayar. Bazı veriler hiç ondan geçmez.",
+    "description": "Section lead"
+  },
+  "opt_counted": {
+    "message": "Sayılanlar",
+    "description": "Heading"
+  },
+  "opt_counted_pages": {
+    "message": "Sayfalar, videolar ve indirmeler",
+    "description": "Counted"
+  },
+  "opt_counted_uploads": {
+    "message": "Yüklemeler ve başlıklar",
+    "description": "Counted"
+  },
+  "opt_counted_stopped": {
+    "message": "Yarıda durdurduğunuz aktarımlar",
+    "description": "Counted"
+  },
+  "opt_counted_private": {
+    "message": "İzin verilirse gizli pencereler",
+    "description": "Counted"
+  },
+  "opt_not_counted": {
+    "message": "Sayılmayanlar",
+    "description": "Heading"
+  },
+  "opt_nc_other": {
+    "message": "Diğer uygulamalar ve cihazlar",
+    "description": "Not counted"
+  },
+  "opt_nc_updates": {
+    "message": "Tarayıcı ve eklenti güncellemeleri",
+    "description": "Not counted"
+  },
+  "opt_nc_calls": {
+    "message": "Görüntülü aramalar ve canlı bağlantılar",
+    "description": "Not counted"
+  },
+  "opt_nc_overhead": {
+    "message": "Şifreleme ve paketler",
+    "description": "Not counted"
+  },
+  "opt_reads_low": {
+    "message": "Sip daha az sayar",
+    "description": "Which way the error goes"
+  },
+  "opt_overhead_covers": {
+    "message": "ek yük tahmini bunu karşılar",
+    "description": "Which way the error goes"
+  },
+  "opt_verdict": {
+    "message": "Sip az saymaya meyillidir. Resmî sayaç operatörünüzünkidir: arada bir kontrol edin ve Paketiniz bölümüne girin.",
+    "description": "Accuracy verdict"
+  },
+  "opt_history": {
+    "message": "Kullanım geçmişi",
+    "description": "Field"
+  },
+  "opt_history_hint": {
+    "message": "Site başına iki aylık günlük toplamlar, bu cihazda saklanır. Sip hiçbir yere bir şey göndermez.",
+    "description": "Field hint"
+  },
+  "opt_delete_history": {
+    "message": "Geçmişi sil",
+    "description": "Button"
+  },
+  "opt_footer": {
+    "message": "Sip 1.1 · MPL-2.0 lisanslı özgür yazılım",
+    "description": "Footer"
+  },
+  "opt_source": {
+    "message": "Kaynak kodu",
+    "description": "Link"
+  },
+  "first_title": {
+    "message": "Sip'e hoş geldiniz",
+    "description": "First-run heading"
+  },
+  "first_lead": {
+    "message": "Sip bu tarayıcının kullandığı veriyi sayar ve yapabildiği yerde tasarruf eder. Birkaç soru ve hazırsınız.",
+    "description": "First-run lead"
+  },
+  "first_budget_hint": {
+    "message": "Paketinizin boyutu ya da bu tarayıcının kullanabileceği pay. Sınır istemiyorsanız boş bırakın.",
+    "description": "Field hint"
+  },
+  "first_renews": {
+    "message": "Yenilendiği gün",
+    "description": "Field"
+  },
+  "first_renews_hint": {
+    "message": "Verinizin her ay yeniden başladığı gün.",
+    "description": "Field hint"
+  },
+  "first_used": {
+    "message": "Bu dönem şimdiye kadar kullanılan (isteğe bağlı)",
+    "description": "Field"
+  },
+  "first_used_hint": {
+    "message": "Operatörünüzün kullandığınızı söylediği miktar; böylece hesap doğru başlar.",
+    "description": "Field hint"
+  },
+  "first_button": {
+    "message": "Sip'in düğmesi araç çubuğunda: ne kaldığını görmek için tıklayın.",
+    "description": "Note"
+  },
+  "first_button_android": {
+    "message": "Sip, Firefox menüsünde Uzantılar altında: ne kaldığını görmek için dokunun.",
+    "description": "Note, on Firefox for Android"
+  },
+  "first_only_browser": {
+    "message": "Sip yalnızca bu tarayıcıyı görür. Telefonunuz ve diğer uygulamalar da veri kullanır.",
+    "description": "Note"
+  },
+  "first_done": {
+    "message": "Bitti",
+    "description": "Button"
+  },
+  "popup_runs_out": {
+    "message": "Biter ≈ $1, $2 erken",
+    "description": "Under the bar when the pace is too fast: $1 a date, $2 days"
+  },
+  "popup_projection": {
+    "message": "$2 tarihine kadar ≈ $1",
+    "description": "Under the bar: $1 projected use by $2 the renewal date"
+  },
+  "popup_blocked__one": {
+    "message": "$1 engellendi",
+    "description": "What Sip saved: $1 requests blocked"
+  },
+  "popup_blocked__other": {
+    "message": "$1 engellendi",
+    "description": "What Sip saved: $1 requests blocked"
+  }
+}

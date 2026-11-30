@@ -1,0 +1,1002 @@
+{
+  "badge_paused": {
+    "message": " · tasarruf duraklatıldı",
+    "description": "Added to the tooltip while saving is paused"
+  },
+  "badge_title_budget": {
+    "message": "Sip: $1",
+    "description": "Toolbar tooltip: $1 the headline, e.g. 15.8 GB left · 17 days"
+  },
+  "badge_title_today": {
+    "message": "Sip: bugün $1",
+    "description": "Toolbar tooltip without a budget: $1 used today"
+  },
+  "bucket_extensions": {
+    "message": "Uzantılar",
+    "description": "Usage by add-ons, such as filter list updates"
+  },
+  "bucket_other": {
+    "message": "Diğer",
+    "description": "Usage with no site"
+  },
+  "bucket_private": {
+    "message": "Gizli pencereler",
+    "description": "Usage from private windows, counted without site names"
+  },
+  "ext_action_title": {
+    "message": "Sip",
+    "description": "Toolbar button tooltip before Sip has started"
+  },
+  "ext_description": {
+    "message": "Her sitenin ne kadar veri kullandığını görün, aylık paketinizi aşmayın ve israfı kesin: otomatik oynatma, izleyiciler ve daha fazlası.",
+    "description": "Add-on description in the add-ons manager"
+  },
+  "ext_name": {
+    "message": "Sip — Veri Tasarrufu",
+    "description": "Add-on name"
+  },
+  "ext_short": {
+    "message": "Sip",
+    "description": "Short add-on name"
+  },
+  "first_budget_hint": {
+    "message": "Paketinizin boyutu ya da bu tarayıcının kullanabileceği pay. Sınır istemiyorsanız boş bırakın.",
+    "description": "Field hint"
+  },
+  "first_button": {
+    "message": "Sip'in düğmesi araç çubuğunda: ne kaldığını görmek için tıklayın.",
+    "description": "Note"
+  },
+  "first_button_android": {
+    "message": "Sip, Firefox menüsünde Uzantılar altında: ne kaldığını görmek için dokunun.",
+    "description": "Note, on Firefox for Android"
+  },
+  "first_done": {
+    "message": "Bitti",
+    "description": "Button"
+  },
+  "first_lead": {
+    "message": "Sip bu tarayıcının kullandığı veriyi sayar ve yapabildiği yerde tasarruf eder. Birkaç soru ve hazırsınız.",
+    "description": "First-run lead"
+  },
+  "first_only_browser": {
+    "message": "Sip yalnızca bu tarayıcıyı görür. Telefonunuz ve diğer uygulamalar da veri kullanır.",
+    "description": "Note"
+  },
+  "first_renews": {
+    "message": "Yenilendiği gün",
+    "description": "Field"
+  },
+  "first_renews_hint": {
+    "message": "Verinizin her ay yeniden başladığı gün.",
+    "description": "Field hint"
+  },
+  "first_title": {
+    "message": "Sip'e hoş geldiniz",
+    "description": "First-run heading"
+  },
+  "first_used": {
+    "message": "Bu dönem şimdiye kadar kullanılan (isteğe bağlı)",
+    "description": "Field"
+  },
+  "first_used_hint": {
+    "message": "Operatörünüzün kullandığınızı söylediği miktar; böylece hesap doğru başlar.",
+    "description": "Field hint"
+  },
+  "fmt_size": {
+    "message": "$1 $2",
+    "description": "A size: $1 number, $2 unit"
+  },
+  "level_balanced": {
+    "message": "Dengeli",
+    "description": "Saving level (the default)"
+  },
+  "level_balanced_breaks": {
+    "message": "Bazı oynatıcılar ikinci bir tıklama ister",
+    "description": "What Balanced may break"
+  },
+  "level_balanced_desc": {
+    "message": "Ayrıca videoların kendi kendine oynamasını ve inmesini durdurur.",
+    "description": "What Balanced does"
+  },
+  "level_custom": {
+    "message": "Özel",
+    "description": "Your own mix of savers, not one of the levels"
+  },
+  "level_custom_desc": {
+    "message": "Kendi tasarruf özellikleri karışımınız.",
+    "description": "What Custom means"
+  },
+  "level_default": {
+    "message": "Varsayılan",
+    "description": "Marks the default level"
+  },
+  "level_everything_balanced": {
+    "message": "Dengeli'deki her şey",
+    "description": "Max card: includes Balanced"
+  },
+  "level_everything_light": {
+    "message": "Hafif'teki her şey",
+    "description": "Max/Balanced card: includes the level below"
+  },
+  "level_light": {
+    "message": "Hafif",
+    "description": "Saving level"
+  },
+  "level_light_breaks": {
+    "message": "Neredeyse hiçbir şey; diğer sitelerde \"Facebook ile giriş yap\"",
+    "description": "What Light may break"
+  },
+  "level_light_desc": {
+    "message": "Ağır izleyicileri engeller. Sayfalar her zamanki gibi görünür ve çalışır.",
+    "description": "What Light does"
+  },
+  "level_max": {
+    "message": "Maks",
+    "description": "Saving level"
+  },
+  "level_max_breaks": {
+    "message": "Sayfalar sade görünür; resimleri site site geri açın",
+    "description": "What Max may break"
+  },
+  "level_max_desc": {
+    "message": "Ayrıca resimleri engeller. Sayfalar yarım görünür; ihtiyacınız olan bir sitede resimleri yeniden açın.",
+    "description": "What Max does"
+  },
+  "level_off": {
+    "message": "Kapalı",
+    "description": "Saving level: saving paused"
+  },
+  "level_off_desc": {
+    "message": "Tasarruf duraklatıldı. YouTube sınırınız açık kalır.",
+    "description": "What Off does"
+  },
+  "locale_code": {
+    "message": "tr",
+    "description": "The language this file is: en or ar"
+  },
+  "notif_full_body": {
+    "message": "Operatörünüz, $1 tarihindeki yenilenmeye kadar hızınızı düşürebilir veya ek ücret alabilir. Sip'te Maks seviyesini açın.",
+    "description": "$1 the renewal date"
+  },
+  "notif_full_title": {
+    "message": "$1 paketinizin tamamını kullandınız",
+    "description": "$1 the budget, e.g. 50 GB"
+  },
+  "notif_level_body": {
+    "message": "$2 için $1 kaldı. En çok kullanan: $3 ($4).",
+    "description": "$1 data left, $2 days left, $3 top site, $4 its use"
+  },
+  "notif_level_body_plain": {
+    "message": "$2 için $1 kaldı.",
+    "description": "$1 data left, $2 days left"
+  },
+  "notif_level_title": {
+    "message": "Verinizin %$1 kadarını kullandınız",
+    "description": "Notification title: $1 percent used"
+  },
+  "notif_pace_body": {
+    "message": "Bu hızla $1 civarında, yenilenmeden $2 önce biter. Bu dönem en çok kullanan: $3.",
+    "description": "$1 run-out date, $2 days early, $3 top site"
+  },
+  "notif_pace_body_plain": {
+    "message": "Bu hızla $1 civarında, yenilenmeden $2 önce biter.",
+    "description": "$1 run-out date, $2 days early"
+  },
+  "notif_pace_title": {
+    "message": "Bu hızla paketiniz erken bitecek",
+    "description": "Weekly pace warning title"
+  },
+  "opt_accuracy": {
+    "message": "Bu ne kadar doğru?",
+    "description": "Section"
+  },
+  "opt_accuracy_lead": {
+    "message": "Sip, bu tarayıcının gönderip aldığını Firefox'un kendi bayt sayaçlarından sayar. Bazı veriler hiç ondan geçmez.",
+    "description": "Section lead"
+  },
+  "opt_add": {
+    "message": "Ekle",
+    "description": "Button"
+  },
+  "opt_add_all": {
+    "message": "Oradaki tüm tasarrufları kapat",
+    "description": "Preset"
+  },
+  "opt_add_autoplay": {
+    "message": "Videolarının otomatik oynamasına izin ver",
+    "description": "Preset"
+  },
+  "opt_add_block_images": {
+    "message": "Resimlerini engelle",
+    "description": "Preset"
+  },
+  "opt_add_error": {
+    "message": "Bu bir site adresi değil (örneğin example.com).",
+    "description": "Error"
+  },
+  "opt_add_images": {
+    "message": "Resimlerini göster",
+    "description": "Preset"
+  },
+  "opt_add_placeholder": {
+    "message": "Site ekleyin, örneğin example.com",
+    "description": "Field placeholder"
+  },
+  "opt_add_site": {
+    "message": "Site ekle",
+    "description": "Field name"
+  },
+  "opt_add_what": {
+    "message": "Orada neyin değişeceği",
+    "description": "Select name"
+  },
+  "opt_astrelle_autoplay": {
+    "message": "Astrelle'de tarayıcının kendi otomatik oynatma ve ön yükleme ayarları da buna uyar.",
+    "description": "Shown in Astrelle"
+  },
+  "opt_budget": {
+    "message": "Aylık veri",
+    "description": "Field"
+  },
+  "opt_budget_hint": {
+    "message": "Paketinizin boyutu ya da bu tarayıcının kullanmasını istediğiniz pay. Boş bırakırsanız sınır olmaz.",
+    "description": "Field hint"
+  },
+  "opt_clear": {
+    "message": "Temizle",
+    "description": "Button"
+  },
+  "opt_counted": {
+    "message": "Sayılanlar",
+    "description": "Heading"
+  },
+  "opt_counted_elsewhere": {
+    "message": "Başka yerde sayılan: $1",
+    "description": "$1 the correction, e.g. +2.00 GB"
+  },
+  "opt_counted_pages": {
+    "message": "Sayfalar, videolar ve indirmeler",
+    "description": "Counted"
+  },
+  "opt_counted_private": {
+    "message": "İzin verilirse gizli pencereler",
+    "description": "Counted"
+  },
+  "opt_counted_stopped": {
+    "message": "Yarıda durdurduğunuz aktarımlar",
+    "description": "Counted"
+  },
+  "opt_counted_uploads": {
+    "message": "Yüklemeler ve başlıklar",
+    "description": "Counted"
+  },
+  "opt_counting": {
+    "message": "Sayım",
+    "description": "Section"
+  },
+  "opt_custom_note": {
+    "message": "Tasarruf özellikleriniz size özel bir karışım, bu yüzden bir seviye seçili değil.",
+    "description": "Shown for a custom mix"
+  },
+  "opt_data": {
+    "message": "Verileriniz",
+    "description": "Section"
+  },
+  "opt_day": {
+    "message": "Gün",
+    "description": "Day of the month"
+  },
+  "opt_days_unit": {
+    "message": "günde bir",
+    "description": "After the number of days"
+  },
+  "opt_delete_history": {
+    "message": "Geçmişi sil",
+    "description": "Button"
+  },
+  "opt_every": {
+    "message": "Her",
+    "description": "Every N days"
+  },
+  "opt_footer": {
+    "message": "Sip 1.1 · MPL-2.0 lisanslı özgür yazılım",
+    "description": "Footer"
+  },
+  "opt_from": {
+    "message": "Başlangıç",
+    "description": "Start date"
+  },
+  "opt_history": {
+    "message": "Kullanım geçmişi",
+    "description": "Field"
+  },
+  "opt_history_hint": {
+    "message": "Site başına iki aylık günlük toplamlar, bu cihazda saklanır. Sip hiçbir yere bir şey göndermez.",
+    "description": "Field hint"
+  },
+  "opt_lang_auto": {
+    "message": "Otomatik",
+    "description": "Language: follow the browser"
+  },
+  "opt_language": {
+    "message": "Dil",
+    "description": "Section"
+  },
+  "opt_left_now": {
+    "message": "Ya da: operatörünüze göre kalan",
+    "description": "Field"
+  },
+  "opt_left_now_hint": {
+    "message": "Yukarıda aylık verinizi girmeniz gerekir.",
+    "description": "Field hint"
+  },
+  "opt_level": {
+    "message": "Tasarruf seviyesi",
+    "description": "Section"
+  },
+  "opt_level_lead": {
+    "message": "Sip'in ne kadar tasarruf edeceği için tek bir seçim. Aşağıda her özelliği yine kendiniz ayarlayabilirsiniz.",
+    "description": "Section lead"
+  },
+  "opt_locked_note": {
+    "message": "Seviyeler YouTube kalitenizi asla değiştirmez. Seçtiğiniz gibi $1 olarak kalır.",
+    "description": "$1 the chosen quality, e.g. 480p"
+  },
+  "opt_may_break": {
+    "message": "Bozabilir",
+    "description": "Label before what a saver may break"
+  },
+  "opt_nc_calls": {
+    "message": "Görüntülü aramalar ve canlı bağlantılar",
+    "description": "Not counted"
+  },
+  "opt_nc_other": {
+    "message": "Diğer uygulamalar ve cihazlar",
+    "description": "Not counted"
+  },
+  "opt_nc_overhead": {
+    "message": "Şifreleme ve paketler",
+    "description": "Not counted"
+  },
+  "opt_nc_updates": {
+    "message": "Tarayıcı ve eklenti güncellemeleri",
+    "description": "Not counted"
+  },
+  "opt_no_rules": {
+    "message": "Henüz site kuralı yok.",
+    "description": "Empty list"
+  },
+  "opt_not_counted": {
+    "message": "Sayılmayanlar",
+    "description": "Heading"
+  },
+  "opt_notify": {
+    "message": "Bildirimler",
+    "description": "Section"
+  },
+  "opt_notify_lead": {
+    "message": "Sip'i açmak için birine tıklayın.",
+    "description": "Section lead"
+  },
+  "opt_notify_levels": {
+    "message": "Paketinizin %75, %90 ve %100'ünde",
+    "description": "Switch"
+  },
+  "opt_notify_pace": {
+    "message": "Bu hızla paketiniz erken bitecekse",
+    "description": "Switch"
+  },
+  "opt_notify_pace_hint": {
+    "message": "Yenilenmeden 3 günden fazla önce; en çok haftada bir kez.",
+    "description": "Switch hint"
+  },
+  "opt_notify_sample": {
+    "message": "Nasıl göründüğü",
+    "description": "Above the sample"
+  },
+  "opt_overhead": {
+    "message": "Ağ ek yükü (tahmini)",
+    "description": "Field"
+  },
+  "opt_overhead_covers": {
+    "message": "ek yük tahmini bunu karşılar",
+    "description": "Which way the error goes"
+  },
+  "opt_overhead_hint": {
+    "message": "Operatörünüz, tarayıcının hiç görmediği şifrelemeyi ve paket başlıklarını da sayar. Sip bu payı yalnızca paket hesabına ekler; site rakamları ölçüldüğü gibi kalır.",
+    "description": "Field hint"
+  },
+  "opt_paused": {
+    "message": "Tasarruf duraklatıldı.",
+    "description": "Shown while paused"
+  },
+  "opt_period_days": {
+    "message": "Birkaç günde bir",
+    "description": "Period kind"
+  },
+  "opt_period_monthly": {
+    "message": "Ayın bir gününde",
+    "description": "Period kind"
+  },
+  "opt_plan": {
+    "message": "Paketiniz",
+    "description": "Section"
+  },
+  "opt_plan_lead": {
+    "message": "$1 · $2",
+    "description": "$1 'Renews 1 Dec', $2 '18 days left'"
+  },
+  "opt_private": {
+    "message": "Gizli pencereler",
+    "description": "Section"
+  },
+  "opt_private_off": {
+    "message": "Sayılmıyor. Saymak için Eklentiler ve temalar'ı açın, Sip'i seçin ve gizli pencerelerde çalışmasına izin verin.",
+    "description": "Private windows not allowed"
+  },
+  "opt_private_off_android": {
+    "message": "Sayılmıyor. Saymak için Firefox menüsünü, ardından Uzantılar'ı açın, Sip'i seçin ve gizli gezintide çalışmasına izin verin.",
+    "description": "Private tabs not allowed, on Firefox for Android"
+  },
+  "opt_private_on": {
+    "message": "Sayılıyor; site adı olmadan tek bir toplam olarak.",
+    "description": "Private windows allowed"
+  },
+  "opt_reads_low": {
+    "message": "Sip daha az sayar",
+    "description": "Which way the error goes"
+  },
+  "opt_remove_site": {
+    "message": "$1 için kuralları kaldır",
+    "description": "$1 a site"
+  },
+  "opt_renewed_early": {
+    "message": "Erken mi yenilendi?",
+    "description": "Field"
+  },
+  "opt_renewed_early_hint": {
+    "message": "Bugünden itibaren yeni bir dönem başlatır. Geçmişiniz korunur.",
+    "description": "Field hint"
+  },
+  "opt_renews": {
+    "message": "Yenilenme",
+    "description": "Field"
+  },
+  "opt_resume": {
+    "message": "Tasarrufa devam et",
+    "description": "Button"
+  },
+  "opt_rule_autoplay_off": {
+    "message": "Otomatik oynatmaya izin verildi",
+    "description": "Rule state"
+  },
+  "opt_rule_autoplay_on": {
+    "message": "Otomatik oynatma durduruldu",
+    "description": "Rule state"
+  },
+  "opt_rule_fonts_off": {
+    "message": "Yazı tipleri gösteriliyor",
+    "description": "Rule state"
+  },
+  "opt_rule_fonts_on": {
+    "message": "Yazı tipleri engellendi",
+    "description": "Rule state"
+  },
+  "opt_rule_images_off": {
+    "message": "Resimler gösteriliyor",
+    "description": "Rule state"
+  },
+  "opt_rule_images_on": {
+    "message": "Resimler engellendi",
+    "description": "Rule state"
+  },
+  "opt_rule_trackers_off": {
+    "message": "İzleyicilere izin verildi",
+    "description": "Rule state"
+  },
+  "opt_rule_trackers_on": {
+    "message": "İzleyiciler engellendi",
+    "description": "Rule state"
+  },
+  "opt_savers": {
+    "message": "Tasarruf özellikleri",
+    "description": "Section"
+  },
+  "opt_savers_lead": {
+    "message": "Her biri ayrı ayrı. Değişiklikler açtığınız ya da yenilediğiniz sayfalarda geçerli olur.",
+    "description": "Section lead"
+  },
+  "opt_saves": {
+    "message": "Tasarruf",
+    "description": "Label before what a saver saves"
+  },
+  "opt_saves_as_you_go": {
+    "message": "Değişiklikler anında kaydedilir",
+    "description": "Note in the header"
+  },
+  "opt_sections": {
+    "message": "Bölümler",
+    "description": "The section list's name"
+  },
+  "opt_set": {
+    "message": "Ayarla",
+    "description": "Button"
+  },
+  "opt_sites": {
+    "message": "Site kuralları",
+    "description": "Section"
+  },
+  "opt_sites_lead": {
+    "message": "Sip'in yaptığını değiştirdiğiniz siteler. Bunları sitedeyken Sip penceresinden ya da buradan ayarlayın.",
+    "description": "Section lead"
+  },
+  "opt_source": {
+    "message": "Kaynak kodu",
+    "description": "Link"
+  },
+  "opt_subtitle": {
+    "message": "Yalnızca bu tarayıcı için. Telefonunuz ve diğer uygulamalar da veri kullanır.",
+    "description": "Under the title"
+  },
+  "opt_title": {
+    "message": "Sip ayarları",
+    "description": "Page title"
+  },
+  "opt_units": {
+    "message": "Birimler",
+    "description": "Field"
+  },
+  "opt_units_line": {
+    "message": "1 GB = 1.000.000.000 bayt, operatörlerin saydığı gibi.",
+    "description": "Read-only units line"
+  },
+  "opt_used_so_far": {
+    "message": "Bu dönem şimdiye kadar kullanılan",
+    "description": "Field"
+  },
+  "opt_used_so_far_hint": {
+    "message": "Operatörünüzün, diğer cihazlar dahil, kullandığınızı söylediği miktar. Sip bundan sonrasını kendisi sayar.",
+    "description": "Field hint"
+  },
+  "opt_verdict": {
+    "message": "Sip az saymaya meyillidir. Resmî sayaç operatörünüzünkidir: arada bir kontrol edin ve Paketiniz bölümüne girin.",
+    "description": "Accuracy verdict"
+  },
+  "opt_youtube_lead": {
+    "message": "Sip videoları bu kalitede ya da altında tutar. Bunu yalnızca siz değiştirirsiniz, tasarruf seviyeleri asla. YouTube'dayken Sip penceresinde de bulunur.",
+    "description": "Section lead"
+  },
+  "opt_youtube_max": {
+    "message": "En yüksek YouTube kalitesi",
+    "description": "Section"
+  },
+  "popup_blocked__one": {
+    "message": "$1 engellendi",
+    "description": "What Sip saved: $1 requests blocked"
+  },
+  "popup_blocked__other": {
+    "message": "$1 engellendi",
+    "description": "What Sip saved: $1 requests blocked"
+  },
+  "popup_change": {
+    "message": "Değiştir",
+    "description": "Link to the YouTube setting"
+  },
+  "popup_chip_autoplay": {
+    "message": "Otomatik oynatma",
+    "description": "Saver chip"
+  },
+  "popup_chip_fonts": {
+    "message": "Yazı tipleri",
+    "description": "Saver chip"
+  },
+  "popup_chip_images": {
+    "message": "Resimler",
+    "description": "Saver chip"
+  },
+  "popup_chip_trackers": {
+    "message": "İzleyiciler",
+    "description": "Saver chip"
+  },
+  "popup_confirm_again": {
+    "message": "Onaylamak için tekrar tıklayın",
+    "description": "A button asking for a second click"
+  },
+  "popup_finish_setup": {
+    "message": "Kurulumu bitir",
+    "description": "Button: open the first-run setup"
+  },
+  "popup_grant": {
+    "message": "İzin ver",
+    "description": "Button: grant access to all sites"
+  },
+  "popup_hint_access": {
+    "message": "Sip bu tarayıcının trafiğini henüz göremiyor.",
+    "description": "Shown without site access"
+  },
+  "popup_hint_private": {
+    "message": "Gizli pencereler sayılmıyor.",
+    "description": "Shown when Sip can't run in private windows"
+  },
+  "popup_hint_private_how": {
+    "message": "Nasıl sayılır",
+    "description": "Link to how to allow private windows"
+  },
+  "popup_hint_setup": {
+    "message": "Sip'e paketinizi anlatın, size zamanında haber versin.",
+    "description": "Shown until first run is done"
+  },
+  "popup_left_of": {
+    "message": "/ $1 kaldı",
+    "description": "After the figure left; $1 the budget"
+  },
+  "popup_level_label": {
+    "message": "Tasarruf seviyesi",
+    "description": "The level control's name"
+  },
+  "popup_meter_label": {
+    "message": "Bu dönem kullanılan veri",
+    "description": "The bar's name"
+  },
+  "popup_no_sites": {
+    "message": "Henüz bir şey kullanılmadı.",
+    "description": "Empty top-sites list"
+  },
+  "popup_over_carrier": {
+    "message": "Operatörünüz hızınızı düşürebilir.",
+    "description": "Shown when the budget is used up"
+  },
+  "popup_over_of": {
+    "message": "fazla · paket $1",
+    "description": "After the figure over; $1 the budget"
+  },
+  "popup_period_label": {
+    "message": "Bu dönem",
+    "description": "The headline card's name"
+  },
+  "popup_private_tab": {
+    "message": "Gizli pencere: site adı olmadan sayılır.",
+    "description": "On a private tab"
+  },
+  "popup_projection": {
+    "message": "$2 tarihine kadar ≈ $1",
+    "description": "Under the bar: $1 projected use by $2 the renewal date"
+  },
+  "popup_reload": {
+    "message": "Uygulamak için yenile",
+    "description": "Button: reload the tab after a change"
+  },
+  "popup_renewed_today": {
+    "message": "Bugün yenilendi",
+    "description": "Button: the plan renewed today"
+  },
+  "popup_reset_site": {
+    "message": "Varsayılana dön",
+    "description": "Button: remove this site's rule"
+  },
+  "popup_runs_out": {
+    "message": "Biter ≈ $1, $2 erken",
+    "description": "Under the bar when the pace is too fast: $1 a date, $2 days"
+  },
+  "popup_saving_here": {
+    "message": "Bu sitede tasarruf",
+    "description": "The saver chips' group name"
+  },
+  "popup_set_budget": {
+    "message": "Aylık paketinizi girin",
+    "description": "Link when there is no budget"
+  },
+  "popup_settings": {
+    "message": "Ayarlar",
+    "description": "Button: open Sip's settings"
+  },
+  "popup_site_label": {
+    "message": "Bu site",
+    "description": "The site card's name"
+  },
+  "popup_site_rule": {
+    "message": "Bu sitenin kendi kuralı var.",
+    "description": "Shown when a site rule applies"
+  },
+  "popup_site_savers": {
+    "message": "Site tasarrufları",
+    "description": "Disclosure for a site's savers on YouTube"
+  },
+  "popup_site_use": {
+    "message": "Bugün $1 · bu dönem $2",
+    "description": "This site's use"
+  },
+  "popup_this_period": {
+    "message": "Bu dönem",
+    "description": "Top sites over the billing period"
+  },
+  "popup_tip_max": {
+    "message": "Maks tasarrufla daha uzun dayandırın.",
+    "description": "Tip when the pace is too fast"
+  },
+  "popup_today": {
+    "message": "Bugün",
+    "description": "Today's line, and the top-sites switch"
+  },
+  "popup_today_share": {
+    "message": "$1 · pay $2",
+    "description": "$1 used today, $2 today's share"
+  },
+  "popup_top_sites": {
+    "message": "En çok kullanan siteler",
+    "description": "Heading"
+  },
+  "popup_use_max": {
+    "message": "Maks'ı kullan",
+    "description": "Button: switch to the Max level"
+  },
+  "popup_used": {
+    "message": "$1 kullanıldı",
+    "description": "Under the bar; $1 used this period"
+  },
+  "popup_used_period": {
+    "message": "bu dönem kullanıldı",
+    "description": "After the headline figure, without a budget"
+  },
+  "popup_yt_title": {
+    "message": "Video kalitesi · sizin seçiminiz",
+    "description": "Heading of the YouTube switcher"
+  },
+  "saver_autoplay_breaks": {
+    "message": "Bazı oynatıcılar ikinci bir tıklama ister. Açtığınız YouTube videoları yine oynar.",
+    "description": "What the autoplay saver may break"
+  },
+  "saver_autoplay_name": {
+    "message": "Otomatik oynatmayı durdur",
+    "description": "Saver name"
+  },
+  "saver_autoplay_saves": {
+    "message": "Video ve sesler siz oynat tuşuna basana kadar oynamaz ve inmez.",
+    "description": "What the autoplay saver saves"
+  },
+  "saver_fonts_breaks": {
+    "message": "Simgeler \"menu\" gibi kelimelere dönüşebilir ve metin sisteminizin yazı tipleriyle görünür.",
+    "description": "What the fonts saver may break"
+  },
+  "saver_fonts_name": {
+    "message": "Web yazı tiplerini engelle",
+    "description": "Saver name"
+  },
+  "saver_fonts_saves": {
+    "message": "Bir sitenin ilk ziyaretinizde indirdiği yazı tipi dosyaları.",
+    "description": "What the fonts saver saves"
+  },
+  "saver_images_breaks": {
+    "message": "Sayfalar yarım görünür. Bir site kuralıyla o sitede resimleri yeniden açın.",
+    "description": "What the images saver may break"
+  },
+  "saver_images_name": {
+    "message": "Resimleri engelle",
+    "description": "Saver name"
+  },
+  "saver_images_saves": {
+    "message": "Fotoğraflar ve resimler; çoğu zaman bir sayfanın en büyük kısmı.",
+    "description": "What the images saver saves"
+  },
+  "saver_saveData_breaks": {
+    "message": "Az site buna uyar ve tarayıcınızı diğerlerinden ayırt etmeyi biraz kolaylaştırır.",
+    "description": "Save-Data's drawback (fingerprinting)"
+  },
+  "saver_saveData_name": {
+    "message": "Sitelerden daha hafif sayfa iste (Save-Data)",
+    "description": "Saver name"
+  },
+  "saver_saveData_saves": {
+    "message": "Buna uyan siteler daha küçük resim ve video gönderir.",
+    "description": "What Save-Data saves"
+  },
+  "saver_trackers_breaks": {
+    "message": "Nadiren bir şeyi bozar, ama \"Facebook ile giriş yap\" düğmeleri çalışmayabilir. Çok daha fazla engelleme için uBlock Origin kullanın.",
+    "description": "What the trackers saver may break"
+  },
+  "saver_trackers_name": {
+    "message": "Ağır izleyicileri engelle",
+    "description": "Saver name"
+  },
+  "saver_trackers_saves": {
+    "message": "Sayfa sayfa yüklenen reklam ve izleme betikleri.",
+    "description": "What the trackers saver saves"
+  },
+  "sum_days__one": {
+    "message": "$1 gün",
+    "description": "A number of days: $1"
+  },
+  "sum_days__other": {
+    "message": "$1 gün",
+    "description": "A number of days: $1"
+  },
+  "sum_days_left__one": {
+    "message": "$1 gün kaldı",
+    "description": "$1 days left in the period"
+  },
+  "sum_days_left__other": {
+    "message": "$1 gün kaldı",
+    "description": "$1 days left in the period"
+  },
+  "sum_hero_left": {
+    "message": "$1 kaldı · $2",
+    "description": "Popup headline: $1 data left, $2 days left (e.g. 17 days)"
+  },
+  "sum_hero_over": {
+    "message": "$1 aşıldı · $2",
+    "description": "Popup headline when over budget: $1 over, $2 days left"
+  },
+  "sum_hero_used": {
+    "message": "Bu dönem kullanılan: $1",
+    "description": "Headline without a budget: $1 used"
+  },
+  "sum_join": {
+    "message": " · ",
+    "description": "Separator between parts of a line"
+  },
+  "sum_left": {
+    "message": "$2 paketten $1 kaldı",
+    "description": "$1 left of a $2 budget"
+  },
+  "sum_over_by": {
+    "message": "$1 aşıldı",
+    "description": "$1 over the budget"
+  },
+  "sum_over_today": {
+    "message": "Bugünkü payın $1 üstünde",
+    "description": "$1 over today's share, on the last day"
+  },
+  "sum_over_tomorrow": {
+    "message": "$1 fazla · yarın ≈ $2",
+    "description": "$1 over today's share; $2 tomorrow's share if today ends here"
+  },
+  "sum_pace": {
+    "message": "Bu hızla $1 civarında biter ($2 erken)",
+    "description": "$1 a date; $2 days early, e.g. 5 days"
+  },
+  "sum_pace_fast": {
+    "message": "Çok hızlı",
+    "description": "Pace pill: at this pace the data runs out before renewal"
+  },
+  "sum_pace_ok": {
+    "message": "Yolunda",
+    "description": "Pace pill: the projection stays within the budget"
+  },
+  "sum_pace_over": {
+    "message": "Paket aşıldı",
+    "description": "Pace pill: the budget is used up"
+  },
+  "sum_projection": {
+    "message": "Bu hızla $2 tarihine kadar ≈ $1",
+    "description": "$1 projected use, $2 the renewal date"
+  },
+  "sum_renews": {
+    "message": "Yenilenme: $1",
+    "description": "$1 the date the data renews, e.g. 1 Dec"
+  },
+  "sum_saved_est": {
+    "message": "≈ $1 tasarruf",
+    "description": "An estimate of the data saved, $1"
+  },
+  "sum_saved_media__one": {
+    "message": "$1 video durduruldu",
+    "description": "What Sip saved: $1 videos stopped from playing on their own"
+  },
+  "sum_saved_media__other": {
+    "message": "$1 video durduruldu",
+    "description": "What Sip saved: $1 videos stopped from playing on their own"
+  },
+  "sum_saved_req__one": {
+    "message": "$1 istek engellendi",
+    "description": "What Sip saved: $1 blocked requests"
+  },
+  "sum_saved_req__other": {
+    "message": "$1 istek engellendi",
+    "description": "What Sip saved: $1 blocked requests"
+  },
+  "sum_today": {
+    "message": "Bugün $1",
+    "description": "$1 used today (no budget)"
+  },
+  "sum_today_share": {
+    "message": "Bugün $1 · günlük pay $2",
+    "description": "$1 used today, $2 today's fair share of what's left"
+  },
+  "sum_youtube": {
+    "message": "YouTube: en fazla $1p",
+    "description": "$1 the highest YouTube quality in lines, e.g. 480"
+  },
+  "sum_youtube_none": {
+    "message": "YouTube: sınır yok",
+    "description": "YouTube quality not limited"
+  },
+  "unit_B": {
+    "message": "B",
+    "description": "Bytes"
+  },
+  "unit_GB": {
+    "message": "GB",
+    "description": "Gigabytes (1,000,000,000 bytes)"
+  },
+  "unit_KB": {
+    "message": "KB",
+    "description": "Kilobytes (1,000 bytes)"
+  },
+  "unit_MB": {
+    "message": "MB",
+    "description": "Megabytes"
+  },
+  "unit_TB": {
+    "message": "TB",
+    "description": "Terabytes"
+  },
+  "yt_applied_now": {
+    "message": "Hemen uygulandı",
+    "description": "After lowering the limit: the playing video changes now"
+  },
+  "yt_choice_0": {
+    "message": "Sınır yok",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_1080": {
+    "message": "1080p (Full HD)",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_240": {
+    "message": "240p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_360": {
+    "message": "360p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_480": {
+    "message": "480p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_720": {
+    "message": "720p (HD)",
+    "description": "YouTube quality choice"
+  },
+  "yt_cost_0": {
+    "message": "saatte 3 GB veya daha fazla",
+    "description": "What an hour of YouTube costs with no limit"
+  },
+  "yt_cost_1080": {
+    "message": "Saatte ≈ 1,5–3,3 GB",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_240": {
+    "message": "Saatte ≈ 0,2 GB",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_360": {
+    "message": "Saatte ≈ 0,3–0,4 GB",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_480": {
+    "message": "Saatte ≈ 0,5–0,7 GB",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_720": {
+    "message": "Saatte ≈ 1–1,5 GB",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_from_next": {
+    "message": "Sonraki videodan itibaren",
+    "description": "After raising the limit: it applies from the next video"
+  },
+  "yt_levels_note": {
+    "message": "Tasarruf seviyeleri YouTube kalitenizi asla değiştirmez.",
+    "description": "Note under the YouTube choices"
+  },
+  "yt_title": {
+    "message": "YouTube kalitesi",
+    "description": "Heading"
+  },
+  "yt_your_choice": {
+    "message": "Sizin seçiminiz",
+    "description": "Marks the person's YouTube choice"
+  }
+}

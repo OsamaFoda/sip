@@ -1,0 +1,210 @@
+{
+  "ext_name": {
+    "message": "Sip — Veri Tasarrufu",
+    "description": "Add-on name"
+  },
+  "ext_short": {
+    "message": "Sip",
+    "description": "Short add-on name"
+  },
+  "ext_description": {
+    "message": "Her sitenin ne kadar veri kullandığını görün, aylık paketinizi aşmayın ve israfı kesin: otomatik oynatma, izleyiciler ve daha fazlası.",
+    "description": "Add-on description in the add-ons manager"
+  },
+  "ext_action_title": {
+    "message": "Sip",
+    "description": "Toolbar button tooltip before Sip has started"
+  },
+  "locale_code": {
+    "message": "tr",
+    "description": "The language this file is: en or ar"
+  },
+  "unit_B": {
+    "message": "B",
+    "description": "Bytes"
+  },
+  "unit_KB": {
+    "message": "KB",
+    "description": "Kilobytes (1,000 bytes)"
+  },
+  "unit_MB": {
+    "message": "MB",
+    "description": "Megabytes"
+  },
+  "unit_GB": {
+    "message": "GB",
+    "description": "Gigabytes (1,000,000,000 bytes)"
+  },
+  "unit_TB": {
+    "message": "TB",
+    "description": "Terabytes"
+  },
+  "fmt_size": {
+    "message": "$1 $2",
+    "description": "A size: $1 number, $2 unit"
+  },
+  "bucket_private": {
+    "message": "Gizli pencereler",
+    "description": "Usage from private windows, counted without site names"
+  },
+  "bucket_extensions": {
+    "message": "Uzantılar",
+    "description": "Usage by add-ons, such as filter list updates"
+  },
+  "bucket_other": {
+    "message": "Diğer",
+    "description": "Usage with no site"
+  },
+  "sum_days__one": {
+    "message": "$1 gün",
+    "description": "A number of days: $1"
+  },
+  "sum_days__other": {
+    "message": "$1 gün",
+    "description": "A number of days: $1"
+  },
+  "sum_days_left__one": {
+    "message": "$1 gün kaldı",
+    "description": "$1 days left in the period"
+  },
+  "sum_days_left__other": {
+    "message": "$1 gün kaldı",
+    "description": "$1 days left in the period"
+  },
+  "sum_hero_left": {
+    "message": "$1 kaldı · $2",
+    "description": "Popup headline: $1 data left, $2 days left (e.g. 17 days)"
+  },
+  "sum_hero_over": {
+    "message": "$1 aşıldı · $2",
+    "description": "Popup headline when over budget: $1 over, $2 days left"
+  },
+  "sum_hero_used": {
+    "message": "Bu dönem kullanılan: $1",
+    "description": "Headline without a budget: $1 used"
+  },
+  "sum_left": {
+    "message": "$2 paketten $1 kaldı",
+    "description": "$1 left of a $2 budget"
+  },
+  "sum_over_by": {
+    "message": "$1 aşıldı",
+    "description": "$1 over the budget"
+  },
+  "sum_today_share": {
+    "message": "Bugün $1 · günlük pay $2",
+    "description": "$1 used today, $2 today's fair share of what's left"
+  },
+  "sum_today": {
+    "message": "Bugün $1",
+    "description": "$1 used today (no budget)"
+  },
+  "sum_over_tomorrow": {
+    "message": "$1 fazla · yarın ≈ $2",
+    "description": "$1 over today's share; $2 tomorrow's share if today ends here"
+  },
+  "sum_over_today": {
+    "message": "Bugünkü payın $1 üstünde",
+    "description": "$1 over today's share, on the last day"
+  },
+  "sum_renews": {
+    "message": "Yenilenme: $1",
+    "description": "$1 the date the data renews, e.g. 1 Dec"
+  },
+  "sum_pace": {
+    "message": "Bu hızla $1 civarında biter ($2 erken)",
+    "description": "$1 a date; $2 days early, e.g. 5 days"
+  },
+  "sum_pace_ok": {
+    "message": "Yolunda",
+    "description": "Pace pill: the projection stays within the budget"
+  },
+  "sum_pace_fast": {
+    "message": "Çok hızlı",
+    "description": "Pace pill: at this pace the data runs out before renewal"
+  },
+  "sum_pace_over": {
+    "message": "Paket aşıldı",
+    "description": "Pace pill: the budget is used up"
+  },
+  "sum_projection": {
+    "message": "Bu hızla $2 tarihine kadar ≈ $1",
+    "description": "$1 projected use, $2 the renewal date"
+  },
+  "sum_saved_req__one": {
+    "message": "$1 istek engellendi",
+    "description": "What Sip saved: $1 blocked requests"
+  },
+  "sum_saved_req__other": {
+    "message": "$1 istek engellendi",
+    "description": "What Sip saved: $1 blocked requests"
+  },
+  "sum_saved_media__one": {
+    "message": "$1 video durduruldu",
+    "description": "What Sip saved: $1 videos stopped from playing on their own"
+  },
+  "sum_saved_media__other": {
+    "message": "$1 video durduruldu",
+    "description": "What Sip saved: $1 videos stopped from playing on their own"
+  },
+  "sum_saved_est": {
+    "message": "≈ $1 tasarruf",
+    "description": "An estimate of the data saved, $1"
+  },
+  "sum_join": {
+    "message": " · ",
+    "description": "Separator between parts of a line"
+  },
+  "sum_youtube": {
+    "message": "YouTube: en fazla $1p",
+    "description": "$1 the highest YouTube quality in lines, e.g. 480"
+  },
+  "sum_youtube_none": {
+    "message": "YouTube: sınır yok",
+    "description": "YouTube quality not limited"
+  },
+  "notif_level_title": {
+    "message": "Verinizin %$1 kadarını kullandınız",
+    "description": "Notification title: $1 percent used"
+  },
+  "notif_level_body": {
+    "message": "$2 için $1 kaldı. En çok kullanan: $3 ($4).",
+    "description": "$1 data left, $2 days left, $3 top site, $4 its use"
+  },
+  "notif_level_body_plain": {
+    "message": "$2 için $1 kaldı.",
+    "description": "$1 data left, $2 days left"
+  },
+  "notif_full_title": {
+    "message": "$1 paketinizin tamamını kullandınız",
+    "description": "$1 the budget, e.g. 50 GB"
+  },
+  "notif_full_body": {
+    "message": "Operatörünüz, $1 tarihindeki yenilenmeye kadar hızınızı düşürebilir veya ek ücret alabilir. Sip'te Maks seviyesini açın.",
+    "description": "$1 the renewal date"
+  },
+  "notif_pace_title": {
+    "message": "Bu hızla paketiniz erken bitecek",
+    "description": "Weekly pace warning title"
+  },
+  "notif_pace_body": {
+    "message": "Bu hızla $1 civarında, yenilenmeden $2 önce biter. Bu dönem en çok kullanan: $3.",
+    "description": "$1 run-out date, $2 days early, $3 top site"
+  },
+  "notif_pace_body_plain": {
+    "message": "Bu hızla $1 civarında, yenilenmeden $2 önce biter.",
+    "description": "$1 run-out date, $2 days early"
+  },
+  "badge_title_budget": {
+    "message": "Sip: $1",
+    "description": "Toolbar tooltip: $1 the headline, e.g. 15.8 GB left · 17 days"
+  },
+  "badge_title_today": {
+    "message": "Sip: bugün $1",
+    "description": "Toolbar tooltip without a budget: $1 used today"
+  },
+  "badge_paused": {
+    "message": " · tasarruf duraklatıldı",
+    "description": "Added to the tooltip while saving is paused"
+  }
+}
