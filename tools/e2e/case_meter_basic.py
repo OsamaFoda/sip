@@ -51,5 +51,5 @@ def run(ctx):
     ctx.message({"type": "settings.set", "patch": {"budgetGB": 1}})
     summary = ctx.sip_storage()["summary"]
     left = re.sub("[⁨⁩]", "", summary["text"]["left"])
-    checks[f"the budget shows up ({left})"] = summary["hasBudget"] and "left of 1.00 GB" in left
+    checks[f"the budget shows up ({left})"] = summary["hasBudget"] and "left of 1 GB" in left
     return {"ok": all(checks.values()), "checks": checks}

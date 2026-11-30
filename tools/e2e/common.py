@@ -7,6 +7,7 @@ The browser comes from SIP_BROWSER, else AETHER_BIN, else ~/Applications/astrell
 firefox-esr. Pages are http:// only: the proxy refuses HTTPS, and that refusal is logged as a leak.
 """
 import base64
+import fcntl
 import http.server
 import json
 import os
@@ -29,11 +30,33 @@ SIP_ORIGIN = f"moz-extension://{UUID}"
 def find_browser():
     for name in ("SIP_BROWSER", "AETHER_BIN"):
         if os.environ.get(name):
-            return os.environ[name]
+            return without_policies(os.environ[name])
     path = os.path.expanduser("~/Applications/astrelle/aether")
     if os.path.exists(path):
-        return path
+        return without_policies(path)
     return shutil.which("firefox-esr") or sys.exit("No browser: set SIP_BROWSER")
+
+
+def without_policies(binary):
+    """The cases test Sip as in any Firefox, but an install with Astrelle's interface carries its
+    policies.json, which tells Sip it lives in Astrelle (no first run, Astrelle's media rules). So
+    they run a copy of the install without it, made once (a reflink copy where the disk allows,
+    which takes no space) and again when the install changes."""
+    install = os.path.dirname(os.path.realpath(binary))
+    if not os.path.lexists(os.path.join(install, "distribution", "policies.json")):
+        return binary
+    copy = os.path.expanduser("~/.cache/sip-e2e-browser")
+    source = f"{install} {os.path.getmtime(os.path.realpath(binary))}"
+    stamp = os.path.join(copy, ".sip-e2e-source")
+    with open(copy + ".lock", "w") as lock:   # cases start together: one makes the copy
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        if not os.path.exists(stamp) or open(stamp).read() != source:
+            shutil.rmtree(copy, ignore_errors=True)
+            subprocess.run(["cp", "-a", "--reflink=auto", install, copy], check=True)
+            os.remove(os.path.join(copy, "distribution", "policies.json"))
+            with open(stamp, "w") as f:
+                f.write(source)
+    return os.path.join(copy, os.path.basename(binary))
 
 
 def free_port():
@@ -302,7 +325,12 @@ class Context:
         with open(os.path.join(self.profile, "user.js"), "w") as f:
             for name, value in all_prefs.items():
                 f.write(pref_line(name, value))
-        env = dict(os.environ, MOZ_REMOTE_ALLOW_SYSTEM_ACCESS="1", XDG_DATA_HOME=os.path.join(self.profile, "xdg"))
+        # Astrelle's interface stays out too (an empty folder in its place): it sets Sip up itself
+        # and makes the browser follow Sip's autoplay saver, which these cases test Sip without.
+        no_ui = os.path.join(self.profile, "no-astrelle-ui")
+        os.makedirs(no_ui)
+        env = dict(os.environ, MOZ_REMOTE_ALLOW_SYSTEM_ACCESS="1", XDG_DATA_HOME=os.path.join(self.profile, "xdg"),
+                   ASTRELLE_UI=no_ui)
         self.proc = subprocess.Popen([find_browser(), "--headless", "--marionette", "--no-remote", "--profile", self.profile],
                                      env=env, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         try:
