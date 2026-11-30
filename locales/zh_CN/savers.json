@@ -1,0 +1,194 @@
+{
+  "level_off": {
+    "message": "关闭",
+    "description": "Saving level: saving paused"
+  },
+  "level_light": {
+    "message": "轻度",
+    "description": "Saving level"
+  },
+  "level_balanced": {
+    "message": "均衡",
+    "description": "Saving level (the default)"
+  },
+  "level_max": {
+    "message": "最大",
+    "description": "Saving level"
+  },
+  "level_custom": {
+    "message": "自定义",
+    "description": "Your own mix of savers, not one of the levels"
+  },
+  "level_default": {
+    "message": "默认",
+    "description": "Marks the default level"
+  },
+  "level_off_desc": {
+    "message": "已暂停省流。你的 YouTube 画质上限仍然有效。",
+    "description": "What Off does"
+  },
+  "level_light_desc": {
+    "message": "拦截耗流量的跟踪器。网页外观和播放一切照常。",
+    "description": "What Light does"
+  },
+  "level_balanced_desc": {
+    "message": "另外阻止视频自动播放和自动下载。",
+    "description": "What Balanced does"
+  },
+  "level_max_desc": {
+    "message": "另外拦截图片。网页会显得不完整；需要时可为某个网站重新显示图片。",
+    "description": "What Max does"
+  },
+  "level_custom_desc": {
+    "message": "你自己搭配的省流功能。",
+    "description": "What Custom means"
+  },
+  "saver_autoplay_name": {
+    "message": "阻止自动播放",
+    "description": "Saver name"
+  },
+  "saver_autoplay_saves": {
+    "message": "在你点播放之前，视频和声音不会播放，也不会下载。",
+    "description": "What the autoplay saver saves"
+  },
+  "saver_autoplay_breaks": {
+    "message": "部分播放器需要多点一次。你打开的 YouTube 视频照常播放。",
+    "description": "What the autoplay saver may break"
+  },
+  "saver_trackers_name": {
+    "message": "拦截耗流量的跟踪器",
+    "description": "Saver name"
+  },
+  "saver_trackers_saves": {
+    "message": "每个网页都会加载的广告和跟踪脚本。",
+    "description": "What the trackers saver saves"
+  },
+  "saver_trackers_breaks": {
+    "message": "很少影响网页，但“使用 Facebook 登录”按钮可能失效。想拦截更多内容，请使用 uBlock Origin。",
+    "description": "What the trackers saver may break"
+  },
+  "saver_images_name": {
+    "message": "拦截图片",
+    "description": "Saver name"
+  },
+  "saver_images_saves": {
+    "message": "照片和图片，往往是网页里最大的部分。",
+    "description": "What the images saver saves"
+  },
+  "saver_images_breaks": {
+    "message": "网页会显得不完整。可以用网站规则为某个网站重新显示图片。",
+    "description": "What the images saver may break"
+  },
+  "saver_fonts_name": {
+    "message": "拦截网络字体",
+    "description": "Saver name"
+  },
+  "saver_fonts_saves": {
+    "message": "网站在你第一次访问时下载的字体文件。",
+    "description": "What the fonts saver saves"
+  },
+  "saver_fonts_breaks": {
+    "message": "图标可能变成“menu”这样的文字，文本会使用系统字体。",
+    "description": "What the fonts saver may break"
+  },
+  "saver_saveData_name": {
+    "message": "请网站提供更轻的网页（Save-Data）",
+    "description": "Saver name"
+  },
+  "saver_saveData_saves": {
+    "message": "支持它的网站会发送更小的图片和视频。",
+    "description": "What Save-Data saves"
+  },
+  "saver_saveData_breaks": {
+    "message": "支持的网站不多，而且会让你的浏览器稍微更容易被区分出来。",
+    "description": "Save-Data's drawback (fingerprinting)"
+  },
+  "yt_choice_240": {
+    "message": "240p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_360": {
+    "message": "360p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_480": {
+    "message": "480p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_720": {
+    "message": "720p（高清）",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_1080": {
+    "message": "1080p（全高清）",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_0": {
+    "message": "不限",
+    "description": "YouTube quality choice"
+  },
+  "yt_cost_240": {
+    "message": "每小时 ≈ 0.2 GB",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_360": {
+    "message": "每小时 ≈ 0.3–0.4 GB",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_480": {
+    "message": "每小时 ≈ 0.5–0.7 GB",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_720": {
+    "message": "每小时 ≈ 1–1.5 GB",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_1080": {
+    "message": "每小时 ≈ 1.5–3.3 GB",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_0": {
+    "message": "每小时可达 3 GB 或更多",
+    "description": "What an hour of YouTube costs with no limit"
+  },
+  "yt_title": {
+    "message": "YouTube 画质",
+    "description": "Heading"
+  },
+  "yt_your_choice": {
+    "message": "你的选择",
+    "description": "Marks the person's YouTube choice"
+  },
+  "yt_applied_now": {
+    "message": "已立即生效",
+    "description": "After lowering the limit: the playing video changes now"
+  },
+  "yt_from_next": {
+    "message": "从下一个视频起生效",
+    "description": "After raising the limit: it applies from the next video"
+  },
+  "yt_levels_note": {
+    "message": "省流级别不会改变你的 YouTube 画质。",
+    "description": "Note under the YouTube choices"
+  },
+  "level_everything_light": {
+    "message": "包含“轻度”的全部功能",
+    "description": "Max/Balanced card: includes the level below"
+  },
+  "level_everything_balanced": {
+    "message": "包含“均衡”的全部功能",
+    "description": "Max card: includes Balanced"
+  },
+  "level_light_breaks": {
+    "message": "几乎没有；其他网站上的“使用 Facebook 登录”",
+    "description": "What Light may break"
+  },
+  "level_balanced_breaks": {
+    "message": "部分播放器需要多点一次",
+    "description": "What Balanced may break"
+  },
+  "level_max_breaks": {
+    "message": "网页没有图片；可逐个网站重新显示",
+    "description": "What Max may break"
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "ext_name": {
+    "message": "Sip — 省流量",
+    "description": "Add-on name"
+  },
+  "ext_short": {
+    "message": "Sip",
+    "description": "Short add-on name"
+  },
+  "ext_description": {
+    "message": "查看每个网站用了多少流量，守住每月套餐，砍掉浪费：自动播放、跟踪器等等。",
+    "description": "Add-on description in the add-ons manager"
+  },
+  "ext_action_title": {
+    "message": "Sip",
+    "description": "Toolbar button tooltip before Sip has started"
+  },
+  "locale_code": {
+    "message": "zh_CN",
+    "description": "The language this file is: en or ar"
+  },
+  "unit_B": {
+    "message": "B",
+    "description": "Bytes"
+  },
+  "unit_KB": {
+    "message": "KB",
+    "description": "Kilobytes (1,000 bytes)"
+  },
+  "unit_MB": {
+    "message": "MB",
+    "description": "Megabytes"
+  },
+  "unit_GB": {
+    "message": "GB",
+    "description": "Gigabytes (1,000,000,000 bytes)"
+  },
+  "unit_TB": {
+    "message": "TB",
+    "description": "Terabytes"
+  },
+  "fmt_size": {
+    "message": "$1 $2",
+    "description": "A size: $1 number, $2 unit"
+  },
+  "bucket_private": {
+    "message": "隐私窗口",
+    "description": "Usage from private windows, counted without site names"
+  },
+  "bucket_extensions": {
+    "message": "扩展",
+    "description": "Usage by add-ons, such as filter list updates"
+  },
+  "bucket_other": {
+    "message": "其他",
+    "description": "Usage with no site"
+  },
+  "sum_days__other": {
+    "message": "$1 天",
+    "description": "A number of days: $1"
+  },
+  "sum_days_left__other": {
+    "message": "还剩 $1 天",
+    "description": "$1 days left in the period"
+  },
+  "sum_hero_left": {
+    "message": "剩余 $1 · $2",
+    "description": "Popup headline: $1 data left, $2 days left (e.g. 17 days)"
+  },
+  "sum_hero_over": {
+    "message": "超出 $1 · $2",
+    "description": "Popup headline when over budget: $1 over, $2 days left"
+  },
+  "sum_hero_used": {
+    "message": "本周期已用：$1",
+    "description": "Headline without a budget: $1 used"
+  },
+  "sum_left": {
+    "message": "剩余 $1（共 $2）",
+    "description": "$1 left of a $2 budget"
+  },
+  "sum_over_by": {
+    "message": "超出 $1",
+    "description": "$1 over the budget"
+  },
+  "sum_today_share": {
+    "message": "今天 $1 / 今日额度 $2",
+    "description": "$1 used today, $2 today's fair share of what's left"
+  },
+  "sum_today": {
+    "message": "今天 $1",
+    "description": "$1 used today (no budget)"
+  },
+  "sum_over_tomorrow": {
+    "message": "超出 $1 · 明天 ≈ $2",
+    "description": "$1 over today's share; $2 tomorrow's share if today ends here"
+  },
+  "sum_over_today": {
+    "message": "超出今日额度 $1",
+    "description": "$1 over today's share, on the last day"
+  },
+  "sum_renews": {
+    "message": "$1 重置",
+    "description": "$1 the date the data renews, e.g. 1 Dec"
+  },
+  "sum_pace": {
+    "message": "按这个速度，大约 $1 用完（提前 $2）",
+    "description": "$1 a date; $2 days early, e.g. 5 days"
+  },
+  "sum_pace_ok": {
+    "message": "正常",
+    "description": "Pace pill: the projection stays within the budget"
+  },
+  "sum_pace_fast": {
+    "message": "用得太快",
+    "description": "Pace pill: at this pace the data runs out before renewal"
+  },
+  "sum_pace_over": {
+    "message": "已超套餐",
+    "description": "Pace pill: the budget is used up"
+  },
+  "sum_projection": {
+    "message": "按这个速度，到 $2 约用 $1",
+    "description": "$1 projected use, $2 the renewal date"
+  },
+  "sum_saved_req__other": {
+    "message": "已拦截 $1 个请求",
+    "description": "What Sip saved: $1 blocked requests"
+  },
+  "sum_saved_media__other": {
+    "message": "已阻止 $1 个视频",
+    "description": "What Sip saved: $1 videos stopped from playing on their own"
+  },
+  "sum_saved_est": {
+    "message": "约省下 $1",
+    "description": "An estimate of the data saved, $1"
+  },
+  "sum_join": {
+    "message": " · ",
+    "description": "Separator between parts of a line"
+  },
+  "sum_youtube": {
+    "message": "YouTube：最高 $1p",
+    "description": "$1 the highest YouTube quality in lines, e.g. 480"
+  },
+  "sum_youtube_none": {
+    "message": "YouTube：不限",
+    "description": "YouTube quality not limited"
+  },
+  "notif_level_title": {
+    "message": "流量已用 $1%",
+    "description": "Notification title: $1 percent used"
+  },
+  "notif_level_body": {
+    "message": "剩余 $1，还有 $2。用得最多的是 $3（$4）。",
+    "description": "$1 data left, $2 days left, $3 top site, $4 its use"
+  },
+  "notif_level_body_plain": {
+    "message": "剩余 $1，还有 $2。",
+    "description": "$1 data left, $2 days left"
+  },
+  "notif_full_title": {
+    "message": "$1 流量已全部用完",
+    "description": "$1 the budget, e.g. 50 GB"
+  },
+  "notif_full_body": {
+    "message": "在 $1 重置之前，运营商可能会降速或额外收费。请在 Sip 中开启“最大”级别。",
+    "description": "$1 the renewal date"
+  },
+  "notif_pace_title": {
+    "message": "按这个速度，流量会提前用完",
+    "description": "Weekly pace warning title"
+  },
+  "notif_pace_body": {
+    "message": "按这个速度，大约 $1 用完，比重置早 $2。本周期用得最多的是 $3。",
+    "description": "$1 run-out date, $2 days early, $3 top site"
+  },
+  "notif_pace_body_plain": {
+    "message": "按这个速度，大约 $1 用完，比重置早 $2。",
+    "description": "$1 run-out date, $2 days early"
+  },
+  "badge_title_budget": {
+    "message": "Sip：$1",
+    "description": "Toolbar tooltip: $1 the headline, e.g. 15.8 GB left · 17 days"
+  },
+  "badge_title_today": {
+    "message": "Sip：今天 $1",
+    "description": "Toolbar tooltip without a budget: $1 used today"
+  },
+  "badge_paused": {
+    "message": " · 已暂停省流",
+    "description": "Added to the tooltip while saving is paused"
+  }
+}
