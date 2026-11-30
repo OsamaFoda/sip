@@ -1,0 +1,1002 @@
+{
+  "badge_paused": {
+    "message": " · Sparen pausiert",
+    "description": "Added to the tooltip while saving is paused"
+  },
+  "badge_title_budget": {
+    "message": "Sip: $1",
+    "description": "Toolbar tooltip: $1 the headline, e.g. 15.8 GB left · 17 days"
+  },
+  "badge_title_today": {
+    "message": "Sip: heute $1",
+    "description": "Toolbar tooltip without a budget: $1 used today"
+  },
+  "bucket_extensions": {
+    "message": "Erweiterungen",
+    "description": "Usage by add-ons, such as filter list updates"
+  },
+  "bucket_other": {
+    "message": "Sonstiges",
+    "description": "Usage with no site"
+  },
+  "bucket_private": {
+    "message": "Private Fenster",
+    "description": "Usage from private windows, counted without site names"
+  },
+  "ext_action_title": {
+    "message": "Sip",
+    "description": "Toolbar button tooltip before Sip has started"
+  },
+  "ext_description": {
+    "message": "Sehen Sie, wie viele Daten jede Website verbraucht, bleiben Sie in Ihrem Monatsvolumen und sparen Sie unnötigen Verbrauch: Autoplay, Tracker und mehr.",
+    "description": "Add-on description in the add-ons manager"
+  },
+  "ext_name": {
+    "message": "Sip – Datensparer",
+    "description": "Add-on name"
+  },
+  "ext_short": {
+    "message": "Sip",
+    "description": "Short add-on name"
+  },
+  "first_budget_hint": {
+    "message": "Die Größe Ihres Tarifs oder der Anteil, den dieser Browser nutzen darf. Leer lassen für kein Limit.",
+    "description": "Field hint"
+  },
+  "first_button": {
+    "message": "Der Sip-Knopf ist in der Symbolleiste: Klicken Sie darauf, um zu sehen, was übrig ist.",
+    "description": "Note"
+  },
+  "first_button_android": {
+    "message": "Sip finden Sie im Firefox-Menü unter „Erweiterungen“: Tippen Sie darauf, um zu sehen, was übrig ist.",
+    "description": "Note, on Firefox for Android"
+  },
+  "first_done": {
+    "message": "Fertig",
+    "description": "Button"
+  },
+  "first_lead": {
+    "message": "Sip zählt die Daten, die dieser Browser verbraucht, und spart, wo es geht. Ein paar Fragen, und es kann losgehen.",
+    "description": "First-run lead"
+  },
+  "first_only_browser": {
+    "message": "Sip sieht nur diesen Browser. Ihr Handy und andere Apps verbrauchen auch Daten.",
+    "description": "Note"
+  },
+  "first_renews": {
+    "message": "Erneuert sich am Tag",
+    "description": "Field"
+  },
+  "first_renews_hint": {
+    "message": "Der Tag im Monat, an dem Ihr Volumen neu startet.",
+    "description": "Field hint"
+  },
+  "first_title": {
+    "message": "Willkommen bei Sip",
+    "description": "First-run heading"
+  },
+  "first_used": {
+    "message": "Bisher verbraucht in diesem Zeitraum (optional)",
+    "description": "Field"
+  },
+  "first_used_hint": {
+    "message": "Was Ihr Anbieter als verbraucht anzeigt, damit das Volumen richtig startet.",
+    "description": "Field hint"
+  },
+  "fmt_size": {
+    "message": "$1 $2",
+    "description": "A size: $1 number, $2 unit"
+  },
+  "level_balanced": {
+    "message": "Ausgewogen",
+    "description": "Saving level (the default)"
+  },
+  "level_balanced_breaks": {
+    "message": "Manche Player brauchen einen zweiten Klick",
+    "description": "What Balanced may break"
+  },
+  "level_balanced_desc": {
+    "message": "Verhindert außerdem, dass Videos von selbst starten und laden.",
+    "description": "What Balanced does"
+  },
+  "level_custom": {
+    "message": "Eigene",
+    "description": "Your own mix of savers, not one of the levels"
+  },
+  "level_custom_desc": {
+    "message": "Ihre eigene Auswahl an Sparfunktionen.",
+    "description": "What Custom means"
+  },
+  "level_default": {
+    "message": "Standard",
+    "description": "Marks the default level"
+  },
+  "level_everything_balanced": {
+    "message": "Alles aus Ausgewogen",
+    "description": "Max card: includes Balanced"
+  },
+  "level_everything_light": {
+    "message": "Alles aus Leicht",
+    "description": "Max/Balanced card: includes the level below"
+  },
+  "level_light": {
+    "message": "Leicht",
+    "description": "Saving level"
+  },
+  "level_light_breaks": {
+    "message": "Kaum etwas; „Mit Facebook anmelden“ auf anderen Websites",
+    "description": "What Light may break"
+  },
+  "level_light_desc": {
+    "message": "Blockiert schwere Tracker. Seiten sehen aus und laufen wie gewohnt.",
+    "description": "What Light does"
+  },
+  "level_max": {
+    "message": "Max",
+    "description": "Saving level"
+  },
+  "level_max_breaks": {
+    "message": "Seiten wirken kahl; Bilder pro Website wieder einschalten",
+    "description": "What Max may break"
+  },
+  "level_max_desc": {
+    "message": "Blockiert außerdem Bilder. Seiten wirken unfertig; schalten Sie Bilder für eine Website, die Sie brauchen, wieder ein.",
+    "description": "What Max does"
+  },
+  "level_off": {
+    "message": "Aus",
+    "description": "Saving level: saving paused"
+  },
+  "level_off_desc": {
+    "message": "Das Sparen ist pausiert. Ihr YouTube-Limit bleibt aktiv.",
+    "description": "What Off does"
+  },
+  "locale_code": {
+    "message": "de",
+    "description": "The language this file is: en or ar"
+  },
+  "notif_full_body": {
+    "message": "Ihr Anbieter kann Sie drosseln oder extra berechnen, bis das Volumen am $1 neu startet. Schalten Sie in Sip die Stufe Max ein.",
+    "description": "$1 the renewal date"
+  },
+  "notif_full_title": {
+    "message": "Sie haben Ihre $1 komplett verbraucht",
+    "description": "$1 the budget, e.g. 50 GB"
+  },
+  "notif_level_body": {
+    "message": "Noch $1 für $2. Am meisten ging an $3 ($4).",
+    "description": "$1 data left, $2 days left, $3 top site, $4 its use"
+  },
+  "notif_level_body_plain": {
+    "message": "Noch $1 für $2.",
+    "description": "$1 data left, $2 days left"
+  },
+  "notif_level_title": {
+    "message": "$1 % Ihres Datenvolumens verbraucht",
+    "description": "Notification title: $1 percent used"
+  },
+  "notif_pace_body": {
+    "message": "In diesem Tempo ist es um den $1 aufgebraucht, $2 vor dem Neustart. Am meisten ging in diesem Zeitraum an $3.",
+    "description": "$1 run-out date, $2 days early, $3 top site"
+  },
+  "notif_pace_body_plain": {
+    "message": "In diesem Tempo ist es um den $1 aufgebraucht, $2 vor dem Neustart.",
+    "description": "$1 run-out date, $2 days early"
+  },
+  "notif_pace_title": {
+    "message": "In diesem Tempo reicht Ihr Volumen nicht",
+    "description": "Weekly pace warning title"
+  },
+  "opt_accuracy": {
+    "message": "Wie genau ist das?",
+    "description": "Section"
+  },
+  "opt_accuracy_lead": {
+    "message": "Sip zählt, was dieser Browser sendet und empfängt, anhand der Byte-Zählung von Firefox selbst. Manche Daten laufen nie durch ihn.",
+    "description": "Section lead"
+  },
+  "opt_add": {
+    "message": "Hinzufügen",
+    "description": "Button"
+  },
+  "opt_add_all": {
+    "message": "Dort alle Sparfunktionen ausschalten",
+    "description": "Preset"
+  },
+  "opt_add_autoplay": {
+    "message": "Ihre Videos automatisch abspielen",
+    "description": "Preset"
+  },
+  "opt_add_block_images": {
+    "message": "Ihre Bilder blockieren",
+    "description": "Preset"
+  },
+  "opt_add_error": {
+    "message": "Das ist keine Website-Adresse wie example.com.",
+    "description": "Error"
+  },
+  "opt_add_images": {
+    "message": "Ihre Bilder zeigen",
+    "description": "Preset"
+  },
+  "opt_add_placeholder": {
+    "message": "Website hinzufügen, z. B. example.com",
+    "description": "Field placeholder"
+  },
+  "opt_add_site": {
+    "message": "Website hinzufügen",
+    "description": "Field name"
+  },
+  "opt_add_what": {
+    "message": "Was dort ändern",
+    "description": "Select name"
+  },
+  "opt_astrelle_autoplay": {
+    "message": "In Astrelle richten sich das Autoplay und Vorladen des Browsers selbst danach.",
+    "description": "Shown in Astrelle"
+  },
+  "opt_budget": {
+    "message": "Monatsvolumen",
+    "description": "Field"
+  },
+  "opt_budget_hint": {
+    "message": "Die Größe Ihres Tarifs oder der Anteil, den dieser Browser nutzen darf. Leer heißt: kein Limit.",
+    "description": "Field hint"
+  },
+  "opt_clear": {
+    "message": "Löschen",
+    "description": "Button"
+  },
+  "opt_counted": {
+    "message": "Gezählt",
+    "description": "Heading"
+  },
+  "opt_counted_elsewhere": {
+    "message": "Anderswo gezählt: $1",
+    "description": "$1 the correction, e.g. +2.00 GB"
+  },
+  "opt_counted_pages": {
+    "message": "Seiten, Videos und Downloads",
+    "description": "Counted"
+  },
+  "opt_counted_private": {
+    "message": "Private Fenster, wenn erlaubt",
+    "description": "Counted"
+  },
+  "opt_counted_stopped": {
+    "message": "Abgebrochene Übertragungen",
+    "description": "Counted"
+  },
+  "opt_counted_uploads": {
+    "message": "Uploads und Header",
+    "description": "Counted"
+  },
+  "opt_counting": {
+    "message": "Zählung",
+    "description": "Section"
+  },
+  "opt_custom_note": {
+    "message": "Ihre Sparfunktionen sind eine eigene Mischung, daher ist keine Stufe gewählt.",
+    "description": "Shown for a custom mix"
+  },
+  "opt_data": {
+    "message": "Ihre Daten",
+    "description": "Section"
+  },
+  "opt_day": {
+    "message": "Tag",
+    "description": "Day of the month"
+  },
+  "opt_days_unit": {
+    "message": "Tage",
+    "description": "After the number of days"
+  },
+  "opt_delete_history": {
+    "message": "Verlauf löschen",
+    "description": "Button"
+  },
+  "opt_every": {
+    "message": "Alle",
+    "description": "Every N days"
+  },
+  "opt_footer": {
+    "message": "Sip 1.1 · Freie Software unter der MPL-2.0",
+    "description": "Footer"
+  },
+  "opt_from": {
+    "message": "Ab",
+    "description": "Start date"
+  },
+  "opt_history": {
+    "message": "Verlauf",
+    "description": "Field"
+  },
+  "opt_history_hint": {
+    "message": "Zwei Monate Tagessummen pro Website, gespeichert auf diesem Gerät. Sip sendet nichts irgendwohin.",
+    "description": "Field hint"
+  },
+  "opt_lang_auto": {
+    "message": "Automatisch",
+    "description": "Language: follow the browser"
+  },
+  "opt_language": {
+    "message": "Sprache",
+    "description": "Section"
+  },
+  "opt_left_now": {
+    "message": "Oder: was laut Anbieter noch übrig ist",
+    "description": "Field"
+  },
+  "opt_left_now_hint": {
+    "message": "Braucht Ihr Monatsvolumen oben.",
+    "description": "Field hint"
+  },
+  "opt_level": {
+    "message": "Sparstufe",
+    "description": "Section"
+  },
+  "opt_level_lead": {
+    "message": "Eine Wahl dafür, wie stark Sip spart. Unten können Sie trotzdem jede Sparfunktion selbst einstellen.",
+    "description": "Section lead"
+  },
+  "opt_locked_note": {
+    "message": "Stufen ändern nie Ihre YouTube-Qualität. Sie bleibt bei $1, wie Sie es gewählt haben.",
+    "description": "$1 the chosen quality, e.g. 480p"
+  },
+  "opt_may_break": {
+    "message": "Kann stören",
+    "description": "Label before what a saver may break"
+  },
+  "opt_nc_calls": {
+    "message": "Videoanrufe und Live-Verbindungen",
+    "description": "Not counted"
+  },
+  "opt_nc_other": {
+    "message": "Andere Apps und Geräte",
+    "description": "Not counted"
+  },
+  "opt_nc_overhead": {
+    "message": "Verschlüsselung und Pakete",
+    "description": "Not counted"
+  },
+  "opt_nc_updates": {
+    "message": "Browser- und Add-on-Updates",
+    "description": "Not counted"
+  },
+  "opt_no_rules": {
+    "message": "Noch keine Website-Regeln.",
+    "description": "Empty list"
+  },
+  "opt_not_counted": {
+    "message": "Nicht gezählt",
+    "description": "Heading"
+  },
+  "opt_notify": {
+    "message": "Benachrichtigungen",
+    "description": "Section"
+  },
+  "opt_notify_lead": {
+    "message": "Klicken Sie auf eine, um Sip zu öffnen.",
+    "description": "Section lead"
+  },
+  "opt_notify_levels": {
+    "message": "Bei 75 %, 90 % und 100 % Ihres Tarifs",
+    "description": "Switch"
+  },
+  "opt_notify_pace": {
+    "message": "Wenn Ihr Volumen in diesem Tempo nicht reicht",
+    "description": "Switch"
+  },
+  "opt_notify_pace_hint": {
+    "message": "Mehr als 3 Tage vor der Erneuerung; höchstens einmal pro Woche.",
+    "description": "Switch hint"
+  },
+  "opt_notify_sample": {
+    "message": "So sieht eine aus",
+    "description": "Above the sample"
+  },
+  "opt_overhead": {
+    "message": "Netzwerk-Overhead (Schätzung)",
+    "description": "Field"
+  },
+  "opt_overhead_covers": {
+    "message": "die Overhead-Schätzung gleicht es aus",
+    "description": "Which way the error goes"
+  },
+  "opt_overhead_hint": {
+    "message": "Ihr Anbieter zählt auch Verschlüsselung und Paket-Header mit, die ein Browser nie sieht. Sip rechnet diesen Anteil nur für das Volumen hinzu; die Zahlen pro Website bleiben wie gemessen.",
+    "description": "Field hint"
+  },
+  "opt_paused": {
+    "message": "Das Sparen ist pausiert.",
+    "description": "Shown while paused"
+  },
+  "opt_period_days": {
+    "message": "Alle paar Tage",
+    "description": "Period kind"
+  },
+  "opt_period_monthly": {
+    "message": "An einem Tag im Monat",
+    "description": "Period kind"
+  },
+  "opt_plan": {
+    "message": "Ihr Tarif",
+    "description": "Section"
+  },
+  "opt_plan_lead": {
+    "message": "$1 · $2",
+    "description": "$1 'Renews 1 Dec', $2 '18 days left'"
+  },
+  "opt_private": {
+    "message": "Private Fenster",
+    "description": "Section"
+  },
+  "opt_private_off": {
+    "message": "Nicht gezählt. Um sie zu zählen, öffnen Sie „Add-ons und Themes“, wählen Sie Sip und erlauben Sie es in privaten Fenstern.",
+    "description": "Private windows not allowed"
+  },
+  "opt_private_off_android": {
+    "message": "Nicht gezählt. Um sie zu zählen, öffnen Sie das Firefox-Menü, dann „Erweiterungen“, wählen Sie Sip und erlauben Sie es im privaten Modus.",
+    "description": "Private tabs not allowed, on Firefox for Android"
+  },
+  "opt_private_on": {
+    "message": "Gezählt, als eine Summe ohne Website-Namen.",
+    "description": "Private windows allowed"
+  },
+  "opt_reads_low": {
+    "message": "Sip zählt zu wenig",
+    "description": "Which way the error goes"
+  },
+  "opt_remove_site": {
+    "message": "Regeln für $1 entfernen",
+    "description": "$1 a site"
+  },
+  "opt_renewed_early": {
+    "message": "Früher erneuert?",
+    "description": "Field"
+  },
+  "opt_renewed_early_hint": {
+    "message": "Startet ab heute einen neuen Zeitraum. Ihr Verlauf bleibt erhalten.",
+    "description": "Field hint"
+  },
+  "opt_renews": {
+    "message": "Erneuerung",
+    "description": "Field"
+  },
+  "opt_resume": {
+    "message": "Sparen fortsetzen",
+    "description": "Button"
+  },
+  "opt_rule_autoplay_off": {
+    "message": "Autoplay erlaubt",
+    "description": "Rule state"
+  },
+  "opt_rule_autoplay_on": {
+    "message": "Autoplay gestoppt",
+    "description": "Rule state"
+  },
+  "opt_rule_fonts_off": {
+    "message": "Schriften sichtbar",
+    "description": "Rule state"
+  },
+  "opt_rule_fonts_on": {
+    "message": "Schriften blockiert",
+    "description": "Rule state"
+  },
+  "opt_rule_images_off": {
+    "message": "Bilder sichtbar",
+    "description": "Rule state"
+  },
+  "opt_rule_images_on": {
+    "message": "Bilder blockiert",
+    "description": "Rule state"
+  },
+  "opt_rule_trackers_off": {
+    "message": "Tracker erlaubt",
+    "description": "Rule state"
+  },
+  "opt_rule_trackers_on": {
+    "message": "Tracker blockiert",
+    "description": "Rule state"
+  },
+  "opt_savers": {
+    "message": "Sparfunktionen",
+    "description": "Section"
+  },
+  "opt_savers_lead": {
+    "message": "Jede für sich. Änderungen gelten für Seiten, die Sie öffnen oder neu laden.",
+    "description": "Section lead"
+  },
+  "opt_saves": {
+    "message": "Spart",
+    "description": "Label before what a saver saves"
+  },
+  "opt_saves_as_you_go": {
+    "message": "Änderungen werden sofort gespeichert",
+    "description": "Note in the header"
+  },
+  "opt_sections": {
+    "message": "Bereiche",
+    "description": "The section list's name"
+  },
+  "opt_set": {
+    "message": "Übernehmen",
+    "description": "Button"
+  },
+  "opt_sites": {
+    "message": "Website-Regeln",
+    "description": "Section"
+  },
+  "opt_sites_lead": {
+    "message": "Websites, auf denen Sie geändert haben, was Sip tut. Stellen Sie das im Sip-Fenster ein, während Sie auf der Website sind, oder hier.",
+    "description": "Section lead"
+  },
+  "opt_source": {
+    "message": "Quellcode",
+    "description": "Link"
+  },
+  "opt_subtitle": {
+    "message": "Nur für diesen Browser. Ihr Handy und andere Apps verbrauchen auch Daten.",
+    "description": "Under the title"
+  },
+  "opt_title": {
+    "message": "Sip-Einstellungen",
+    "description": "Page title"
+  },
+  "opt_units": {
+    "message": "Einheiten",
+    "description": "Field"
+  },
+  "opt_units_line": {
+    "message": "1 GB = 1.000.000.000 Bytes, so wie Anbieter zählen.",
+    "description": "Read-only units line"
+  },
+  "opt_used_so_far": {
+    "message": "Bisher verbraucht in diesem Zeitraum",
+    "description": "Field"
+  },
+  "opt_used_so_far_hint": {
+    "message": "Was Ihr Anbieter als verbraucht anzeigt, andere Geräte eingeschlossen. Sip zählt ab jetzt den Rest.",
+    "description": "Field hint"
+  },
+  "opt_verdict": {
+    "message": "Sip liegt eher zu niedrig. Der Zähler Ihres Anbieters ist der offizielle: Schauen Sie ab und zu nach und tragen Sie ihn unter „Ihr Tarif“ ein.",
+    "description": "Accuracy verdict"
+  },
+  "opt_youtube_lead": {
+    "message": "Sip hält Videos auf dieser Qualität oder darunter. Nur Sie ändern sie, Sparstufen nie. Sie finden sie auch im Sip-Fenster auf YouTube.",
+    "description": "Section lead"
+  },
+  "opt_youtube_max": {
+    "message": "Höchste YouTube-Qualität",
+    "description": "Section"
+  },
+  "popup_blocked__one": {
+    "message": "$1 blockiert",
+    "description": "What Sip saved: $1 requests blocked"
+  },
+  "popup_blocked__other": {
+    "message": "$1 blockiert",
+    "description": "What Sip saved: $1 requests blocked"
+  },
+  "popup_change": {
+    "message": "Ändern",
+    "description": "Link to the YouTube setting"
+  },
+  "popup_chip_autoplay": {
+    "message": "Autoplay",
+    "description": "Saver chip"
+  },
+  "popup_chip_fonts": {
+    "message": "Schriften",
+    "description": "Saver chip"
+  },
+  "popup_chip_images": {
+    "message": "Bilder",
+    "description": "Saver chip"
+  },
+  "popup_chip_trackers": {
+    "message": "Tracker",
+    "description": "Saver chip"
+  },
+  "popup_confirm_again": {
+    "message": "Zum Bestätigen erneut klicken",
+    "description": "A button asking for a second click"
+  },
+  "popup_finish_setup": {
+    "message": "Einrichtung abschließen",
+    "description": "Button: open the first-run setup"
+  },
+  "popup_grant": {
+    "message": "Erlauben",
+    "description": "Button: grant access to all sites"
+  },
+  "popup_hint_access": {
+    "message": "Sip sieht den Datenverkehr dieses Browsers noch nicht.",
+    "description": "Shown without site access"
+  },
+  "popup_hint_private": {
+    "message": "Private Fenster werden nicht gezählt.",
+    "description": "Shown when Sip can't run in private windows"
+  },
+  "popup_hint_private_how": {
+    "message": "So werden sie gezählt",
+    "description": "Link to how to allow private windows"
+  },
+  "popup_hint_setup": {
+    "message": "Erzählen Sie Sip von Ihrem Tarif, damit es Sie rechtzeitig warnt.",
+    "description": "Shown until first run is done"
+  },
+  "popup_left_of": {
+    "message": "übrig von $1",
+    "description": "After the figure left; $1 the budget"
+  },
+  "popup_level_label": {
+    "message": "Sparstufe",
+    "description": "The level control's name"
+  },
+  "popup_meter_label": {
+    "message": "Verbrauch in diesem Zeitraum",
+    "description": "The bar's name"
+  },
+  "popup_no_sites": {
+    "message": "Noch nichts verbraucht.",
+    "description": "Empty top-sites list"
+  },
+  "popup_over_carrier": {
+    "message": "Ihr Anbieter kann Sie jetzt drosseln.",
+    "description": "Shown when the budget is used up"
+  },
+  "popup_over_of": {
+    "message": "über Ihren $1",
+    "description": "After the figure over; $1 the budget"
+  },
+  "popup_period_label": {
+    "message": "Dieser Zeitraum",
+    "description": "The headline card's name"
+  },
+  "popup_private_tab": {
+    "message": "Privates Fenster: gezählt ohne Website-Namen.",
+    "description": "On a private tab"
+  },
+  "popup_projection": {
+    "message": "≈ $1 bis $2",
+    "description": "Under the bar: $1 projected use by $2 the renewal date"
+  },
+  "popup_reload": {
+    "message": "Neu laden zum Anwenden",
+    "description": "Button: reload the tab after a change"
+  },
+  "popup_renewed_today": {
+    "message": "Heute erneuert",
+    "description": "Button: the plan renewed today"
+  },
+  "popup_reset_site": {
+    "message": "Auf Standard zurücksetzen",
+    "description": "Button: remove this site's rule"
+  },
+  "popup_runs_out": {
+    "message": "Leer ≈ $1, $2 zu früh",
+    "description": "Under the bar when the pace is too fast: $1 a date, $2 days"
+  },
+  "popup_saving_here": {
+    "message": "Sparen auf dieser Website",
+    "description": "The saver chips' group name"
+  },
+  "popup_set_budget": {
+    "message": "Monatsvolumen festlegen",
+    "description": "Link when there is no budget"
+  },
+  "popup_settings": {
+    "message": "Einstellungen",
+    "description": "Button: open Sip's settings"
+  },
+  "popup_site_label": {
+    "message": "Diese Website",
+    "description": "The site card's name"
+  },
+  "popup_site_rule": {
+    "message": "Diese Website hat eine eigene Regel.",
+    "description": "Shown when a site rule applies"
+  },
+  "popup_site_savers": {
+    "message": "Sparen auf der Website",
+    "description": "Disclosure for a site's savers on YouTube"
+  },
+  "popup_site_use": {
+    "message": "Heute $1 · Zeitraum $2",
+    "description": "This site's use"
+  },
+  "popup_this_period": {
+    "message": "Dieser Zeitraum",
+    "description": "Top sites over the billing period"
+  },
+  "popup_tip_max": {
+    "message": "Mit der Stufe Max reicht es länger.",
+    "description": "Tip when the pace is too fast"
+  },
+  "popup_today": {
+    "message": "Heute",
+    "description": "Today's line, and the top-sites switch"
+  },
+  "popup_today_share": {
+    "message": "$1 von $2 Anteil",
+    "description": "$1 used today, $2 today's share"
+  },
+  "popup_top_sites": {
+    "message": "Größte Verbraucher",
+    "description": "Heading"
+  },
+  "popup_use_max": {
+    "message": "Max nutzen",
+    "description": "Button: switch to the Max level"
+  },
+  "popup_used": {
+    "message": "$1 verbraucht",
+    "description": "Under the bar; $1 used this period"
+  },
+  "popup_used_period": {
+    "message": "verbraucht in diesem Zeitraum",
+    "description": "After the headline figure, without a budget"
+  },
+  "popup_yt_title": {
+    "message": "Videoqualität · Ihre Wahl",
+    "description": "Heading of the YouTube switcher"
+  },
+  "saver_autoplay_breaks": {
+    "message": "Manche Player brauchen einen zweiten Klick. YouTube-Videos, die Sie öffnen, laufen trotzdem.",
+    "description": "What the autoplay saver may break"
+  },
+  "saver_autoplay_name": {
+    "message": "Autoplay stoppen",
+    "description": "Saver name"
+  },
+  "saver_autoplay_saves": {
+    "message": "Videos und Ton starten und laden erst, wenn Sie auf Abspielen tippen.",
+    "description": "What the autoplay saver saves"
+  },
+  "saver_fonts_breaks": {
+    "message": "Symbole können zu Wörtern wie „menu“ werden, und Text erscheint in den Schriften Ihres Systems.",
+    "description": "What the fonts saver may break"
+  },
+  "saver_fonts_name": {
+    "message": "Webschriften blockieren",
+    "description": "Saver name"
+  },
+  "saver_fonts_saves": {
+    "message": "Schriftdateien, die eine Website beim ersten Besuch lädt.",
+    "description": "What the fonts saver saves"
+  },
+  "saver_images_breaks": {
+    "message": "Seiten wirken unfertig. Mit einer Website-Regel schalten Sie Bilder für eine Website wieder ein.",
+    "description": "What the images saver may break"
+  },
+  "saver_images_name": {
+    "message": "Bilder blockieren",
+    "description": "Saver name"
+  },
+  "saver_images_saves": {
+    "message": "Fotos und Bilder, oft der größte Teil einer Seite.",
+    "description": "What the images saver saves"
+  },
+  "saver_saveData_breaks": {
+    "message": "Wenige Websites beachten es, und Ihr Browser lässt sich etwas leichter von anderen unterscheiden.",
+    "description": "Save-Data's drawback (fingerprinting)"
+  },
+  "saver_saveData_name": {
+    "message": "Websites um leichtere Seiten bitten (Save-Data)",
+    "description": "Saver name"
+  },
+  "saver_saveData_saves": {
+    "message": "Websites, die es beachten, schicken kleinere Bilder und Videos.",
+    "description": "What Save-Data saves"
+  },
+  "saver_trackers_breaks": {
+    "message": "Macht selten etwas kaputt, aber „Mit Facebook anmelden“-Knöpfe funktionieren vielleicht nicht. Für viel mehr Blockieren nutzen Sie uBlock Origin.",
+    "description": "What the trackers saver may break"
+  },
+  "saver_trackers_name": {
+    "message": "Schwere Tracker blockieren",
+    "description": "Saver name"
+  },
+  "saver_trackers_saves": {
+    "message": "Werbung und Tracking-Skripte, die auf Seite um Seite laden.",
+    "description": "What the trackers saver saves"
+  },
+  "sum_days__one": {
+    "message": "$1 Tag",
+    "description": "A number of days: $1"
+  },
+  "sum_days__other": {
+    "message": "$1 Tage",
+    "description": "A number of days: $1"
+  },
+  "sum_days_left__one": {
+    "message": "noch $1 Tag",
+    "description": "$1 days left in the period"
+  },
+  "sum_days_left__other": {
+    "message": "noch $1 Tage",
+    "description": "$1 days left in the period"
+  },
+  "sum_hero_left": {
+    "message": "$1 übrig · $2",
+    "description": "Popup headline: $1 data left, $2 days left (e.g. 17 days)"
+  },
+  "sum_hero_over": {
+    "message": "$1 zu viel · $2",
+    "description": "Popup headline when over budget: $1 over, $2 days left"
+  },
+  "sum_hero_used": {
+    "message": "Verbraucht in diesem Zeitraum: $1",
+    "description": "Headline without a budget: $1 used"
+  },
+  "sum_join": {
+    "message": " · ",
+    "description": "Separator between parts of a line"
+  },
+  "sum_left": {
+    "message": "$1 von $2 übrig",
+    "description": "$1 left of a $2 budget"
+  },
+  "sum_over_by": {
+    "message": "$1 zu viel",
+    "description": "$1 over the budget"
+  },
+  "sum_over_today": {
+    "message": "$1 über dem heutigen Anteil",
+    "description": "$1 over today's share, on the last day"
+  },
+  "sum_over_tomorrow": {
+    "message": "$1 zu viel · morgen ≈ $2",
+    "description": "$1 over today's share; $2 tomorrow's share if today ends here"
+  },
+  "sum_pace": {
+    "message": "In diesem Tempo ist es um den $1 aufgebraucht ($2 zu früh)",
+    "description": "$1 a date; $2 days early, e.g. 5 days"
+  },
+  "sum_pace_fast": {
+    "message": "Zu schnell",
+    "description": "Pace pill: at this pace the data runs out before renewal"
+  },
+  "sum_pace_ok": {
+    "message": "Im Plan",
+    "description": "Pace pill: the projection stays within the budget"
+  },
+  "sum_pace_over": {
+    "message": "Volumen überschritten",
+    "description": "Pace pill: the budget is used up"
+  },
+  "sum_projection": {
+    "message": "≈ $1 bis $2 in diesem Tempo",
+    "description": "$1 projected use, $2 the renewal date"
+  },
+  "sum_renews": {
+    "message": "Erneuert am $1",
+    "description": "$1 the date the data renews, e.g. 1 Dec"
+  },
+  "sum_saved_est": {
+    "message": "≈ $1 gespart",
+    "description": "An estimate of the data saved, $1"
+  },
+  "sum_saved_media__one": {
+    "message": "$1 Video gestoppt",
+    "description": "What Sip saved: $1 videos stopped from playing on their own"
+  },
+  "sum_saved_media__other": {
+    "message": "$1 Videos gestoppt",
+    "description": "What Sip saved: $1 videos stopped from playing on their own"
+  },
+  "sum_saved_req__one": {
+    "message": "$1 Anfrage blockiert",
+    "description": "What Sip saved: $1 blocked requests"
+  },
+  "sum_saved_req__other": {
+    "message": "$1 Anfragen blockiert",
+    "description": "What Sip saved: $1 blocked requests"
+  },
+  "sum_today": {
+    "message": "Heute $1",
+    "description": "$1 used today (no budget)"
+  },
+  "sum_today_share": {
+    "message": "Heute $1 von $2 Tagesanteil",
+    "description": "$1 used today, $2 today's fair share of what's left"
+  },
+  "sum_youtube": {
+    "message": "YouTube: bis $1p",
+    "description": "$1 the highest YouTube quality in lines, e.g. 480"
+  },
+  "sum_youtube_none": {
+    "message": "YouTube: ohne Limit",
+    "description": "YouTube quality not limited"
+  },
+  "unit_B": {
+    "message": "B",
+    "description": "Bytes"
+  },
+  "unit_GB": {
+    "message": "GB",
+    "description": "Gigabytes (1,000,000,000 bytes)"
+  },
+  "unit_KB": {
+    "message": "KB",
+    "description": "Kilobytes (1,000 bytes)"
+  },
+  "unit_MB": {
+    "message": "MB",
+    "description": "Megabytes"
+  },
+  "unit_TB": {
+    "message": "TB",
+    "description": "Terabytes"
+  },
+  "yt_applied_now": {
+    "message": "Sofort aktiv",
+    "description": "After lowering the limit: the playing video changes now"
+  },
+  "yt_choice_0": {
+    "message": "Ohne Limit",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_1080": {
+    "message": "1080p (Full HD)",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_240": {
+    "message": "240p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_360": {
+    "message": "360p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_480": {
+    "message": "480p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_720": {
+    "message": "720p (HD)",
+    "description": "YouTube quality choice"
+  },
+  "yt_cost_0": {
+    "message": "bis zu 3 GB pro Stunde oder mehr",
+    "description": "What an hour of YouTube costs with no limit"
+  },
+  "yt_cost_1080": {
+    "message": "≈ 1,5–3,3 GB pro Stunde",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_240": {
+    "message": "≈ 0,2 GB pro Stunde",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_360": {
+    "message": "≈ 0,3–0,4 GB pro Stunde",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_480": {
+    "message": "≈ 0,5–0,7 GB pro Stunde",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_720": {
+    "message": "≈ 1–1,5 GB pro Stunde",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_from_next": {
+    "message": "Ab dem nächsten Video",
+    "description": "After raising the limit: it applies from the next video"
+  },
+  "yt_levels_note": {
+    "message": "Sparstufen ändern nie Ihre YouTube-Qualität.",
+    "description": "Note under the YouTube choices"
+  },
+  "yt_title": {
+    "message": "YouTube-Qualität",
+    "description": "Heading"
+  },
+  "yt_your_choice": {
+    "message": "Ihre Wahl",
+    "description": "Marks the person's YouTube choice"
+  }
+}
