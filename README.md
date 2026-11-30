@@ -21,7 +21,8 @@ on computers and on Android phones (and Astrelle, which bundles it). Everything 
   Saving levels never change it.
 - **What Sip saved:** requests blocked, videos stopped, and an estimate of the data, from
   averages measured in this browser.
-- English and Arabic (right to left), light and dark.
+- Eleven languages: English, Arabic (right to left), French, German, Spanish, Brazilian
+  Portuguese, Italian, Turkish, Russian, Simplified Chinese and Japanese; light and dark.
 
 ## How accurate is it?
 
