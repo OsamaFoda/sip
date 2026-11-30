@@ -158,9 +158,13 @@ def main():
         for shot in sorted(glob.glob(os.path.join(ROOT, "store", "screenshots", "*.png"))):
             call("POST", f"/addons/addon/{ADDON_ID}/previews/", files={"image": shot})
             print("screenshot:", os.path.basename(shot))
+    # A new add-on answers with the add-on and its version inside; a new version answers with
+    # itself, where "version" is just its number.
+    details = result.get("current_version") or result.get("version")
+    details = details if isinstance(details, dict) else result
     record = {"at": time.strftime("%Y-%m-%d %H:%M"), "version": version, "slug": result.get("slug", SLUG),
               "url": result.get("url"), "status": result.get("status"),
-              "version_status": (result.get("current_version") or result.get("version") or result).get("file", {}).get("status")}
+              "version_status": details.get("file", {}).get("status")}
     with open(os.path.join(ROOT, "store", "amo-submission.json"), "w") as f:
         json.dump(record, f, indent=2)
     print(json.dumps(record, indent=2))
