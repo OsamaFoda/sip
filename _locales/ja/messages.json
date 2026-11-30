@@ -1,0 +1,982 @@
+{
+  "badge_paused": {
+    "message": " · 節約を一時停止中",
+    "description": "Added to the tooltip while saving is paused"
+  },
+  "badge_title_budget": {
+    "message": "Sip: $1",
+    "description": "Toolbar tooltip: $1 the headline, e.g. 15.8 GB left · 17 days"
+  },
+  "badge_title_today": {
+    "message": "Sip: 今日 $1",
+    "description": "Toolbar tooltip without a budget: $1 used today"
+  },
+  "bucket_extensions": {
+    "message": "拡張機能",
+    "description": "Usage by add-ons, such as filter list updates"
+  },
+  "bucket_other": {
+    "message": "その他",
+    "description": "Usage with no site"
+  },
+  "bucket_private": {
+    "message": "プライベートウィンドウ",
+    "description": "Usage from private windows, counted without site names"
+  },
+  "ext_action_title": {
+    "message": "Sip",
+    "description": "Toolbar button tooltip before Sip has started"
+  },
+  "ext_description": {
+    "message": "サイトごとのデータ使用量がわかり、月のプランの範囲に収め、自動再生やトラッカーなどのムダを減らします。",
+    "description": "Add-on description in the add-ons manager"
+  },
+  "ext_name": {
+    "message": "Sip — データ節約",
+    "description": "Add-on name"
+  },
+  "ext_short": {
+    "message": "Sip",
+    "description": "Short add-on name"
+  },
+  "first_budget_hint": {
+    "message": "プランの容量、またはこのブラウザーが使ってよい分。上限なしなら空欄のままにしてください。",
+    "description": "Field hint"
+  },
+  "first_button": {
+    "message": "Sip のボタンはツールバーにあります。クリックすると残りがわかります。",
+    "description": "Note"
+  },
+  "first_button_android": {
+    "message": "Sip は Firefox のメニューの「拡張機能」にあります。タップすると残りがわかります。",
+    "description": "Note, on Firefox for Android"
+  },
+  "first_done": {
+    "message": "完了",
+    "description": "Button"
+  },
+  "first_lead": {
+    "message": "Sip はこのブラウザーが使うデータを数え、できるところで節約します。いくつかの質問に答えるだけで準備完了です。",
+    "description": "First-run lead"
+  },
+  "first_only_browser": {
+    "message": "Sip が見られるのはこのブラウザーだけです。スマートフォンやほかのアプリもデータを使います。",
+    "description": "Note"
+  },
+  "first_renews": {
+    "message": "リセット日（毎月）",
+    "description": "Field"
+  },
+  "first_renews_hint": {
+    "message": "データが毎月リセットされる日。",
+    "description": "Field hint"
+  },
+  "first_title": {
+    "message": "Sip へようこそ",
+    "description": "First-run heading"
+  },
+  "first_used": {
+    "message": "今期これまでの使用量（任意）",
+    "description": "Field"
+  },
+  "first_used_hint": {
+    "message": "通信会社が表示している使用量。正しい数字から始められます。",
+    "description": "Field hint"
+  },
+  "fmt_size": {
+    "message": "$1 $2",
+    "description": "A size: $1 number, $2 unit"
+  },
+  "level_balanced": {
+    "message": "バランス",
+    "description": "Saving level (the default)"
+  },
+  "level_balanced_breaks": {
+    "message": "プレーヤーによってはもう一度クリックが必要",
+    "description": "What Balanced may break"
+  },
+  "level_balanced_desc": {
+    "message": "さらに、動画が勝手に再生・ダウンロードされるのを止めます。",
+    "description": "What Balanced does"
+  },
+  "level_custom": {
+    "message": "カスタム",
+    "description": "Your own mix of savers, not one of the levels"
+  },
+  "level_custom_desc": {
+    "message": "節約機能を自分で組み合わせた状態です。",
+    "description": "What Custom means"
+  },
+  "level_default": {
+    "message": "標準",
+    "description": "Marks the default level"
+  },
+  "level_everything_balanced": {
+    "message": "「バランス」の内容すべて",
+    "description": "Max card: includes Balanced"
+  },
+  "level_everything_light": {
+    "message": "「ライト」の内容すべて",
+    "description": "Max/Balanced card: includes the level below"
+  },
+  "level_light": {
+    "message": "ライト",
+    "description": "Saving level"
+  },
+  "level_light_breaks": {
+    "message": "ほぼなし。ほかのサイトの「Facebook でログイン」",
+    "description": "What Light may break"
+  },
+  "level_light_desc": {
+    "message": "重いトラッカーをブロックします。ページの見た目や再生はいつもどおりです。",
+    "description": "What Light does"
+  },
+  "level_max": {
+    "message": "最大",
+    "description": "Saving level"
+  },
+  "level_max_breaks": {
+    "message": "ページが簡素に。画像はサイトごとに戻せます",
+    "description": "What Max may break"
+  },
+  "level_max_desc": {
+    "message": "さらに画像もブロックします。ページは未完成のように見えるので、必要なサイトでは画像を戻してください。",
+    "description": "What Max does"
+  },
+  "level_off": {
+    "message": "オフ",
+    "description": "Saving level: saving paused"
+  },
+  "level_off_desc": {
+    "message": "節約を一時停止しています。YouTube の画質制限はそのままです。",
+    "description": "What Off does"
+  },
+  "locale_code": {
+    "message": "ja",
+    "description": "The language this file is: en or ar"
+  },
+  "notif_full_body": {
+    "message": "$1 のリセットまで、通信会社によって速度制限や追加料金がかかる場合があります。Sip で「最大」レベルをオンにしてください。",
+    "description": "$1 the renewal date"
+  },
+  "notif_full_title": {
+    "message": "$1 をすべて使い切りました",
+    "description": "$1 the budget, e.g. 50 GB"
+  },
+  "notif_level_body": {
+    "message": "$2 で残り $1 です。いちばん使ったのは $3（$4）です。",
+    "description": "$1 data left, $2 days left, $3 top site, $4 its use"
+  },
+  "notif_level_body_plain": {
+    "message": "$2 で残り $1 です。",
+    "description": "$1 data left, $2 days left"
+  },
+  "notif_level_title": {
+    "message": "データを $1% 使いました",
+    "description": "Notification title: $1 percent used"
+  },
+  "notif_pace_body": {
+    "message": "このペースだと $1 ごろ、リセットの $2 前に使い切ります。今期いちばん使ったのは $3 です。",
+    "description": "$1 run-out date, $2 days early, $3 top site"
+  },
+  "notif_pace_body_plain": {
+    "message": "このペースだと $1 ごろ、リセットの $2 前に使い切ります。",
+    "description": "$1 run-out date, $2 days early"
+  },
+  "notif_pace_title": {
+    "message": "このペースだと早めに使い切ります",
+    "description": "Weekly pace warning title"
+  },
+  "opt_accuracy": {
+    "message": "どのくらい正確？",
+    "description": "Section"
+  },
+  "opt_accuracy_lead": {
+    "message": "Sip は、このブラウザーが送受信した量を Firefox 自身のバイト数から数えます。ブラウザーを通らないデータもあります。",
+    "description": "Section lead"
+  },
+  "opt_add": {
+    "message": "追加",
+    "description": "Button"
+  },
+  "opt_add_all": {
+    "message": "すべての節約機能をオフにする",
+    "description": "Preset"
+  },
+  "opt_add_autoplay": {
+    "message": "動画の自動再生を許可する",
+    "description": "Preset"
+  },
+  "opt_add_block_images": {
+    "message": "画像をブロックする",
+    "description": "Preset"
+  },
+  "opt_add_error": {
+    "message": "サイトのアドレスではありません（例: example.com）。",
+    "description": "Error"
+  },
+  "opt_add_images": {
+    "message": "画像を表示する",
+    "description": "Preset"
+  },
+  "opt_add_placeholder": {
+    "message": "サイトを追加（例: example.com）",
+    "description": "Field placeholder"
+  },
+  "opt_add_site": {
+    "message": "サイトを追加",
+    "description": "Field name"
+  },
+  "opt_add_what": {
+    "message": "そのサイトで変えること",
+    "description": "Select name"
+  },
+  "opt_astrelle_autoplay": {
+    "message": "Astrelle では、ブラウザー自体の自動再生と先読みもこの設定に従います。",
+    "description": "Shown in Astrelle"
+  },
+  "opt_budget": {
+    "message": "月のデータ量",
+    "description": "Field"
+  },
+  "opt_budget_hint": {
+    "message": "プランの容量、またはこのブラウザーに使わせたい分。空欄なら上限なしです。",
+    "description": "Field hint"
+  },
+  "opt_clear": {
+    "message": "消去",
+    "description": "Button"
+  },
+  "opt_counted": {
+    "message": "数えるもの",
+    "description": "Heading"
+  },
+  "opt_counted_elsewhere": {
+    "message": "ほかで計測: $1",
+    "description": "$1 the correction, e.g. +2.00 GB"
+  },
+  "opt_counted_pages": {
+    "message": "ページ、動画、ダウンロード",
+    "description": "Counted"
+  },
+  "opt_counted_private": {
+    "message": "プライベートウィンドウ（許可した場合）",
+    "description": "Counted"
+  },
+  "opt_counted_stopped": {
+    "message": "途中で止めた転送",
+    "description": "Counted"
+  },
+  "opt_counted_uploads": {
+    "message": "アップロードとヘッダー",
+    "description": "Counted"
+  },
+  "opt_counting": {
+    "message": "計測",
+    "description": "Section"
+  },
+  "opt_custom_note": {
+    "message": "節約機能を自分で組み合わせているため、レベルは選ばれていません。",
+    "description": "Shown for a custom mix"
+  },
+  "opt_data": {
+    "message": "あなたのデータ",
+    "description": "Section"
+  },
+  "opt_day": {
+    "message": "日",
+    "description": "Day of the month"
+  },
+  "opt_days_unit": {
+    "message": "日ごと",
+    "description": "After the number of days"
+  },
+  "opt_delete_history": {
+    "message": "履歴を削除",
+    "description": "Button"
+  },
+  "opt_every": {
+    "message": "間隔",
+    "description": "Every N days"
+  },
+  "opt_footer": {
+    "message": "Sip 1.1 · MPL-2.0 のフリーソフトウェア",
+    "description": "Footer"
+  },
+  "opt_from": {
+    "message": "開始日",
+    "description": "Start date"
+  },
+  "opt_history": {
+    "message": "使用履歴",
+    "description": "Field"
+  },
+  "opt_history_hint": {
+    "message": "サイトごとの 1 日の合計を 2 か月分、この端末に保存します。Sip はどこにも何も送りません。",
+    "description": "Field hint"
+  },
+  "opt_lang_auto": {
+    "message": "自動",
+    "description": "Language: follow the browser"
+  },
+  "opt_language": {
+    "message": "言語",
+    "description": "Section"
+  },
+  "opt_left_now": {
+    "message": "または: 通信会社が表示している残り",
+    "description": "Field"
+  },
+  "opt_left_now_hint": {
+    "message": "上で月のデータ量を入力してください。",
+    "description": "Field hint"
+  },
+  "opt_level": {
+    "message": "節約レベル",
+    "description": "Section"
+  },
+  "opt_level_lead": {
+    "message": "Sip がどれだけ節約するかを 1 つで選べます。下で節約機能を 1 つずつ設定することもできます。",
+    "description": "Section lead"
+  },
+  "opt_locked_note": {
+    "message": "レベルで YouTube の画質が変わることはありません。選んだとおり $1 のままです。",
+    "description": "$1 the chosen quality, e.g. 480p"
+  },
+  "opt_may_break": {
+    "message": "起こりうる問題",
+    "description": "Label before what a saver may break"
+  },
+  "opt_nc_calls": {
+    "message": "ビデオ通話やライブ接続",
+    "description": "Not counted"
+  },
+  "opt_nc_other": {
+    "message": "ほかのアプリや端末",
+    "description": "Not counted"
+  },
+  "opt_nc_overhead": {
+    "message": "暗号化とパケット",
+    "description": "Not counted"
+  },
+  "opt_nc_updates": {
+    "message": "ブラウザーとアドオンの更新",
+    "description": "Not counted"
+  },
+  "opt_no_rules": {
+    "message": "サイトルールはまだありません。",
+    "description": "Empty list"
+  },
+  "opt_not_counted": {
+    "message": "数えないもの",
+    "description": "Heading"
+  },
+  "opt_notify": {
+    "message": "通知",
+    "description": "Section"
+  },
+  "opt_notify_lead": {
+    "message": "通知をクリックすると Sip が開きます。",
+    "description": "Section lead"
+  },
+  "opt_notify_levels": {
+    "message": "プランの 75%、90%、100% に達したとき",
+    "description": "Switch"
+  },
+  "opt_notify_pace": {
+    "message": "このペースだと早めに使い切りそうなとき",
+    "description": "Switch"
+  },
+  "opt_notify_pace_hint": {
+    "message": "リセットの 3 日以上前。多くても週に 1 回です。",
+    "description": "Switch hint"
+  },
+  "opt_notify_sample": {
+    "message": "通知の例",
+    "description": "Above the sample"
+  },
+  "opt_overhead": {
+    "message": "通信の上乗せ分（推定）",
+    "description": "Field"
+  },
+  "opt_overhead_covers": {
+    "message": "上乗せ分の推定でカバー",
+    "description": "Which way the error goes"
+  },
+  "opt_overhead_hint": {
+    "message": "通信会社は、ブラウザーからは見えない暗号化やパケットのヘッダーも数えています。Sip はこの分をプランの計算にだけ加え、サイトごとの数字は計測したままにします。",
+    "description": "Field hint"
+  },
+  "opt_paused": {
+    "message": "節約を一時停止しています。",
+    "description": "Shown while paused"
+  },
+  "opt_period_days": {
+    "message": "数日ごと",
+    "description": "Period kind"
+  },
+  "opt_period_monthly": {
+    "message": "毎月決まった日",
+    "description": "Period kind"
+  },
+  "opt_plan": {
+    "message": "あなたのプラン",
+    "description": "Section"
+  },
+  "opt_plan_lead": {
+    "message": "$1 · $2",
+    "description": "$1 'Renews 1 Dec', $2 '18 days left'"
+  },
+  "opt_private": {
+    "message": "プライベートウィンドウ",
+    "description": "Section"
+  },
+  "opt_private_off": {
+    "message": "数えていません。数えるには「アドオンとテーマ」を開き、Sip を選んで、プライベートウィンドウでの実行を許可してください。",
+    "description": "Private windows not allowed"
+  },
+  "opt_private_off_android": {
+    "message": "数えていません。数えるには Firefox のメニューから「拡張機能」を開き、Sip を選んで、プライベートブラウジングでの実行を許可してください。",
+    "description": "Private tabs not allowed, on Firefox for Android"
+  },
+  "opt_private_on": {
+    "message": "サイト名なしの合計として数えます。",
+    "description": "Private windows allowed"
+  },
+  "opt_reads_low": {
+    "message": "Sip は少なめに数える",
+    "description": "Which way the error goes"
+  },
+  "opt_remove_site": {
+    "message": "$1 のルールを削除",
+    "description": "$1 a site"
+  },
+  "opt_renewed_early": {
+    "message": "早めにリセットされた？",
+    "description": "Field"
+  },
+  "opt_renewed_early_hint": {
+    "message": "今日から新しい期間を始めます。履歴は残ります。",
+    "description": "Field hint"
+  },
+  "opt_renews": {
+    "message": "リセット",
+    "description": "Field"
+  },
+  "opt_resume": {
+    "message": "節約を再開",
+    "description": "Button"
+  },
+  "opt_rule_autoplay_off": {
+    "message": "自動再生を許可",
+    "description": "Rule state"
+  },
+  "opt_rule_autoplay_on": {
+    "message": "自動再生を停止",
+    "description": "Rule state"
+  },
+  "opt_rule_fonts_off": {
+    "message": "フォントを表示",
+    "description": "Rule state"
+  },
+  "opt_rule_fonts_on": {
+    "message": "フォントをブロック",
+    "description": "Rule state"
+  },
+  "opt_rule_images_off": {
+    "message": "画像を表示",
+    "description": "Rule state"
+  },
+  "opt_rule_images_on": {
+    "message": "画像をブロック",
+    "description": "Rule state"
+  },
+  "opt_rule_trackers_off": {
+    "message": "トラッカーを許可",
+    "description": "Rule state"
+  },
+  "opt_rule_trackers_on": {
+    "message": "トラッカーをブロック",
+    "description": "Rule state"
+  },
+  "opt_savers": {
+    "message": "節約機能",
+    "description": "Section"
+  },
+  "opt_savers_lead": {
+    "message": "1 つずつ設定できます。変更は、これから開くページや再読み込みしたページに適用されます。",
+    "description": "Section lead"
+  },
+  "opt_saves": {
+    "message": "節約できるもの",
+    "description": "Label before what a saver saves"
+  },
+  "opt_saves_as_you_go": {
+    "message": "変更はすぐに保存されます",
+    "description": "Note in the header"
+  },
+  "opt_sections": {
+    "message": "項目",
+    "description": "The section list's name"
+  },
+  "opt_set": {
+    "message": "設定",
+    "description": "Button"
+  },
+  "opt_sites": {
+    "message": "サイトルール",
+    "description": "Section"
+  },
+  "opt_sites_lead": {
+    "message": "Sip の動作を変えたサイトです。そのサイトを開いているときに Sip のポップアップから、またはここで設定できます。",
+    "description": "Section lead"
+  },
+  "opt_source": {
+    "message": "ソースコード",
+    "description": "Link"
+  },
+  "opt_subtitle": {
+    "message": "このブラウザーだけが対象です。スマートフォンやほかのアプリもデータを使います。",
+    "description": "Under the title"
+  },
+  "opt_title": {
+    "message": "Sip の設定",
+    "description": "Page title"
+  },
+  "opt_units": {
+    "message": "単位",
+    "description": "Field"
+  },
+  "opt_units_line": {
+    "message": "1 GB = 1,000,000,000 バイト（通信会社と同じ数え方）。",
+    "description": "Read-only units line"
+  },
+  "opt_used_so_far": {
+    "message": "今期これまでの使用量",
+    "description": "Field"
+  },
+  "opt_used_so_far_hint": {
+    "message": "ほかの端末も含めて、通信会社が表示している使用量。ここから先は Sip が数えます。",
+    "description": "Field hint"
+  },
+  "opt_verdict": {
+    "message": "Sip の数字は少なめに出がちです。正式な数字は通信会社のものなので、ときどき確認して「あなたのプラン」に入力してください。",
+    "description": "Accuracy verdict"
+  },
+  "opt_youtube_lead": {
+    "message": "Sip は動画をこの画質以下に保ちます。変えられるのはあなただけで、節約レベルが変えることはありません。YouTube を見ているときは Sip のポップアップからも変更できます。",
+    "description": "Section lead"
+  },
+  "opt_youtube_max": {
+    "message": "YouTube の最高画質",
+    "description": "Section"
+  },
+  "popup_blocked__other": {
+    "message": "$1 件ブロック",
+    "description": "What Sip saved: $1 requests blocked"
+  },
+  "popup_change": {
+    "message": "変更",
+    "description": "Link to the YouTube setting"
+  },
+  "popup_chip_autoplay": {
+    "message": "自動再生",
+    "description": "Saver chip"
+  },
+  "popup_chip_fonts": {
+    "message": "フォント",
+    "description": "Saver chip"
+  },
+  "popup_chip_images": {
+    "message": "画像",
+    "description": "Saver chip"
+  },
+  "popup_chip_trackers": {
+    "message": "トラッカー",
+    "description": "Saver chip"
+  },
+  "popup_confirm_again": {
+    "message": "もう一度クリックして確定",
+    "description": "A button asking for a second click"
+  },
+  "popup_finish_setup": {
+    "message": "設定を終える",
+    "description": "Button: open the first-run setup"
+  },
+  "popup_grant": {
+    "message": "許可",
+    "description": "Button: grant access to all sites"
+  },
+  "popup_hint_access": {
+    "message": "Sip はまだこのブラウザーの通信を見られません。",
+    "description": "Shown without site access"
+  },
+  "popup_hint_private": {
+    "message": "プライベートウィンドウは数えていません。",
+    "description": "Shown when Sip can't run in private windows"
+  },
+  "popup_hint_private_how": {
+    "message": "数える方法",
+    "description": "Link to how to allow private windows"
+  },
+  "popup_hint_setup": {
+    "message": "プランを教えてもらえれば、Sip が早めにお知らせします。",
+    "description": "Shown until first run is done"
+  },
+  "popup_left_of": {
+    "message": "残り（$1 中）",
+    "description": "After the figure left; $1 the budget"
+  },
+  "popup_level_label": {
+    "message": "節約レベル",
+    "description": "The level control's name"
+  },
+  "popup_meter_label": {
+    "message": "今期のデータ使用量",
+    "description": "The bar's name"
+  },
+  "popup_no_sites": {
+    "message": "まだ使用量はありません。",
+    "description": "Empty top-sites list"
+  },
+  "popup_over_carrier": {
+    "message": "通信会社が速度を制限する場合があります。",
+    "description": "Shown when the budget is used up"
+  },
+  "popup_over_of": {
+    "message": "超過（$1 のプラン）",
+    "description": "After the figure over; $1 the budget"
+  },
+  "popup_period_label": {
+    "message": "今期",
+    "description": "The headline card's name"
+  },
+  "popup_private_tab": {
+    "message": "プライベートウィンドウ: サイト名なしで数えます。",
+    "description": "On a private tab"
+  },
+  "popup_projection": {
+    "message": "$2 までに ≈ $1",
+    "description": "Under the bar: $1 projected use by $2 the renewal date"
+  },
+  "popup_reload": {
+    "message": "再読み込みして適用",
+    "description": "Button: reload the tab after a change"
+  },
+  "popup_renewed_today": {
+    "message": "今日リセットされた",
+    "description": "Button: the plan renewed today"
+  },
+  "popup_reset_site": {
+    "message": "標準に戻す",
+    "description": "Button: remove this site's rule"
+  },
+  "popup_runs_out": {
+    "message": "$1 ごろに使い切り（$2 早く）",
+    "description": "Under the bar when the pace is too fast: $1 a date, $2 days"
+  },
+  "popup_saving_here": {
+    "message": "このサイトでの節約",
+    "description": "The saver chips' group name"
+  },
+  "popup_set_budget": {
+    "message": "月のデータ量を設定",
+    "description": "Link when there is no budget"
+  },
+  "popup_settings": {
+    "message": "設定",
+    "description": "Button: open Sip's settings"
+  },
+  "popup_site_label": {
+    "message": "このサイト",
+    "description": "The site card's name"
+  },
+  "popup_site_rule": {
+    "message": "このサイトには専用のルールがあります。",
+    "description": "Shown when a site rule applies"
+  },
+  "popup_site_savers": {
+    "message": "サイトの節約",
+    "description": "Disclosure for a site's savers on YouTube"
+  },
+  "popup_site_use": {
+    "message": "今日 $1 · 今期 $2",
+    "description": "This site's use"
+  },
+  "popup_this_period": {
+    "message": "今期",
+    "description": "Top sites over the billing period"
+  },
+  "popup_tip_max": {
+    "message": "「最大」にすると長持ちします。",
+    "description": "Tip when the pace is too fast"
+  },
+  "popup_today": {
+    "message": "今日",
+    "description": "Today's line, and the top-sites switch"
+  },
+  "popup_today_share": {
+    "message": "$1 / 目安 $2",
+    "description": "$1 used today, $2 today's share"
+  },
+  "popup_top_sites": {
+    "message": "よく使うサイト",
+    "description": "Heading"
+  },
+  "popup_use_max": {
+    "message": "「最大」にする",
+    "description": "Button: switch to the Max level"
+  },
+  "popup_used": {
+    "message": "$1 使用",
+    "description": "Under the bar; $1 used this period"
+  },
+  "popup_used_period": {
+    "message": "今期の使用量",
+    "description": "After the headline figure, without a budget"
+  },
+  "popup_yt_title": {
+    "message": "動画の画質 · あなたの選択",
+    "description": "Heading of the YouTube switcher"
+  },
+  "saver_autoplay_breaks": {
+    "message": "プレーヤーによってはもう一度クリックが必要です。自分で開いた YouTube の動画は再生されます。",
+    "description": "What the autoplay saver may break"
+  },
+  "saver_autoplay_name": {
+    "message": "自動再生を止める",
+    "description": "Saver name"
+  },
+  "saver_autoplay_saves": {
+    "message": "再生ボタンを押すまで、動画や音声は再生もダウンロードもされません。",
+    "description": "What the autoplay saver saves"
+  },
+  "saver_fonts_breaks": {
+    "message": "アイコンが「menu」のような文字になったり、文字がシステムのフォントで表示されたりします。",
+    "description": "What the fonts saver may break"
+  },
+  "saver_fonts_name": {
+    "message": "Web フォントをブロック",
+    "description": "Saver name"
+  },
+  "saver_fonts_saves": {
+    "message": "サイトに初めてアクセスしたときにダウンロードされるフォントファイル。",
+    "description": "What the fonts saver saves"
+  },
+  "saver_images_breaks": {
+    "message": "ページが未完成のように見えます。サイトルールで、そのサイトの画像を戻せます。",
+    "description": "What the images saver may break"
+  },
+  "saver_images_name": {
+    "message": "画像をブロック",
+    "description": "Saver name"
+  },
+  "saver_images_saves": {
+    "message": "写真や画像。ページの中でいちばん大きいことがよくあります。",
+    "description": "What the images saver saves"
+  },
+  "saver_saveData_breaks": {
+    "message": "対応しているサイトは少なく、ブラウザーがほかと少し見分けやすくなります。",
+    "description": "Save-Data's drawback (fingerprinting)"
+  },
+  "saver_saveData_name": {
+    "message": "軽いページをサイトに頼む（Save-Data）",
+    "description": "Saver name"
+  },
+  "saver_saveData_saves": {
+    "message": "対応しているサイトは、小さめの画像や動画を送ってきます。",
+    "description": "What Save-Data saves"
+  },
+  "saver_trackers_breaks": {
+    "message": "問題が起きることはまれですが、「Facebook でログイン」ボタンが動かないことがあります。もっと多くをブロックするなら uBlock Origin を使ってください。",
+    "description": "What the trackers saver may break"
+  },
+  "saver_trackers_name": {
+    "message": "重いトラッカーをブロック",
+    "description": "Saver name"
+  },
+  "saver_trackers_saves": {
+    "message": "ページを開くたびに読み込まれる広告や追跡スクリプト。",
+    "description": "What the trackers saver saves"
+  },
+  "sum_days__other": {
+    "message": "$1 日",
+    "description": "A number of days: $1"
+  },
+  "sum_days_left__other": {
+    "message": "残り $1 日",
+    "description": "$1 days left in the period"
+  },
+  "sum_hero_left": {
+    "message": "残り $1 · $2",
+    "description": "Popup headline: $1 data left, $2 days left (e.g. 17 days)"
+  },
+  "sum_hero_over": {
+    "message": "$1 超過 · $2",
+    "description": "Popup headline when over budget: $1 over, $2 days left"
+  },
+  "sum_hero_used": {
+    "message": "今期の使用量: $1",
+    "description": "Headline without a budget: $1 used"
+  },
+  "sum_join": {
+    "message": " · ",
+    "description": "Separator between parts of a line"
+  },
+  "sum_left": {
+    "message": "$2 中 残り $1",
+    "description": "$1 left of a $2 budget"
+  },
+  "sum_over_by": {
+    "message": "$1 超過",
+    "description": "$1 over the budget"
+  },
+  "sum_over_today": {
+    "message": "今日の目安を $1 超過",
+    "description": "$1 over today's share, on the last day"
+  },
+  "sum_over_tomorrow": {
+    "message": "$1 超過 · 明日 ≈ $2",
+    "description": "$1 over today's share; $2 tomorrow's share if today ends here"
+  },
+  "sum_pace": {
+    "message": "このペースだと $1 ごろに使い切ります（$2 早く）",
+    "description": "$1 a date; $2 days early, e.g. 5 days"
+  },
+  "sum_pace_fast": {
+    "message": "ペースが速い",
+    "description": "Pace pill: at this pace the data runs out before renewal"
+  },
+  "sum_pace_ok": {
+    "message": "順調",
+    "description": "Pace pill: the projection stays within the budget"
+  },
+  "sum_pace_over": {
+    "message": "プラン超過",
+    "description": "Pace pill: the budget is used up"
+  },
+  "sum_projection": {
+    "message": "このペースで $2 までに ≈ $1",
+    "description": "$1 projected use, $2 the renewal date"
+  },
+  "sum_renews": {
+    "message": "$1 にリセット",
+    "description": "$1 the date the data renews, e.g. 1 Dec"
+  },
+  "sum_saved_est": {
+    "message": "≈ $1 節約",
+    "description": "An estimate of the data saved, $1"
+  },
+  "sum_saved_media__other": {
+    "message": "$1 本の動画を停止",
+    "description": "What Sip saved: $1 videos stopped from playing on their own"
+  },
+  "sum_saved_req__other": {
+    "message": "$1 件のリクエストをブロック",
+    "description": "What Sip saved: $1 blocked requests"
+  },
+  "sum_today": {
+    "message": "今日 $1",
+    "description": "$1 used today (no budget)"
+  },
+  "sum_today_share": {
+    "message": "今日 $1 / 目安 $2",
+    "description": "$1 used today, $2 today's fair share of what's left"
+  },
+  "sum_youtube": {
+    "message": "YouTube: 最大 $1p",
+    "description": "$1 the highest YouTube quality in lines, e.g. 480"
+  },
+  "sum_youtube_none": {
+    "message": "YouTube: 制限なし",
+    "description": "YouTube quality not limited"
+  },
+  "unit_B": {
+    "message": "B",
+    "description": "Bytes"
+  },
+  "unit_GB": {
+    "message": "GB",
+    "description": "Gigabytes (1,000,000,000 bytes)"
+  },
+  "unit_KB": {
+    "message": "KB",
+    "description": "Kilobytes (1,000 bytes)"
+  },
+  "unit_MB": {
+    "message": "MB",
+    "description": "Megabytes"
+  },
+  "unit_TB": {
+    "message": "TB",
+    "description": "Terabytes"
+  },
+  "yt_applied_now": {
+    "message": "すぐに適用",
+    "description": "After lowering the limit: the playing video changes now"
+  },
+  "yt_choice_0": {
+    "message": "制限なし",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_1080": {
+    "message": "1080p（フル HD）",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_240": {
+    "message": "240p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_360": {
+    "message": "360p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_480": {
+    "message": "480p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_720": {
+    "message": "720p（HD）",
+    "description": "YouTube quality choice"
+  },
+  "yt_cost_0": {
+    "message": "1 時間で 3 GB 以上になることも",
+    "description": "What an hour of YouTube costs with no limit"
+  },
+  "yt_cost_1080": {
+    "message": "1 時間で ≈ 1.5–3.3 GB",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_240": {
+    "message": "1 時間で ≈ 0.2 GB",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_360": {
+    "message": "1 時間で ≈ 0.3–0.4 GB",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_480": {
+    "message": "1 時間で ≈ 0.5–0.7 GB",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_720": {
+    "message": "1 時間で ≈ 1–1.5 GB",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_from_next": {
+    "message": "次の動画から適用",
+    "description": "After raising the limit: it applies from the next video"
+  },
+  "yt_levels_note": {
+    "message": "節約レベルで YouTube の画質が変わることはありません。",
+    "description": "Note under the YouTube choices"
+  },
+  "yt_title": {
+    "message": "YouTube の画質",
+    "description": "Heading"
+  },
+  "yt_your_choice": {
+    "message": "あなたの選択",
+    "description": "Marks the person's YouTube choice"
+  }
+}
