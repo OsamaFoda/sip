@@ -7,7 +7,7 @@ import os
 import time
 from seed import month
 
-TIMEOUT = 300
+TIMEOUT = 600
 SHOTS = os.path.expanduser("~/.cache/sip-shots")
 ANDROID_UA = "Mozilla/5.0 (Android 14; Mobile; rv:142.0) Gecko/142.0 Firefox/142.0"
 PREFS = {
@@ -73,9 +73,11 @@ def run(ctx):
     tid = ctx.chrome_js("""const { ExtensionParent } = ChromeUtils.importESModule('resource://gre/modules/ExtensionParent.sys.mjs');
       return ExtensionParent.apiManager.global.tabTracker.getId(gBrowser.selectedTab);""")
     problems, seen = {}, {}
-    for lang in ("en", "ar"):
+    # Every language, as the longest words (German, Portuguese, Russian) are the ones that don't fit;
+    # dark too for English and Arabic.
+    for lang in ("en", "ar", "fr", "de", "es", "pt_BR", "it", "tr", "ru", "zh_CN", "ja"):
         ctx.set_sip_storage({"opt.lang": lang})
-        for dark in (0, 1):
+        for dark in ((0, 1) if lang in ("en", "ar") else (0,)):
             ctx.chrome_js(f"Services.prefs.setIntPref('ui.systemUsesDarkTheme', {dark}); return true;")
             for page, query, label in (("popup", f"?tabId={tid}", "popup"), ("options", "", "settings"), ("options", "?first=1", "firstrun")):
                 if label == "firstrun":
@@ -102,7 +104,7 @@ def run(ctx):
                         issues.append("the popup didn't know it was on a phone")
                     if issues:
                         problems[name] = issues
-                    if width in (320, 400) or lang == "ar":
+                    if lang in ("en", "ar") and (width in (320, 400) or lang == "ar"):
                         shoot(ctx, name)
                 ctx.close_tab()
                 if label == "firstrun":
