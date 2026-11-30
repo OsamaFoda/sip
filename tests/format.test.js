@@ -42,3 +42,13 @@ test('Arabic uses its own units and Arabic-Indic digits', () => {
   assert.match(formatDate('2026-12-01', fmt), /^١ /);
   assert.equal(makeFormatter('ar').locale, 'ar-u-nu-arab');
 });
+
+test('other languages use Intl with their BCP 47 code; Arabic digits and ٪ stay Arabic-only', () => {
+  assert.equal(makeFormatter('en').locale, 'en-GB');
+  assert.equal(makeFormatter('fr').locale, 'fr');
+  assert.equal(makeFormatter('pt_BR').locale, 'pt-BR');
+  assert.equal(makeFormatter('zh_CN').locale, 'zh-CN');
+  assert.equal(makeFormatter('de').number(1.5, 1), '1,5');
+  assert.equal(makeFormatter('ru').number(1234), '1\u00a0234');
+  assert.doesNotMatch(makeFormatter('fr').number(1234.5, 1), /[٠-٩]/);
+});

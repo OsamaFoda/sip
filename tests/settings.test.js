@@ -38,7 +38,9 @@ test('overhead, language and booleans', () => {
   assert.equal(normalizeSetting('overhead', 25), 20);
   assert.equal(normalizeSetting('overhead', 2.3), 2.5);
   assert.equal(normalizeSetting('overhead', -1), 0);
-  assert.equal(normalizeSetting('lang', 'fr'), 'auto');
+  assert.equal(normalizeSetting('lang', 'fr'), 'fr');
+  assert.equal(normalizeSetting('lang', 'pt_BR'), 'pt_BR');
+  assert.equal(normalizeSetting('lang', 'nl'), 'auto');
   assert.equal(normalizeSetting('notify', 'false'), false);
   assert.equal(normalizeSetting('images', 1), true);
   assert.throws(() => normalizeSetting('colour', 1), RangeError);

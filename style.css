@@ -434,6 +434,9 @@ input:disabled, button:disabled { opacity: 0.45; cursor: not-allowed; }
 .mine-badge { display: inline-flex; align-items: center; font-size: var(--sip-fs-small); font-weight: 700; padding: 1px 8px; border-radius: 999px; background: var(--sip-accent-tint); color: var(--sip-accent-ink); }
 .seg.qq, .seg.wide { display: grid; grid-template-columns: repeat(6, 1fr); width: 100%; margin-top: 8px; }
 .seg.wide { grid-template-columns: repeat(3, 1fr); }
+/* Twelve languages: a grid that wraps to fit, each name in its own script. */
+.seg.langs { display: grid; grid-template-columns: repeat(auto-fill, minmax(116px, 1fr)); width: 100%; }
+.seg.langs button { padding: 5px 8px; }
 .seg.qq button { display: flex; flex-direction: column; align-items: center; padding: 6px 2px 5px; line-height: 1.25; white-space: normal; }
 .seg.qq button small, .seg.qq button em { font-size: var(--sip-fs-small); font-weight: 500; font-style: normal; }
 

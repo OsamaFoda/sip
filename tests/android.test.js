@@ -1,7 +1,7 @@
 // Firefox for Android: the manifest, mobile YouTube, and the fallbacks for what Android lacks.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import vm from 'node:vm';
 import { androidAgent, listen, managedValue, notify, onAndroid, openSip, privateTabs, quietly, setBadge } from '../lib/compat.js';
 import { buildScripts, isWatchPage, isYoutubeHost, YOUTUBE_MATCHES } from '../lib/savers.js';
@@ -104,8 +104,10 @@ test('mobile YouTube: the player is found by its class where there is no #movie_
 });
 
 test('Android has its own words where desktop ones would mislead', () => {
-  for (const lang of ['en', 'ar']) {
-    const messages = JSON.parse(readFileSync(new URL(`../_locales/${lang}/messages.json`, import.meta.url), 'utf8'));
+  for (const lang of ['en', 'ar', 'fr', 'de', 'es', 'pt_BR', 'it', 'tr', 'ru', 'zh_CN', 'ja']) {
+    const url = new URL(`../_locales/${lang}/messages.json`, import.meta.url);
+    if (!existsSync(url)) continue;   // not translated yet
+    const messages = JSON.parse(readFileSync(url, 'utf8'));
     for (const key of ['first_button_android', 'opt_private_off_android']) assert.ok(messages[key]?.message, `${lang}: ${key}`);
     assert.doesNotMatch(messages.first_button_android.message, /toolbar|شريط الأدوات/);
   }

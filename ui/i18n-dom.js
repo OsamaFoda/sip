@@ -2,7 +2,7 @@
 // one with data-i18n-attr (pairs of attribute:key, separated by ;) gets its attributes, and
 // <html> its lang and dir. Pages start hidden (class="i18n-pending") until
 // the language Sip uses is loaded, so nothing flashes in the wrong language or direction.
-import { initI18n, t, uiDir, uiLocale } from '../lib/i18n.js';
+import { bcp47, initI18n, t, uiDir, uiLocale } from '../lib/i18n.js';
 
 const api = globalThis.browser ?? globalThis.chrome;
 
@@ -15,7 +15,7 @@ export function applyStrings(root = document) {
     }
   }
   const html = document.documentElement;
-  html.lang = uiLocale();
+  html.lang = bcp47(uiLocale());
   html.dir = uiDir();
   html.classList.remove('i18n-pending');
 }
