@@ -1,0 +1,226 @@
+{
+  "ext_name": {
+    "message": "Sip — Économiseur de données",
+    "description": "Add-on name"
+  },
+  "ext_short": {
+    "message": "Sip",
+    "description": "Short add-on name"
+  },
+  "ext_description": {
+    "message": "Voyez combien de données chaque site utilise, restez dans votre forfait du mois et coupez le gaspillage : lecture automatique, traqueurs et plus encore.",
+    "description": "Add-on description in the add-ons manager"
+  },
+  "ext_action_title": {
+    "message": "Sip",
+    "description": "Toolbar button tooltip before Sip has started"
+  },
+  "locale_code": {
+    "message": "fr",
+    "description": "The language this file is: en or ar"
+  },
+  "unit_B": {
+    "message": "o",
+    "description": "Bytes"
+  },
+  "unit_KB": {
+    "message": "Ko",
+    "description": "Kilobytes (1,000 bytes)"
+  },
+  "unit_MB": {
+    "message": "Mo",
+    "description": "Megabytes"
+  },
+  "unit_GB": {
+    "message": "Go",
+    "description": "Gigabytes (1,000,000,000 bytes)"
+  },
+  "unit_TB": {
+    "message": "To",
+    "description": "Terabytes"
+  },
+  "fmt_size": {
+    "message": "$1 $2",
+    "description": "A size: $1 number, $2 unit"
+  },
+  "bucket_private": {
+    "message": "Fenêtres privées",
+    "description": "Usage from private windows, counted without site names"
+  },
+  "bucket_extensions": {
+    "message": "Extensions",
+    "description": "Usage by add-ons, such as filter list updates"
+  },
+  "bucket_other": {
+    "message": "Autre",
+    "description": "Usage with no site"
+  },
+  "sum_days__one": {
+    "message": "$1 jour",
+    "description": "A number of days: $1"
+  },
+  "sum_days__many": {
+    "message": "$1 jours",
+    "description": "A number of days: $1"
+  },
+  "sum_days__other": {
+    "message": "$1 jours",
+    "description": "A number of days: $1"
+  },
+  "sum_days_left__one": {
+    "message": "$1 jour restant",
+    "description": "$1 days left in the period"
+  },
+  "sum_days_left__many": {
+    "message": "$1 jours restants",
+    "description": "$1 days left in the period"
+  },
+  "sum_days_left__other": {
+    "message": "$1 jours restants",
+    "description": "$1 days left in the period"
+  },
+  "sum_hero_left": {
+    "message": "Reste $1 · $2",
+    "description": "Popup headline: $1 data left, $2 days left (e.g. 17 days)"
+  },
+  "sum_hero_over": {
+    "message": "Dépassé de $1 · $2",
+    "description": "Popup headline when over budget: $1 over, $2 days left"
+  },
+  "sum_hero_used": {
+    "message": "Utilisé sur la période : $1",
+    "description": "Headline without a budget: $1 used"
+  },
+  "sum_left": {
+    "message": "Reste $1 sur $2",
+    "description": "$1 left of a $2 budget"
+  },
+  "sum_over_by": {
+    "message": "Dépassé de $1",
+    "description": "$1 over the budget"
+  },
+  "sum_today_share": {
+    "message": "Aujourd’hui $1 sur $2 prévus",
+    "description": "$1 used today, $2 today's fair share of what's left"
+  },
+  "sum_today": {
+    "message": "Aujourd’hui $1",
+    "description": "$1 used today (no budget)"
+  },
+  "sum_over_tomorrow": {
+    "message": "$1 de trop · demain ≈ $2",
+    "description": "$1 over today's share; $2 tomorrow's share if today ends here"
+  },
+  "sum_over_today": {
+    "message": "$1 de plus que prévu aujourd’hui",
+    "description": "$1 over today's share, on the last day"
+  },
+  "sum_renews": {
+    "message": "Renouvelé le $1",
+    "description": "$1 the date the data renews, e.g. 1 Dec"
+  },
+  "sum_pace": {
+    "message": "À ce rythme, tout sera épuisé vers le $1 ($2 trop tôt)",
+    "description": "$1 a date; $2 days early, e.g. 5 days"
+  },
+  "sum_pace_ok": {
+    "message": "Dans les clous",
+    "description": "Pace pill: the projection stays within the budget"
+  },
+  "sum_pace_fast": {
+    "message": "Trop rapide",
+    "description": "Pace pill: at this pace the data runs out before renewal"
+  },
+  "sum_pace_over": {
+    "message": "Forfait dépassé",
+    "description": "Pace pill: the budget is used up"
+  },
+  "sum_projection": {
+    "message": "≈ $1 d’ici le $2 à ce rythme",
+    "description": "$1 projected use, $2 the renewal date"
+  },
+  "sum_saved_req__one": {
+    "message": "$1 requête bloquée",
+    "description": "What Sip saved: $1 blocked requests"
+  },
+  "sum_saved_req__many": {
+    "message": "$1 requêtes bloquées",
+    "description": "What Sip saved: $1 blocked requests"
+  },
+  "sum_saved_req__other": {
+    "message": "$1 requêtes bloquées",
+    "description": "What Sip saved: $1 blocked requests"
+  },
+  "sum_saved_media__one": {
+    "message": "$1 vidéo arrêtée",
+    "description": "What Sip saved: $1 videos stopped from playing on their own"
+  },
+  "sum_saved_media__many": {
+    "message": "$1 vidéos arrêtées",
+    "description": "What Sip saved: $1 videos stopped from playing on their own"
+  },
+  "sum_saved_media__other": {
+    "message": "$1 vidéos arrêtées",
+    "description": "What Sip saved: $1 videos stopped from playing on their own"
+  },
+  "sum_saved_est": {
+    "message": "≈ $1 économisés",
+    "description": "An estimate of the data saved, $1"
+  },
+  "sum_join": {
+    "message": " · ",
+    "description": "Separator between parts of a line"
+  },
+  "sum_youtube": {
+    "message": "YouTube : jusqu’à $1p",
+    "description": "$1 the highest YouTube quality in lines, e.g. 480"
+  },
+  "sum_youtube_none": {
+    "message": "YouTube : sans limite",
+    "description": "YouTube quality not limited"
+  },
+  "notif_level_title": {
+    "message": "$1 % de vos données utilisées",
+    "description": "Notification title: $1 percent used"
+  },
+  "notif_level_body": {
+    "message": "Il reste $1 pour $2. C’est $3 qui en a le plus utilisé ($4).",
+    "description": "$1 data left, $2 days left, $3 top site, $4 its use"
+  },
+  "notif_level_body_plain": {
+    "message": "Il reste $1 pour $2.",
+    "description": "$1 data left, $2 days left"
+  },
+  "notif_full_title": {
+    "message": "Vous avez utilisé tous vos $1",
+    "description": "$1 the budget, e.g. 50 GB"
+  },
+  "notif_full_body": {
+    "message": "Votre opérateur peut ralentir votre connexion ou facturer en plus jusqu’au renouvellement, le $1. Activez le niveau Max dans Sip.",
+    "description": "$1 the renewal date"
+  },
+  "notif_pace_title": {
+    "message": "À ce rythme, vous serez à court avant la fin",
+    "description": "Weekly pace warning title"
+  },
+  "notif_pace_body": {
+    "message": "À ce rythme, tout sera épuisé vers le $1, $2 avant le renouvellement. Cette période, c’est $3 qui en a le plus utilisé.",
+    "description": "$1 run-out date, $2 days early, $3 top site"
+  },
+  "notif_pace_body_plain": {
+    "message": "À ce rythme, tout sera épuisé vers le $1, $2 avant le renouvellement.",
+    "description": "$1 run-out date, $2 days early"
+  },
+  "badge_title_budget": {
+    "message": "Sip : $1",
+    "description": "Toolbar tooltip: $1 the headline, e.g. 15.8 GB left · 17 days"
+  },
+  "badge_title_today": {
+    "message": "Sip : $1 aujourd’hui",
+    "description": "Toolbar tooltip without a budget: $1 used today"
+  },
+  "badge_paused": {
+    "message": " · économies en pause",
+    "description": "Added to the tooltip while saving is paused"
+  }
+}
