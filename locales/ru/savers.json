@@ -1,0 +1,194 @@
+{
+  "level_off": {
+    "message": "Выкл.",
+    "description": "Saving level: saving paused"
+  },
+  "level_light": {
+    "message": "Лёгкий",
+    "description": "Saving level"
+  },
+  "level_balanced": {
+    "message": "Баланс",
+    "description": "Saving level (the default)"
+  },
+  "level_max": {
+    "message": "Макс.",
+    "description": "Saving level"
+  },
+  "level_custom": {
+    "message": "Свой",
+    "description": "Your own mix of savers, not one of the levels"
+  },
+  "level_default": {
+    "message": "По умолчанию",
+    "description": "Marks the default level"
+  },
+  "level_off_desc": {
+    "message": "Экономия на паузе. Ограничение YouTube продолжает работать.",
+    "description": "What Off does"
+  },
+  "level_light_desc": {
+    "message": "Блокирует тяжёлые трекеры. Страницы выглядят и работают как обычно.",
+    "description": "What Light does"
+  },
+  "level_balanced_desc": {
+    "message": "Ещё не даёт видео самим запускаться и загружаться.",
+    "description": "What Balanced does"
+  },
+  "level_max_desc": {
+    "message": "Ещё блокирует изображения. Страницы выглядят незаконченными; включите изображения для нужного сайта.",
+    "description": "What Max does"
+  },
+  "level_custom_desc": {
+    "message": "Ваш собственный набор функций экономии.",
+    "description": "What Custom means"
+  },
+  "saver_autoplay_name": {
+    "message": "Остановить автовоспроизведение",
+    "description": "Saver name"
+  },
+  "saver_autoplay_saves": {
+    "message": "Видео и звук не играют и не загружаются, пока вы не нажмёте «Воспроизвести».",
+    "description": "What the autoplay saver saves"
+  },
+  "saver_autoplay_breaks": {
+    "message": "Некоторым плеерам нужен второй щелчок. Видео на YouTube, которые вы открываете, всё равно играют.",
+    "description": "What the autoplay saver may break"
+  },
+  "saver_trackers_name": {
+    "message": "Блокировать тяжёлые трекеры",
+    "description": "Saver name"
+  },
+  "saver_trackers_saves": {
+    "message": "Реклама и скрипты слежки, которые грузятся на каждой странице.",
+    "description": "What the trackers saver saves"
+  },
+  "saver_trackers_breaks": {
+    "message": "Почти ничего не ломает, но кнопки «Войти через Facebook» могут не работать. Чтобы блокировать гораздо больше, используйте uBlock Origin.",
+    "description": "What the trackers saver may break"
+  },
+  "saver_images_name": {
+    "message": "Блокировать изображения",
+    "description": "Saver name"
+  },
+  "saver_images_saves": {
+    "message": "Фото и картинки — часто самая большая часть страницы.",
+    "description": "What the images saver saves"
+  },
+  "saver_images_breaks": {
+    "message": "Страницы выглядят незаконченными. Включите изображения для сайта с помощью правила для сайта.",
+    "description": "What the images saver may break"
+  },
+  "saver_fonts_name": {
+    "message": "Блокировать веб-шрифты",
+    "description": "Saver name"
+  },
+  "saver_fonts_saves": {
+    "message": "Файлы шрифтов, которые сайт загружает при первом посещении.",
+    "description": "What the fonts saver saves"
+  },
+  "saver_fonts_breaks": {
+    "message": "Значки могут превратиться в слова вроде «menu», а текст будет отображаться системными шрифтами.",
+    "description": "What the fonts saver may break"
+  },
+  "saver_saveData_name": {
+    "message": "Просить у сайтов облегчённые страницы (Save-Data)",
+    "description": "Saver name"
+  },
+  "saver_saveData_saves": {
+    "message": "Сайты, которые это учитывают, присылают картинки и видео поменьше.",
+    "description": "What Save-Data saves"
+  },
+  "saver_saveData_breaks": {
+    "message": "Это учитывают немногие сайты, и ваш браузер становится чуть проще отличить от других.",
+    "description": "Save-Data's drawback (fingerprinting)"
+  },
+  "yt_choice_240": {
+    "message": "240p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_360": {
+    "message": "360p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_480": {
+    "message": "480p",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_720": {
+    "message": "720p (HD)",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_1080": {
+    "message": "1080p (Full HD)",
+    "description": "YouTube quality choice"
+  },
+  "yt_choice_0": {
+    "message": "Без ограничений",
+    "description": "YouTube quality choice"
+  },
+  "yt_cost_240": {
+    "message": "≈ 0,2 ГБ в час",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_360": {
+    "message": "≈ 0,3–0,4 ГБ в час",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_480": {
+    "message": "≈ 0,5–0,7 ГБ в час",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_720": {
+    "message": "≈ 1–1,5 ГБ в час",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_1080": {
+    "message": "≈ 1,5–3,3 ГБ в час",
+    "description": "What an hour of YouTube costs at this quality"
+  },
+  "yt_cost_0": {
+    "message": "до 3 ГБ в час и больше",
+    "description": "What an hour of YouTube costs with no limit"
+  },
+  "yt_title": {
+    "message": "Качество YouTube",
+    "description": "Heading"
+  },
+  "yt_your_choice": {
+    "message": "Ваш выбор",
+    "description": "Marks the person's YouTube choice"
+  },
+  "yt_applied_now": {
+    "message": "Применено сразу",
+    "description": "After lowering the limit: the playing video changes now"
+  },
+  "yt_from_next": {
+    "message": "Со следующего видео",
+    "description": "After raising the limit: it applies from the next video"
+  },
+  "yt_levels_note": {
+    "message": "Уровни экономии никогда не меняют качество YouTube.",
+    "description": "Note under the YouTube choices"
+  },
+  "level_everything_light": {
+    "message": "Всё из уровня «Лёгкий»",
+    "description": "Max/Balanced card: includes the level below"
+  },
+  "level_everything_balanced": {
+    "message": "Всё из уровня «Баланс»",
+    "description": "Max card: includes Balanced"
+  },
+  "level_light_breaks": {
+    "message": "Почти ничего; «Войти через Facebook» на других сайтах",
+    "description": "What Light may break"
+  },
+  "level_balanced_breaks": {
+    "message": "Некоторым плеерам нужен второй щелчок",
+    "description": "What Balanced may break"
+  },
+  "level_max_breaks": {
+    "message": "Страницы без картинок; включайте их по сайтам",
+    "description": "What Max may break"
+  }
+}
