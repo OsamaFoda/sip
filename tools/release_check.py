@@ -46,7 +46,7 @@ def main():
     manifest = json.loads(read("manifest.json"))
     gecko = manifest["browser_specific_settings"]["gecko"]
     check(gecko["id"] == "sip@osamafoda.github.io", "the id is sip@osamafoda.github.io")
-    check(manifest["version"] == "1.1.0", "version 1.1.0")
+    check(manifest["version"] == "1.2.0", "version 1.2.0")
     check(gecko["strict_min_version"] == "140.0", "strict_min_version 140")
     android = manifest["browser_specific_settings"].get("gecko_android", {})
     check(android.get("strict_min_version") == "142.0", "Firefox for Android: strict_min_version 142 (data_collection_permissions needs it)")
