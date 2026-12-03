@@ -25,7 +25,7 @@ test('the manifest offers Sip on Firefox for Android, from a version with everyt
   assert.ok(android, 'gecko_android is declared');
   // data_collection_permissions needs Android 142; world: "MAIN" scripts 128, DNR 113.
   assert.ok(parseFloat(android.strict_min_version) >= 142, android.strict_min_version);
-  assert.equal(manifest.version, '1.1.0');
+  assert.equal(manifest.version, '1.2.0');
 });
 
 test('the YouTube limit is registered on mobile YouTube too', () => {

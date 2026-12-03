@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { DEFAULTS, loadSettings } from '../lib/settings.js';
-import { applyLevel, buildRules, buildScripts, effective, isWatchPage, levelOf, overrideFor, wouldBlock } from '../lib/savers.js';
+import { applyLevel, buildRules, buildScripts, effective, isWatchPage, levelOf, overrideFor, withoutAds, wouldBlock } from '../lib/savers.js';
 import { TRACKER_HOSTS } from '../lib/trackers.js';
 
 const settings = patch => ({ ...loadSettings({}), ...patch });
@@ -159,4 +159,18 @@ test('the defaults are what the specification says', () => {
     sites: {}, budgetGB: 0, period: { kind: 'monthly', day: 1 }, overhead: 5, notify: true, notifyPace: true,
     lang: 'auto', debug: false, firstRunDone: false,
   });
+});
+
+test('while Veil blocks ads, Sip\'s own ad list steps aside, everywhere and in site rules; the rest and the level stay', () => {
+  const mine = settings({ images: true, sites: { 'a.com': { trackers: true, images: false }, 'b.com': { trackers: false } } });
+  const applied = withoutAds(mine);
+  assert.equal(applied.trackers, false);
+  assert.deepEqual(applied.sites, { 'a.com': { images: false } });
+  assert.ok(!ids(buildRules(applied)).some(id => id === 1 || id === 21));
+  assert.ok(ids(buildRules(applied)).includes(2));
+  const ad = { url: `https://${TRACKER_HOSTS[0]}/x.js`, type: 'script', documentUrl: 'https://news.example/', originUrl: 'https://news.example/' };
+  assert.equal(wouldBlock(ad, mine), 'trackers');
+  assert.equal(wouldBlock(ad, applied), null);
+  assert.equal(levelOf(mine), 'max');
+  assert.equal(mine.trackers, true);
 });

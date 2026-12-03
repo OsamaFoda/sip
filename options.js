@@ -8,17 +8,13 @@ import { applyLevel } from './lib/savers.js';
 import { normalizeHost, YOUTUBE_CHOICES } from './lib/settings.js';
 import { dayKey } from './lib/store.js';
 import { localize } from './ui/i18n-dom.js';
-import { $, $$, budget, el, fill, formatter, PHONE, radioKeys, send, setRadio, setSwitch, size } from './ui/components.js';
+import { $, $$, el, fill, formatter, PHONE, radioKeys, send, setRadio, setSwitch, size } from './ui/components.js';
 
 const api = globalThis.browser ?? globalThis.chrome;
 const SAVERS = ['autoplay', 'trackers', 'images', 'fonts', 'saveData'];
 const RULE_SAVERS = ['trackers', 'autoplay', 'images', 'fonts'];
-const LEVELS = ['light', 'balanced', 'max'];
-const LEVEL_PARTS = {
-  light: { saves: ['saver_trackers_name'], breaks: 'level_light_breaks' },
-  balanced: { saves: ['level_everything_light', 'saver_autoplay_name'], breaks: 'level_balanced_breaks' },
-  max: { saves: ['level_everything_balanced', 'saver_images_name'], breaks: 'level_max_breaks' },
-};
+const LEVELS = ['off', 'light', 'balanced', 'max'];
+const FIRST_SIZES = [5, 10, 20, 50, 100];
 const ADD_PRESETS = {
   all: { autoplay: false, trackers: false, images: false, fonts: false },
   images: { images: false },
@@ -68,39 +64,48 @@ const percent = n => `+${formatter().number(n, n % 1 ? 1 : 0)}${formatter().lang
 
 // ----- Building the parts that repeat -----------------------------------------------------------
 
-function ytChoices(group, withCost) {
-  group.replaceChildren(...YOUTUBE_CHOICES.map(q => el('button', { role: 'radio', dataset: { q: String(q) } },
-    el('span', {}, q ? `${q}p` : t('yt_choice_0')),
-    el('small', {}, q === 720 ? 'HD' : q === 1080 ? 'Full HD' : ' '),
-    withCost ? el('em', {}, t(`yt_cost_${q}`)) : null)));
+function ytChoices(group) {
+  group.replaceChildren(...YOUTUBE_CHOICES.map(q => el('button', { class: 'choice', role: 'radio', dataset: { q: String(q) } },
+    el('b', { class: 'num' }, t(`yt_choice_${q}`)), el('span', {}, t(`yt_cost_${q}`)))));
+  for (const radio of $$('[role="radio"]', group)) radio.addEventListener('click', () => set({ youtube: Number(radio.dataset.q) }));
+  radioKeys(group);
+}
+
+function levelCards(group, levels, onPick) {
+  group.replaceChildren(...levels.map(level => el('button', { class: 'level', role: 'radio', dataset: { level } },
+    el('b', {}, t(`level_${level}`)), el('span', {}, t(`level_${level}_desc`)))));
+  for (const card of $$('.level', group)) card.addEventListener('click', () => onPick(card.dataset.level));
   radioKeys(group);
 }
 
 function buildLevels() {
-  const group = $('#levels');
-  group.replaceChildren(...LEVELS.map(level => el('div', { class: 'level', role: 'radio', tabindex: '-1', dataset: { level } },
-    el('h3', {}, el('span', { class: 'radio', 'aria-hidden': 'true' }), t(`level_${level}`)),
-    level === 'balanced' ? el('span', { class: 'tag' }, t('level_default')) : null,
-    el('p', { class: 'level-desc' }, t(`level_${level}_desc`)),
-    el('div', { class: 'k' }, t('opt_saves')),
-    el('ul', { class: 'saves' }, ...LEVEL_PARTS[level].saves.map(key => el('li', {}, t(key)))),
-    el('div', { class: 'k' }, t('opt_may_break')),
-    el('ul', { class: 'breaks' }, el('li', {}, t(LEVEL_PARTS[level].breaks))))));
-  for (const card of $$('.level', group)) card.addEventListener('click', () => act({ type: MSG.LEVEL_SET, level: card.dataset.level }));
-  radioKeys(group);
+  levelCards($('#levels'), LEVELS, level => act({ type: MSG.LEVEL_SET, level }));
 }
 
+// Each saver: its name, one line, and what it may break behind its ⓘ.
 function buildSavers() {
-  $('#saver-rows').replaceChildren(...SAVERS.map(saver => el('div', { class: 'row saver top' },
-    el('div', { class: 'txt' },
-      el('span', { class: 't', id: `saver-${saver}-label` }, t(`saver_${saver}_name`)),
-      el('span', { class: 'd' }, el('b', { class: 'ok' }, t('opt_saves')), ' ', t(`saver_${saver}_saves`)),
-      el('span', { class: 'd' }, el('b', { class: 'br' }, t('opt_may_break')), ' ', t(`saver_${saver}_breaks`)),
-      saver === 'autoplay' ? el('span', { class: 'd astrelle-note', hidden: true }, t('opt_astrelle_autoplay')) : null),
-    el('button', { class: 'switch', role: 'switch', 'aria-labelledby': `saver-${saver}-label`, dataset: { saver } }))));
+  $('#saver-rows').replaceChildren(...SAVERS.map(saver => {
+    const name = t(`saver_${saver}_name`);
+    const breaks = el('p', { class: 'd breaks', id: `saver-${saver}-breaks`, hidden: true }, el('b', {}, t('opt_may_break')), ' ', t(`saver_${saver}_breaks`));
+    const info = el('button', { class: 'info', 'aria-expanded': 'false', 'aria-controls': breaks.id, 'aria-label': t('opt_more_info', [name]), title: t('opt_more_info', [name]) }, 'i');
+    info.addEventListener('click', () => {
+      const open = breaks.hidden;
+      breaks.hidden = !open;
+      info.setAttribute('aria-expanded', String(open));
+    });
+    return el('div', { class: 'row saver top', dataset: { saver } },
+      el('div', { class: 'txt' },
+        el('span', { class: 't', id: `saver-${saver}-label` }, name),
+        el('span', { class: 'd' }, t(`saver_${saver}_saves`)),
+        saver === 'autoplay' ? el('span', { class: 'd astrelle-note', hidden: true }, t('opt_astrelle_autoplay')) : null,
+        breaks),
+      saver === 'trackers' ? el('span', { class: 'tag veil-tag', hidden: true }, t('opt_veil_does')) : null,
+      info,
+      el('button', { class: 'switch', role: 'switch', 'aria-labelledby': `saver-${saver}-label`, dataset: { saver } }));
+  }));
   for (const toggle of $$('#saver-rows .switch')) {
     toggle.addEventListener('click', () => {
-      if (!view?.settings.saver) return;
+      if (!view?.settings.saver || toggle.getAttribute('aria-disabled') === 'true') return;
       set({ [toggle.dataset.saver]: toggle.getAttribute('aria-checked') !== 'true' });
     });
   }
@@ -127,18 +132,18 @@ function renderPlan() {
 }
 
 function renderLevel() {
-  const { settings, savingLevel } = view;
-  setRadio($('#levels'), 'level', savingLevel);
-  for (const card of $$('.level')) card.classList.toggle('on', card.dataset.level === savingLevel);
-  $('#paused').hidden = settings.saver;
-  $('#custom-note').hidden = savingLevel !== 'custom';
-  const choice = settings.youtube ? `${settings.youtube}p` : t('yt_choice_0');
-  fill($('#locked-note'), 'opt_locked_note', [el('b', {}, choice)]);
+  setRadio($('#levels'), 'level', view.savingLevel);
+  $('#custom-note').hidden = view.savingLevel !== 'custom';
 }
 
 function renderSavers() {
   const { settings } = view;
-  for (const toggle of $$('#saver-rows .switch')) setSwitch(toggle, settings[toggle.dataset.saver], !settings.saver);
+  for (const toggle of $$('#saver-rows .switch')) {
+    // In Astrelle with Veil on, Veil blocks ads; Sip's own list steps aside, the setting kept.
+    const veil = toggle.dataset.saver === 'trackers' && view.veil;
+    setSwitch(toggle, settings[toggle.dataset.saver], !settings.saver || veil);
+  }
+  for (const tag of $$('.veil-tag')) tag.hidden = !view.veil;
   for (const note of $$('.astrelle-note')) note.hidden = !view.astrelle;
   setRadio($('#yt'), 'q', settings.youtube);
 }
@@ -157,7 +162,7 @@ function renderRules() {
       el('span', { class: 'h' }, el('bdi', {}, host)),
       el('span', { class: 'rules' }, ...RULE_SAVERS.map(saver => {
         const on = typeof rule[saver] === 'boolean' ? rule[saver] : settings[saver];
-        const button = el('button', { class: `rule${saver in rule ? ' set' : ''}`, role: 'switch', 'aria-checked': String(on), title: ruleLabel(saver, on) }, t(`popup_chip_${saver}`));
+        const button = el('button', { class: `rule${saver in rule ? ' set' : ''}`, role: 'switch', 'aria-checked': String(on), title: ruleLabel(saver, on) }, t(`opt_chip_${saver}`));
         button.addEventListener('click', () => act({ type: MSG.SITE_SET, host, overrides: { ...rule, [saver]: !on } }));
         return button;
       })),
@@ -165,13 +170,12 @@ function renderRules() {
   }));
 }
 
-function renderCounting() {
-  const { settings } = view;
+function renderMore() {
+  const { settings, summary } = view;
   show($('#overhead'), String(settings.overhead));
   $('#overhead-value').textContent = percent(settings.overhead);
   setSwitch($('#notify-switch'), settings.notify);
   setSwitch($('#pace-switch'), settings.notifyPace);
-  const { summary } = view;
   $('#sample-title').textContent = t('notif_level_title', [formatter().number(75)]);
   const left = summary.hasBudget ? Math.max(0, summary.left) : 12.5e9;
   const days = plural('sum_days', summary.daysLeft, [isolate(formatter().number(summary.daysLeft))]);
@@ -187,7 +191,7 @@ function render() {
   renderLevel();
   renderSavers();
   renderRules();
-  renderCounting();
+  renderMore();
 }
 
 async function refresh() {
@@ -195,42 +199,85 @@ async function refresh() {
   if (!reply?.ok) return;
   view = reply.view;
   if (!$('#page').hidden) render();
-  if (!$('#first-run').hidden) renderFirst();
 }
 
-// ----- First run --------------------------------------------------------------------------------
+// The section list marks the section in view.
+function followSections() {
+  const links = new Map($$('nav.toc a').map(a => [a.getAttribute('href').slice(1), a]));
+  const seen = new Map();
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) seen.set(entry.target.id, entry.isIntersecting ? entry.intersectionRatio : 0);
+    const current = [...links.keys()].find(id => seen.get(id) > 0);
+    for (const [id, a] of links) a.setAttribute('aria-current', String(id === current));
+  }, { rootMargin: '-10% 0px -55% 0px', threshold: [0, 0.01] });
+  for (const id of links.keys()) observer.observe(document.getElementById(id));
+}
 
+// ----- First run: three steps (plan size; renewal; how hard to save) ----------------------------
+
+let step = 1;
+let firstSize = null;     // GB, 0 for no plan, 'other' while typing one
 let firstLevel = 'balanced';
 let firstYoutube = 480;
 
 function renderFirst() {
+  for (const node of $$('.step')) node.hidden = Number(node.dataset.step) !== step;
+  $$('.steps i').forEach((bar, i) => bar.classList.toggle('done', i < step));
+  $('#f-step').textContent = t('first_step', [formatter().number(step), formatter().number(3)]);
+  setRadio($('#f-sizes'), 'size', firstSize === null ? '' : String(firstSize));
+  $('#f-other').hidden = firstSize !== 'other';
   setRadio($('#f-level'), 'level', firstLevel);
-  $('#f-level-desc').textContent = t(`level_${firstLevel}_desc`);
-  setRadio($('#f-yt'), 'q', firstYoutube);
-  $('#f-yt-cost').textContent = t(`yt_cost_${firstYoutube}`);
+  $('#f-yt').value = String(firstYoutube);
+  $('#f-back').hidden = step === 1;
+  $('#f-next').textContent = t(step === 3 ? 'first_done' : 'first_next');
+}
+
+function goStep(next) {
+  step = next;
+  renderFirst();
+  const shown = $(`.step[data-step="${step}"]`);
+  shown.classList.remove('enter');
+  void shown.offsetWidth;
+  shown.classList.add('enter');
+  shown.querySelector('input, [role="radio"]')?.focus({ preventScroll: true });
+}
+
+async function finishFirst() {
+  const typed = firstSize === 'other' ? $('#f-budget').value : '';
+  const budgetGB = firstSize === 'other' ? (typed || 0) : (firstSize ?? 0);
+  const day = Math.round(Number($('#f-day').value)) || 1;
+  const patch = { ...applyLevel(firstLevel), youtube: firstYoutube, budgetGB, period: { kind: 'monthly', day }, firstRunDone: true };
+  await send({ type: MSG.SETTINGS_SET, patch });
+  const used = toBytes($('#f-used').value);
+  if ($('#f-used').value.trim() && used !== null) await send({ type: MSG.CARRIER_SET, usedSoFar: used });
+  history.replaceState(null, '', 'options.html');
+  $('#first-run').hidden = true;
+  $('#page').hidden = false;
+  await refresh();
+  followSections();
 }
 
 function wireFirst() {
-  for (const radio of $$('#f-level [role="radio"]')) {
-    radio.addEventListener('click', () => { firstLevel = radio.dataset.level; renderFirst(); });
+  const gb = n => t('fmt_size', [formatter().number(n), t('unit_GB')]);
+  $('#f-sizes').replaceChildren(
+    ...FIRST_SIZES.map(n => el('button', { class: 'chip num', role: 'radio', dataset: { size: String(n) } }, gb(n))),
+    el('button', { class: 'chip', role: 'radio', dataset: { size: 'other' } }, t('first_other')),
+    el('button', { class: 'chip', role: 'radio', dataset: { size: '0' } }, t('first_no_plan')));
+  for (const chip of $$('#f-sizes [role="radio"]')) {
+    chip.addEventListener('click', () => {
+      firstSize = chip.dataset.size === 'other' ? 'other' : Number(chip.dataset.size);
+      renderFirst();
+      if (firstSize === 'other') $('#f-budget').focus();
+    });
   }
-  radioKeys($('#f-level'));
-  ytChoices($('#f-yt'), false);
-  for (const radio of $$('#f-yt [role="radio"]')) {
-    radio.addEventListener('click', () => { firstYoutube = Number(radio.dataset.q); renderFirst(); });
-  }
-  $('#f-done').addEventListener('click', async () => {
-    const day = Math.round(Number($('#f-day').value)) || 1;
-    const patch = { ...applyLevel(firstLevel), youtube: firstYoutube, budgetGB: $('#f-budget').value || 0,
-      period: { kind: 'monthly', day }, firstRunDone: true };
-    await send({ type: MSG.SETTINGS_SET, patch });
-    const used = toBytes($('#f-used').value);
-    if ($('#f-used').value.trim() && used !== null) await send({ type: MSG.CARRIER_SET, usedSoFar: used });
-    history.replaceState(null, '', 'options.html');
-    $('#first-run').hidden = true;
-    $('#page').hidden = false;
-    await refresh();
-  });
+  radioKeys($('#f-sizes'));
+  levelCards($('#f-level'), ['light', 'balanced', 'max'], level => { firstLevel = level; renderFirst(); });
+  $('#f-yt').replaceChildren(...YOUTUBE_CHOICES.map(q => el('option', { value: String(q) }, `${t(`yt_choice_${q}`)} · ${t(`yt_cost_${q}`)}`)));
+  $('#f-yt').addEventListener('change', () => { firstYoutube = Number($('#f-yt').value); });
+  $('#f-next').addEventListener('click', () => (step < 3 ? goStep(step + 1) : finishFirst()));
+  $('#f-back').addEventListener('click', () => goStep(step - 1));
+  $('#f-skip').addEventListener('click', finishFirst);
+  for (const input of $$('#first-run input')) input.addEventListener('keydown', event => { if (event.key === 'Enter') $('#f-next').click(); });
 }
 
 // ----- Wiring -----------------------------------------------------------------------------------
@@ -238,11 +285,13 @@ function wireFirst() {
 function wire() {
   buildLevels();
   buildSavers();
-  ytChoices($('#yt'), true);
+  ytChoices($('#yt'));
   for (const input of $$('input')) input.addEventListener('input', () => { input.dataset.dirty = '1'; });
 
   const commit = (input, run) => input.addEventListener('change', async () => {
-    await run(input.value);
+    const value = input.value;
+    await run(value);
+    if (input.value !== value) return;   // typed on meanwhile: that stays theirs, and in focus
     delete input.dataset.dirty;
     input.blur?.();
     await refresh();
@@ -274,9 +323,6 @@ function wire() {
   $('#left-set').addEventListener('click', () => carrier($('#left-now'), 'leftNow'));
   $('#other-clear').addEventListener('click', () => act({ type: MSG.CARRIER_SET, clear: true }));
   confirmTwice($('#renew'), () => act({ type: MSG.RENEW_TODAY }));
-  $('#resume').addEventListener('click', () => set({ saver: true }));
-
-  for (const radio of $$('#yt [role="radio"]')) radio.addEventListener('click', () => set({ youtube: Number(radio.dataset.q) }));
 
   $('#add-site').addEventListener('submit', event => {
     event.preventDefault();
@@ -288,8 +334,7 @@ function wire() {
   });
 
   $('#overhead').addEventListener('input', () => {
-    const value = Number($('#overhead').value);
-    $('#overhead-value').textContent = percent(value);
+    $('#overhead-value').textContent = percent(Number($('#overhead').value));
   });
   commit($('#overhead'), value => send({ type: MSG.SETTINGS_SET, patch: { overhead: value } }));
   $('#notify-switch').addEventListener('click', () => set({ notify: !view.settings.notify }));
@@ -305,10 +350,9 @@ function wire() {
       await localize();
       buildLevels();
       buildSavers();
-      ytChoices($('#yt'), true);
-      for (const radio of $$('#yt [role="radio"]')) radio.addEventListener('click', () => set({ youtube: Number(radio.dataset.q) }));
+      ytChoices($('#yt'));
     }
-    if (!Object.keys(changes).some(key => key === 'summary' || key.startsWith('opt.'))) return;
+    if (!Object.keys(changes).some(key => key === 'summary' || key === 'veil' || key.startsWith('opt.'))) return;
     clearTimeout(pending);
     pending = setTimeout(refresh, 150);
   });
@@ -327,10 +371,15 @@ async function start() {
   $('#page').hidden = showFirst;
   if (showFirst) {
     renderFirst();
-    $('#f-budget').focus();
+    $('#f-sizes [role="radio"]')?.focus();
   } else if (view) {
     render();
-    if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+    followSections();
+    const target = location.hash && document.querySelector(location.hash);
+    if (target) {
+      target.closest('details')?.setAttribute('open', '');
+      target.scrollIntoView();
+    }
   }
 }
 

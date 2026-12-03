@@ -1,6 +1,7 @@
 """The settings page against the real background: each field writes exactly its key and shows
 the normalized value back, outside changes show within a second but never replace what's being
-typed, renewing today and "used so far" do what the budget maths says, and there is no GiB."""
+typed, renewing today and "used so far" do what the budget maths says, a saver's ⓘ opens what
+it may break, and there is no GiB."""
 import datetime
 import time
 from seed import month
@@ -42,6 +43,8 @@ def run(ctx):
     counted = summary["counted"]
     ctx.open_sip_page("options")
     time.sleep(0.6)
+    ctx.click("#correct > summary")   # the carrier's figures sit behind "Correct it"
+    time.sleep(0.3)
     ctx.type("#used-so-far", "40", enter=False)
     ctx.click("#used-set")
     time.sleep(0.8)
@@ -52,5 +55,10 @@ def run(ctx):
     time.sleep(0.8)
     summary = ctx.sip_storage()["summary"]
     checks[f"renewing today starts the period today ({summary['periodStart']})"] = summary["periodStart"] == datetime.date.today().isoformat()
+    # Each saver's ⓘ shows what it may break, and hides it again.
+    shown = ctx.page_js("""const info = document.querySelector('.saver[data-saver="images"] .info'); info.click();
+      const open = !document.getElementById('saver-images-breaks').hidden; info.click();
+      return open && document.getElementById('saver-images-breaks').hidden && info.getAttribute('aria-expanded') === 'false';""")
+    checks["a saver's ⓘ shows what it may break, and hides it"] = shown
     checks["no GiB anywhere"] = "GiB" not in ctx.page_js("return document.body.textContent;")
     return {"ok": all(checks.values()), "checks": checks}

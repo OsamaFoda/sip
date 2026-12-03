@@ -1,11 +1,11 @@
 {
   "popup_level_label": {
     "message": "Nivel de ahorro",
-    "description": "The level control's name"
+    "description": "The saving level choices' name"
   },
   "popup_period_label": {
     "message": "Este periodo",
-    "description": "The headline card's name"
+    "description": "The data card's name"
   },
   "popup_meter_label": {
     "message": "Datos usados en este periodo",
@@ -13,214 +13,202 @@
   },
   "popup_today": {
     "message": "Hoy",
-    "description": "Today's line, and the top-sites switch"
+    "description": "Top sites: today"
   },
   "popup_this_period": {
     "message": "Este periodo",
-    "description": "Top sites over the billing period"
+    "description": "Top sites: this period"
   },
-  "popup_tip_max": {
-    "message": "Haz que rinda más con el nivel Máx.",
-    "description": "Tip when the pace is too fast"
+  "popup_word_left": {
+    "message": "restantes",
+    "description": "After the big figure: what's left of the plan"
   },
-  "popup_use_max": {
-    "message": "Usar Máx",
-    "description": "Button: switch to the Max level"
+  "popup_word_over": {
+    "message": "de más",
+    "description": "After the big figure: how far over the plan"
+  },
+  "popup_word_used": {
+    "message": "usados",
+    "description": "After the big figure, with no plan set: used this period"
+  },
+  "popup_sub_budget": {
+    "message": "de $1 · $2",
+    "description": "Under the big figure. $1: the plan's size; $2: when it renews (popup_renews_in)"
+  },
+  "popup_renews_in__one": {
+    "message": "se renueva mañana",
+    "description": "When the plan renews. $1: days"
+  },
+  "popup_renews_in__many": {
+    "message": "se renueva en $1 días",
+    "description": "When the plan renews. $1: days"
+  },
+  "popup_renews_in__other": {
+    "message": "se renueva en $1 días",
+    "description": "When the plan renews. $1: days"
+  },
+  "popup_runs_out_on": {
+    "message": "A este ritmo se acaba el $1.",
+    "description": "Shown only when on pace to run out early. $1: a date"
   },
   "popup_over_carrier": {
-    "message": "Tu operador puede bajarte la velocidad.",
-    "description": "Shown when the budget is used up"
+    "message": "Tu operador puede reducir tu velocidad hasta que se renueve.",
+    "description": "Shown when the plan is used up"
   },
   "popup_renewed_today": {
     "message": "Se renovó hoy",
-    "description": "Button: the plan renewed today"
+    "description": "Button: the plan renewed early, today"
   },
   "popup_confirm_again": {
     "message": "Haz clic otra vez para confirmar",
     "description": "A button asking for a second click"
   },
   "popup_set_budget": {
-    "message": "Indica tus datos mensuales",
-    "description": "Link when there is no budget"
+    "message": "Indicar tu plan",
+    "description": "Link, when no plan is set"
   },
   "popup_hint_access": {
     "message": "Sip todavía no puede ver el tráfico de este navegador.",
-    "description": "Shown without site access"
+    "description": "Shown when Sip can't see traffic"
   },
   "popup_grant": {
     "message": "Permitir",
-    "description": "Button: grant access to all sites"
+    "description": "Button: give Sip access"
   },
   "popup_hint_setup": {
-    "message": "Cuéntale a Sip sobre tu plan para que te avise a tiempo.",
-    "description": "Shown until first run is done"
+    "message": "Dile a Sip tu plan para que te avise a tiempo.",
+    "description": "Shown until first-run setup is done"
   },
   "popup_finish_setup": {
-    "message": "Terminar la configuración",
-    "description": "Button: open the first-run setup"
+    "message": "Configurar",
+    "description": "Button: open the setup"
   },
   "popup_site_label": {
     "message": "Este sitio",
     "description": "The site card's name"
   },
-  "popup_yt_title": {
-    "message": "Calidad de video · tu elección",
-    "description": "Heading of the YouTube switcher"
-  },
-  "popup_site_savers": {
-    "message": "Ahorro en el sitio",
-    "description": "Disclosure for a site's savers on YouTube"
-  },
-  "popup_saving_here": {
-    "message": "Ahorro en este sitio",
-    "description": "The saver chips' group name"
-  },
-  "popup_chip_trackers": {
-    "message": "Rastreadores",
-    "description": "Saver chip"
-  },
-  "popup_chip_autoplay": {
-    "message": "Autoplay",
-    "description": "Saver chip"
-  },
-  "popup_chip_images": {
-    "message": "Imágenes",
-    "description": "Saver chip"
-  },
-  "popup_chip_fonts": {
-    "message": "Fuentes",
-    "description": "Saver chip"
-  },
-  "popup_site_rule": {
-    "message": "Este sitio tiene su propia regla.",
-    "description": "Shown when a site rule applies"
-  },
-  "popup_reset_site": {
-    "message": "Volver a lo predeterminado",
-    "description": "Button: remove this site's rule"
-  },
-  "popup_reload": {
-    "message": "Recargar para aplicar",
-    "description": "Button: reload the tab after a change"
+  "popup_site_use": {
+    "message": "$1 en este periodo",
+    "description": "Under the site's name. $1: data"
   },
   "popup_private_tab": {
     "message": "Ventana privada: se cuenta sin nombres de sitios.",
-    "description": "On a private tab"
+    "description": "Under the site's name, in a private window"
+  },
+  "popup_yt_quality": {
+    "message": "Calidad de vídeo",
+    "description": "On YouTube: the quality row"
+  },
+  "popup_saving_here": {
+    "message": "Ahorro en este sitio",
+    "description": "The savers tiles' name"
+  },
+  "popup_veil_does": {
+    "message": "Veil se encarga",
+    "description": "Under the ads tile in Astrelle, when Veil blocks ads"
+  },
+  "popup_site_rule": {
+    "message": "Este sitio tiene su propia regla.",
+    "description": "This site's savers differ from the usual"
+  },
+  "popup_reset_site": {
+    "message": "Restablecer",
+    "description": "Button: back to the usual savers"
+  },
+  "popup_reload": {
+    "message": "Recargar para aplicar",
+    "description": "Button: reload the page"
   },
   "popup_top_sites": {
     "message": "Sitios que más usan",
-    "description": "Heading"
+    "description": "Link and panel title"
   },
   "popup_no_sites": {
     "message": "Todavía no se ha usado nada.",
-    "description": "Empty top-sites list"
+    "description": "Top sites, empty"
   },
   "popup_hint_private": {
     "message": "Las ventanas privadas no se cuentan.",
-    "description": "Shown when Sip can't run in private windows"
+    "description": "Top sites: private windows"
   },
   "popup_hint_private_how": {
     "message": "Cómo contarlas",
-    "description": "Link to how to allow private windows"
+    "description": "Link"
   },
-  "popup_change": {
-    "message": "Cambiar",
-    "description": "Link to the YouTube setting"
+  "popup_saving": {
+    "message": "Ahorro",
+    "description": "Link to the saving level, followed by the level"
+  },
+  "popup_all_savers": {
+    "message": "Elegir tú los ahorros",
+    "description": "Link to the savers in settings"
+  },
+  "popup_back": {
+    "message": "Atrás",
+    "description": "Button: back to the popup's main view"
   },
   "popup_settings": {
     "message": "Ajustes",
-    "description": "Button: open Sip's settings"
+    "description": "Button"
   },
-  "popup_used_period": {
-    "message": "usados en este periodo",
-    "description": "After the headline figure, without a budget"
+  "popup_blocked__one": {
+    "message": "$1 bloqueado",
+    "description": "Saved line. $1: requests"
   },
-  "popup_left_of": {
-    "message": "quedan de $1",
-    "description": "After the figure left; $1 the budget"
+  "popup_blocked__many": {
+    "message": "$1 bloqueados",
+    "description": "Saved line. $1: requests"
   },
-  "popup_over_of": {
-    "message": "por encima de tus $1",
-    "description": "After the figure over; $1 the budget"
-  },
-  "popup_used": {
-    "message": "$1 usados",
-    "description": "Under the bar; $1 used this period"
-  },
-  "popup_today_share": {
-    "message": "$1 de $2 previstos",
-    "description": "$1 used today, $2 today's share"
-  },
-  "popup_site_use": {
-    "message": "$1 hoy · $2 en el periodo",
-    "description": "This site's use"
+  "popup_blocked__other": {
+    "message": "$1 bloqueados",
+    "description": "Saved line. $1: requests"
   },
   "opt_title": {
     "message": "Ajustes de Sip",
     "description": "Page title"
   },
-  "opt_subtitle": {
-    "message": "Solo para este navegador. Tu teléfono y otras apps también usan datos.",
-    "description": "Under the title"
-  },
-  "opt_saves_as_you_go": {
-    "message": "Los cambios se guardan al momento",
-    "description": "Note in the header"
-  },
   "opt_sections": {
     "message": "Secciones",
     "description": "The section list's name"
+  },
+  "opt_nav_plan": {
+    "message": "Plan",
+    "description": "Section list"
+  },
+  "opt_nav_saving": {
+    "message": "Ahorro",
+    "description": "Section list"
+  },
+  "opt_nav_youtube": {
+    "message": "YouTube",
+    "description": "Section list"
+  },
+  "opt_nav_sites": {
+    "message": "Sitios",
+    "description": "Section list"
+  },
+  "opt_nav_alerts": {
+    "message": "Avisos",
+    "description": "Section list"
+  },
+  "opt_nav_more": {
+    "message": "Más",
+    "description": "Section list"
   },
   "opt_plan": {
     "message": "Tu plan",
     "description": "Section"
   },
-  "opt_level": {
-    "message": "Nivel de ahorro",
-    "description": "Section"
-  },
-  "opt_savers": {
-    "message": "Funciones de ahorro",
-    "description": "Section"
-  },
-  "opt_sites": {
-    "message": "Reglas por sitio",
-    "description": "Section"
-  },
-  "opt_counting": {
-    "message": "Conteo",
-    "description": "Section"
-  },
-  "opt_notify": {
-    "message": "Notificaciones",
-    "description": "Section"
-  },
-  "opt_private": {
-    "message": "Ventanas privadas",
-    "description": "Section"
-  },
-  "opt_language": {
-    "message": "Idioma",
-    "description": "Section"
-  },
-  "opt_accuracy": {
-    "message": "¿Qué tan preciso es?",
-    "description": "Section"
-  },
-  "opt_data": {
-    "message": "Tus datos",
-    "description": "Section"
-  },
   "opt_plan_lead": {
     "message": "$1 · $2",
-    "description": "$1 'Renews 1 Dec', $2 '18 days left'"
+    "description": "$1: when it renews; $2: days left"
   },
   "opt_budget": {
-    "message": "Datos al mes",
+    "message": "Tamaño del plan",
     "description": "Field"
   },
   "opt_budget_hint": {
-    "message": "El tamaño de tu plan, o la parte que quieres que use este navegador. Vacío significa sin límite.",
+    "message": "Déjalo vacío si no tienes plan.",
     "description": "Field hint"
   },
   "opt_renews": {
@@ -229,39 +217,43 @@
   },
   "opt_period_monthly": {
     "message": "Un día del mes",
-    "description": "Period kind"
+    "description": "Choice"
   },
   "opt_period_days": {
     "message": "Cada cierto número de días",
-    "description": "Period kind"
+    "description": "Choice"
   },
   "opt_day": {
     "message": "Día",
-    "description": "Day of the month"
+    "description": "Field"
   },
   "opt_every": {
     "message": "Cada",
-    "description": "Every N days"
+    "description": "Field"
   },
   "opt_days_unit": {
     "message": "días",
-    "description": "After the number of days"
+    "description": "After a number"
   },
   "opt_from": {
     "message": "Desde",
-    "description": "Start date"
+    "description": "Field: a date"
+  },
+  "opt_correct": {
+    "message": "¿Tu operador indica otra cifra? Corrígela",
+    "description": "Opens the carrier fields"
   },
   "opt_used_so_far": {
-    "message": "Usado hasta ahora en este periodo",
+    "message": "Usado hasta ahora",
     "description": "Field"
   },
   "opt_used_so_far_hint": {
-    "message": "Lo que tu operador dice que has usado, contando otros dispositivos. Sip cuenta el resto desde ahora.",
+    "message": "Lo que indica tu operador, contando tus otros dispositivos.",
     "description": "Field hint"
   },
   "opt_counted_elsewhere": {
     "message": "Contado en otro lado: $1",
-    "description": "$1 the correction, e.g. +2.00 GB"
+    "description": "$1: data"
   },
   "opt_clear": {
     "message": "Borrar",
@@ -272,67 +264,71 @@
     "description": "Button"
   },
   "opt_left_now": {
-    "message": "O bien: lo que tu operador dice que te queda",
+    "message": "O lo que queda",
     "description": "Field"
   },
   "opt_left_now_hint": {
-    "message": "Necesita tus datos al mes, arriba.",
+    "message": "Necesita el tamaño del plan.",
     "description": "Field hint"
   },
   "opt_renewed_early": {
     "message": "¿Se renovó antes?",
-    "description": "Field"
+    "description": "Row"
   },
   "opt_renewed_early_hint": {
-    "message": "Empieza un periodo nuevo desde hoy. Tu historial se conserva.",
-    "description": "Field hint"
+    "message": "Empieza un periodo nuevo hoy. Tu historial se conserva.",
+    "description": "Row hint"
   },
-  "opt_level_lead": {
-    "message": "Una sola elección para decidir cuánto ahorra Sip. Más abajo puedes ajustar cada función de ahorro por tu cuenta.",
+  "opt_saving": {
+    "message": "Ahorro",
+    "description": "Section"
+  },
+  "opt_saving_lead": {
+    "message": "Cuánto ahorra Sip. Equilibrado va bien a casi todos.",
     "description": "Section lead"
-  },
-  "opt_paused": {
-    "message": "El ahorro está en pausa.",
-    "description": "Shown while paused"
-  },
-  "opt_resume": {
-    "message": "Reanudar el ahorro",
-    "description": "Button"
   },
   "opt_custom_note": {
-    "message": "Tus funciones de ahorro son una combinación propia, así que no hay ningún nivel elegido.",
-    "description": "Shown for a custom mix"
+    "message": "Has ajustado los ahorros tú mismo.",
+    "description": "Shown when the savers match no level"
   },
-  "opt_locked_note": {
-    "message": "Los niveles nunca cambian tu calidad de YouTube. Se queda en $1, como elegiste.",
-    "description": "$1 the chosen quality, e.g. 480p"
-  },
-  "opt_saves": {
-    "message": "Ahorra",
-    "description": "Label before what a saver saves"
-  },
-  "opt_may_break": {
-    "message": "Puede fallar",
-    "description": "Label before what a saver may break"
-  },
-  "opt_astrelle_autoplay": {
-    "message": "En Astrelle, la reproducción automática y la precarga del propio navegador siguen este ajuste.",
-    "description": "Shown in Astrelle"
+  "opt_savers": {
+    "message": "Funciones de ahorro",
+    "description": "Heading inside Saving"
   },
   "opt_savers_lead": {
-    "message": "Cada una por separado. Los cambios se aplican a las páginas que abras o recargues.",
-    "description": "Section lead"
+    "message": "Los cambios se aplican a las páginas que abras o recargues.",
+    "description": "Under the heading"
+  },
+  "opt_may_break": {
+    "message": "Puede fallar:",
+    "description": "Before what a saver may break"
+  },
+  "opt_more_info": {
+    "message": "Qué puede romper «$1»",
+    "description": "The ⓘ button's name. $1: the saver"
+  },
+  "opt_veil_does": {
+    "message": "Veil se encarga",
+    "description": "Beside the ads saver in Astrelle, when Veil blocks ads"
+  },
+  "opt_astrelle_autoplay": {
+    "message": "En Astrelle, la reproducción automática del navegador también sigue este ajuste.",
+    "description": "Under Stop autoplay, in Astrelle"
   },
   "opt_youtube_max": {
     "message": "Calidad máxima de YouTube",
     "description": "Section"
   },
   "opt_youtube_lead": {
-    "message": "Sip mantiene los videos en esta calidad o por debajo. Solo tú la cambias: los niveles de ahorro nunca lo hacen. También está en la ventana de Sip cuando estás en YouTube.",
+    "message": "Solo tú la cambias. Los niveles de ahorro, nunca.",
     "description": "Section lead"
   },
+  "opt_sites": {
+    "message": "Reglas por sitio",
+    "description": "Section"
+  },
   "opt_sites_lead": {
-    "message": "Sitios donde cambiaste lo que hace Sip. Configúralos desde la ventana de Sip mientras estás en el sitio, o aquí.",
+    "message": "Sitios donde cambiaste lo que hace Sip. También puedes ajustarlos desde la ventana de Sip.",
     "description": "Section lead"
   },
   "opt_no_rules": {
@@ -349,23 +345,23 @@
   },
   "opt_add_what": {
     "message": "Qué cambiar ahí",
-    "description": "Select name"
+    "description": "Choice name"
   },
   "opt_add_all": {
     "message": "Desactivar ahí todo el ahorro",
-    "description": "Preset"
+    "description": "Choice"
   },
   "opt_add_images": {
     "message": "Mostrar sus imágenes",
-    "description": "Preset"
+    "description": "Choice"
   },
   "opt_add_autoplay": {
     "message": "Dejar que sus videos se reproduzcan solos",
-    "description": "Preset"
+    "description": "Choice"
   },
   "opt_add_block_images": {
     "message": "Bloquear sus imágenes",
-    "description": "Preset"
+    "description": "Choice"
   },
   "opt_add": {
     "message": "Agregar",
@@ -377,58 +373,62 @@
   },
   "opt_remove_site": {
     "message": "Quitar las reglas de $1",
-    "description": "$1 a site"
+    "description": "Button name. $1: a site"
   },
   "opt_rule_trackers_on": {
-    "message": "Rastreadores bloqueados",
-    "description": "Rule state"
+    "message": "Anuncios bloqueados",
+    "description": "A site rule's state"
   },
   "opt_rule_trackers_off": {
-    "message": "Rastreadores permitidos",
-    "description": "Rule state"
+    "message": "Anuncios permitidos",
+    "description": "A site rule's state"
   },
   "opt_rule_autoplay_on": {
     "message": "Autoplay detenido",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
   "opt_rule_autoplay_off": {
     "message": "Autoplay permitido",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
   "opt_rule_images_on": {
     "message": "Imágenes bloqueadas",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
   "opt_rule_images_off": {
     "message": "Imágenes visibles",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
   "opt_rule_fonts_on": {
     "message": "Fuentes bloqueadas",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
   "opt_rule_fonts_off": {
     "message": "Fuentes visibles",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
-  "opt_overhead": {
-    "message": "Consumo extra de la red (estimado)",
-    "description": "Field"
+  "opt_chip_trackers": {
+    "message": "Anuncios",
+    "description": "A site rule's short name"
   },
-  "opt_overhead_hint": {
-    "message": "Tu operador también cuenta el cifrado y las cabeceras de los paquetes, que un navegador nunca ve. Sip suma esta parte solo para el plan; las cifras por sitio quedan tal como se midieron.",
-    "description": "Field hint"
+  "opt_chip_autoplay": {
+    "message": "Autorreproducción",
+    "description": "A site rule's short name"
   },
-  "opt_units": {
-    "message": "Unidades",
-    "description": "Field"
+  "opt_chip_images": {
+    "message": "Imágenes",
+    "description": "A site rule's short name"
   },
-  "opt_units_line": {
-    "message": "1 GB = 1.000.000.000 bytes, como cuentan los operadores.",
-    "description": "Read-only units line"
+  "opt_chip_fonts": {
+    "message": "Fuentes",
+    "description": "A site rule's short name"
+  },
+  "opt_notify": {
+    "message": "Avisos",
+    "description": "Section"
   },
   "opt_notify_lead": {
-    "message": "Haz clic en una para abrir Sip.",
+    "message": "Haz clic en un aviso para abrir Sip.",
     "description": "Section lead"
   },
   "opt_notify_levels": {
@@ -440,100 +440,140 @@
     "description": "Switch"
   },
   "opt_notify_pace_hint": {
-    "message": "Más de 3 días antes de la renovación; como mucho una vez por semana.",
+    "message": "Como mucho una vez por semana.",
     "description": "Switch hint"
   },
   "opt_notify_sample": {
     "message": "Así se ve una",
-    "description": "Above the sample"
+    "description": "Above a sample alert"
   },
-  "opt_private_on": {
-    "message": "Se cuentan, como un total sin nombres de sitios.",
-    "description": "Private windows allowed"
+  "opt_more": {
+    "message": "Más",
+    "description": "Section"
   },
-  "opt_private_off": {
-    "message": "No se cuentan. Para contarlas, abre Complementos y temas, elige Sip y permítelo en ventanas privadas.",
-    "description": "Private windows not allowed"
+  "opt_counting": {
+    "message": "Conteo",
+    "description": "Heading"
   },
-  "opt_private_off_android": {
-    "message": "No se cuentan. Para contarlas, abre el menú de Firefox, luego Extensiones, elige Sip y permítelo en navegación privada.",
-    "description": "Private tabs not allowed, on Firefox for Android"
+  "opt_overhead": {
+    "message": "Sobrecarga de red",
+    "description": "Slider"
   },
-  "opt_lang_auto": {
-    "message": "Automático",
-    "description": "Language: follow the browser"
+  "opt_overhead_hint": {
+    "message": "Los operadores también cuentan el cifrado y las cabeceras de los paquetes, que el navegador no ve. Sip lo suma solo al total del plan.",
+    "description": "Slider hint"
+  },
+  "opt_units": {
+    "message": "Unidades",
+    "description": "Row"
+  },
+  "opt_units_line": {
+    "message": "1 GB = 1.000.000.000 bytes, como cuentan los operadores.",
+    "description": "Row"
+  },
+  "opt_accuracy": {
+    "message": "¿Qué precisión tiene Sip?",
+    "description": "Opens the details"
   },
   "opt_accuracy_lead": {
-    "message": "Sip cuenta lo que este navegador envía y recibe, según los contadores de bytes del propio Firefox. Algunos datos nunca pasan por él.",
-    "description": "Section lead"
+    "message": "Sip cuenta lo que este navegador envía y recibe. Algunos datos nunca pasan por él.",
+    "description": "Details lead"
   },
   "opt_counted": {
     "message": "Se cuenta",
-    "description": "Heading"
+    "description": "List heading"
   },
   "opt_counted_pages": {
     "message": "Páginas, videos y descargas",
-    "description": "Counted"
+    "description": "List"
   },
   "opt_counted_uploads": {
     "message": "Subidas y cabeceras",
-    "description": "Counted"
+    "description": "List"
   },
   "opt_counted_stopped": {
-    "message": "Transferencias que detuviste a medias",
-    "description": "Counted"
+    "message": "Descargas que detuviste a medias",
+    "description": "List"
   },
   "opt_counted_private": {
     "message": "Ventanas privadas, si se permite",
-    "description": "Counted"
+    "description": "List"
   },
   "opt_not_counted": {
     "message": "No se cuenta",
-    "description": "Heading"
+    "description": "List heading"
   },
   "opt_nc_other": {
     "message": "Otras apps y dispositivos",
-    "description": "Not counted"
+    "description": "List"
   },
   "opt_nc_updates": {
     "message": "Actualizaciones del navegador y complementos",
-    "description": "Not counted"
+    "description": "List"
   },
   "opt_nc_calls": {
     "message": "Videollamadas y conexiones en vivo",
-    "description": "Not counted"
+    "description": "List"
   },
   "opt_nc_overhead": {
     "message": "Cifrado y paquetes",
-    "description": "Not counted"
+    "description": "List"
   },
   "opt_reads_low": {
     "message": "Sip cuenta de menos",
-    "description": "Which way the error goes"
+    "description": "Beside a list item"
   },
   "opt_overhead_covers": {
-    "message": "el consumo extra estimado lo cubre",
-    "description": "Which way the error goes"
+    "message": "lo cubre la sobrecarga",
+    "description": "Beside a list item"
   },
   "opt_verdict": {
-    "message": "Sip se queda más bien corto. El contador de tu operador es el oficial: revísalo de vez en cuando e ingrésalo en Tu plan.",
-    "description": "Accuracy verdict"
+    "message": "Sip tiende a contar de menos. Mira de vez en cuando el contador de tu operador e introdúcelo en Tu plan.",
+    "description": "Under the lists"
+  },
+  "opt_private": {
+    "message": "Ventanas privadas",
+    "description": "Heading"
+  },
+  "opt_private_on": {
+    "message": "Se cuentan, como un total sin nombres de sitios.",
+    "description": "Status"
+  },
+  "opt_private_off": {
+    "message": "No se cuentan. Para contarlas, abre Complementos y temas, elige Sip y permítelo en ventanas privadas.",
+    "description": "Status"
+  },
+  "opt_private_off_android": {
+    "message": "No se cuentan. Para contarlas, abre el menú de Firefox, luego Extensiones, elige Sip y permítelo en navegación privada.",
+    "description": "Status"
+  },
+  "opt_language": {
+    "message": "Idioma",
+    "description": "Heading"
+  },
+  "opt_lang_auto": {
+    "message": "Automático",
+    "description": "Choice"
+  },
+  "opt_data": {
+    "message": "Tus datos",
+    "description": "Heading"
   },
   "opt_history": {
     "message": "Historial de uso",
-    "description": "Field"
+    "description": "Row"
   },
   "opt_history_hint": {
     "message": "Dos meses de totales diarios por sitio, guardados en este dispositivo. Sip no envía nada a ningún lado.",
-    "description": "Field hint"
+    "description": "Row hint"
   },
   "opt_delete_history": {
     "message": "Borrar historial",
     "description": "Button"
   },
   "opt_footer": {
-    "message": "Sip 1.1 · Software libre bajo la MPL-2.0",
-    "description": "Footer"
+    "message": "Sip 1.2 · Software libre bajo la MPL-2.0",
+    "description": "Page footer"
   },
   "opt_source": {
     "message": "Código fuente",
@@ -541,66 +581,82 @@
   },
   "first_title": {
     "message": "Te damos la bienvenida a Sip",
-    "description": "First-run heading"
+    "description": "Heading"
   },
-  "first_lead": {
-    "message": "Sip cuenta los datos que usa este navegador y ahorra donde puede. Unas pocas preguntas y listo.",
-    "description": "First-run lead"
+  "first_step": {
+    "message": "Paso $1 de $2",
+    "description": "$1: this step; $2: how many"
   },
-  "first_budget_hint": {
-    "message": "El tamaño de tu plan, o la parte que puede usar este navegador. Déjalo vacío para no poner límite.",
-    "description": "Field hint"
+  "first_q_plan": {
+    "message": "¿De cuánto es tu plan mensual?",
+    "description": "Question"
+  },
+  "first_q_plan_lead": {
+    "message": "Sip te avisa antes de que se acabe.",
+    "description": "Under the question"
+  },
+  "first_other": {
+    "message": "Otro…",
+    "description": "Choice: type a size"
+  },
+  "first_no_plan": {
+    "message": "Sin plan",
+    "description": "Choice"
+  },
+  "first_no_plan_hint": {
+    "message": "¿Sin plan? Sip solo cuenta y ahorra.",
+    "description": "Under the choices"
+  },
+  "first_q_renews": {
+    "message": "¿Cuándo se renueva?",
+    "description": "Question"
   },
   "first_renews": {
-    "message": "Se renueva el día",
+    "message": "Día del mes",
     "description": "Field"
   },
-  "first_renews_hint": {
-    "message": "El día del mes en que tus datos vuelven a empezar.",
-    "description": "Field hint"
-  },
   "first_used": {
-    "message": "Usado hasta ahora en este periodo (opcional)",
+    "message": "Usado hasta ahora (opcional)",
     "description": "Field"
   },
   "first_used_hint": {
-    "message": "Lo que tu operador dice que has usado, para que la cuenta empiece bien.",
+    "message": "Lo que indica tu operador, para que Sip empiece bien.",
     "description": "Field hint"
+  },
+  "first_q_level": {
+    "message": "¿Cuánto debe ahorrar Sip?",
+    "description": "Question"
+  },
+  "first_q_level_lead": {
+    "message": "Puedes cambiarlo cuando quieras.",
+    "description": "Under the question"
   },
   "first_button": {
     "message": "El botón de Sip está en la barra de herramientas: haz clic para ver lo que te queda.",
-    "description": "Note"
+    "description": "Tip"
   },
   "first_button_android": {
     "message": "Sip está en el menú de Firefox, dentro de Extensiones: tócalo para ver lo que te queda.",
-    "description": "Note, on Firefox for Android"
+    "description": "Tip"
   },
   "first_only_browser": {
     "message": "Sip solo ve este navegador. Tu teléfono y otras apps también usan datos.",
-    "description": "Note"
+    "description": "Tip"
+  },
+  "first_next": {
+    "message": "Siguiente",
+    "description": "Button"
+  },
+  "first_back": {
+    "message": "Atrás",
+    "description": "Button"
+  },
+  "first_skip": {
+    "message": "Omitir",
+    "description": "Button"
   },
   "first_done": {
     "message": "Listo",
     "description": "Button"
-  },
-  "popup_runs_out": {
-    "message": "Se acaba ≈ $1, $2 antes",
-    "description": "Under the bar when the pace is too fast: $1 a date, $2 days"
-  },
-  "popup_projection": {
-    "message": "≈ $1 para el $2",
-    "description": "Under the bar: $1 projected use by $2 the renewal date"
-  },
-  "popup_blocked__one": {
-    "message": "$1 bloqueado",
-    "description": "What Sip saved: $1 requests blocked"
-  },
-  "popup_blocked__many": {
-    "message": "$1 bloqueados",
-    "description": "What Sip saved: $1 requests blocked"
-  },
-  "popup_blocked__other": {
-    "message": "$1 bloqueados",
-    "description": "What Sip saved: $1 requests blocked"
   }
 }

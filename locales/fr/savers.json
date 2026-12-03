@@ -1,7 +1,7 @@
 {
   "level_off": {
     "message": "Désactivé",
-    "description": "Saving level: saving paused"
+    "description": "Saving level"
   },
   "level_light": {
     "message": "Léger",
@@ -17,139 +17,139 @@
   },
   "level_custom": {
     "message": "Personnalisé",
-    "description": "Your own mix of savers, not one of the levels"
+    "description": "Saving level: the person's own mix"
   },
   "level_default": {
     "message": "Par défaut",
-    "description": "Marks the default level"
+    "description": "Tag on the default level"
   },
   "level_off_desc": {
-    "message": "Les économies sont en pause. Votre limite YouTube reste active.",
-    "description": "What Off does"
+    "message": "Compte seulement.",
+    "description": "One line"
   },
   "level_light_desc": {
-    "message": "Bloque les traqueurs lourds. Les pages s’affichent et se lisent comme d’habitude.",
-    "description": "What Light does"
+    "message": "Bloque les publicités gourmandes.",
+    "description": "One line"
   },
   "level_balanced_desc": {
-    "message": "Empêche aussi les vidéos de se lancer et de se télécharger toutes seules.",
-    "description": "What Balanced does"
+    "message": "Arrête aussi la lecture automatique.",
+    "description": "One line"
   },
   "level_max_desc": {
-    "message": "Bloque aussi les images. Les pages ont l’air inachevées ; réactivez les images pour un site dont vous avez besoin.",
-    "description": "What Max does"
+    "message": "Bloque aussi les images.",
+    "description": "One line"
   },
   "level_custom_desc": {
     "message": "Votre propre choix d’économiseurs.",
-    "description": "What Custom means"
+    "description": "One line"
   },
   "saver_autoplay_name": {
     "message": "Bloquer la lecture automatique",
-    "description": "Saver name"
+    "description": "Saver"
   },
   "saver_autoplay_saves": {
-    "message": "Les vidéos et le son ne se lancent pas et ne se téléchargent pas avant que vous appuyiez sur lecture.",
-    "description": "What the autoplay saver saves"
+    "message": "Les vidéos attendent que vous appuyiez sur lecture.",
+    "description": "One line"
   },
   "saver_autoplay_breaks": {
-    "message": "Certains lecteurs demandent un second clic. Les vidéos YouTube que vous ouvrez se lancent quand même.",
-    "description": "What the autoplay saver may break"
+    "message": "Certains lecteurs demandent un second clic.",
+    "description": "What it may break"
   },
   "saver_trackers_name": {
-    "message": "Bloquer les traqueurs lourds",
-    "description": "Saver name"
+    "message": "Bloquer les publicités gourmandes",
+    "description": "Saver"
   },
   "saver_trackers_saves": {
-    "message": "Les publicités et scripts de pistage chargés sur page après page.",
-    "description": "What the trackers saver saves"
+    "message": "Évite les serveurs de publicité et de pistage les plus lourds.",
+    "description": "One line"
   },
   "saver_trackers_breaks": {
-    "message": "Ne casse presque jamais rien, mais les boutons « Se connecter avec Facebook » peuvent ne pas marcher. Pour bloquer bien davantage, utilisez uBlock Origin.",
-    "description": "What the trackers saver may break"
+    "message": "Rarement quelque chose, mais « Se connecter avec Facebook » peut ne pas marcher.",
+    "description": "What it may break"
   },
   "saver_images_name": {
     "message": "Bloquer les images",
-    "description": "Saver name"
+    "description": "Saver"
   },
   "saver_images_saves": {
-    "message": "Les photos et images, souvent la plus grosse partie d’une page.",
-    "description": "What the images saver saves"
+    "message": "La plus grosse économie. Les pages paraissent vides.",
+    "description": "One line"
   },
   "saver_images_breaks": {
-    "message": "Les pages ont l’air inachevées. Réactivez les images pour un site avec une règle de site.",
-    "description": "What the images saver may break"
+    "message": "Les pages paraissent inachevées. Autorisez les images d’un site dans Règles par site.",
+    "description": "What it may break"
   },
   "saver_fonts_name": {
     "message": "Bloquer les polices web",
-    "description": "Saver name"
+    "description": "Saver"
   },
   "saver_fonts_saves": {
-    "message": "Les fichiers de polices qu’un site télécharge lors de votre première visite.",
-    "description": "What the fonts saver saves"
+    "message": "Le texte utilise les polices de votre appareil.",
+    "description": "One line"
   },
   "saver_fonts_breaks": {
-    "message": "Des icônes peuvent devenir des mots comme « menu », et le texte utilise les polices de votre système.",
-    "description": "What the fonts saver may break"
+    "message": "Certaines icônes peuvent s’afficher en mots, comme « menu ».",
+    "description": "What it may break"
   },
   "saver_saveData_name": {
-    "message": "Demander des pages plus légères (Save-Data)",
-    "description": "Saver name"
+    "message": "Demander des pages plus légères",
+    "description": "Saver"
   },
   "saver_saveData_saves": {
-    "message": "Les sites qui le respectent envoient des images et vidéos plus petites.",
-    "description": "What Save-Data saves"
+    "message": "Les sites qui le prennent en charge envoient des images et vidéos plus petites.",
+    "description": "One line"
   },
   "saver_saveData_breaks": {
-    "message": "Peu de sites le respectent, et votre navigateur devient un peu plus facile à distinguer des autres.",
-    "description": "Save-Data's drawback (fingerprinting)"
+    "message": "Peu de sites le prennent en charge, et votre navigateur devient un peu plus facile à reconnaître.",
+    "description": "What it may break"
   },
   "yt_choice_240": {
     "message": "240p",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_360": {
     "message": "360p",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_480": {
     "message": "480p",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_720": {
     "message": "720p (HD)",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_1080": {
     "message": "1080p (Full HD)",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_0": {
     "message": "Sans limite",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_cost_240": {
     "message": "≈ 0,2 Go par heure",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_360": {
     "message": "≈ 0,3–0,4 Go par heure",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_480": {
     "message": "≈ 0,5–0,7 Go par heure",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_720": {
     "message": "≈ 1–1,5 Go par heure",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_1080": {
     "message": "≈ 1,5–3,3 Go par heure",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_0": {
     "message": "jusqu’à 3 Go par heure, voire plus",
-    "description": "What an hour of YouTube costs with no limit"
+    "description": "An hour's cost"
   },
   "yt_title": {
     "message": "Qualité YouTube",
@@ -157,38 +157,14 @@
   },
   "yt_your_choice": {
     "message": "Votre choix",
-    "description": "Marks the person's YouTube choice"
+    "description": "Badge"
   },
   "yt_applied_now": {
     "message": "Appliqué maintenant",
-    "description": "After lowering the limit: the playing video changes now"
+    "description": "After a change"
   },
   "yt_from_next": {
     "message": "Dès la prochaine vidéo",
-    "description": "After raising the limit: it applies from the next video"
-  },
-  "yt_levels_note": {
-    "message": "Les niveaux d’économie ne changent jamais votre qualité YouTube.",
-    "description": "Note under the YouTube choices"
-  },
-  "level_everything_light": {
-    "message": "Tout ce que fait Léger",
-    "description": "Max/Balanced card: includes the level below"
-  },
-  "level_everything_balanced": {
-    "message": "Tout ce que fait Équilibré",
-    "description": "Max card: includes Balanced"
-  },
-  "level_light_breaks": {
-    "message": "Presque rien ; « Se connecter avec Facebook » sur d’autres sites",
-    "description": "What Light may break"
-  },
-  "level_balanced_breaks": {
-    "message": "Certains lecteurs demandent un second clic",
-    "description": "What Balanced may break"
-  },
-  "level_max_breaks": {
-    "message": "Pages dépouillées ; réaffichez les images site par site",
-    "description": "What Max may break"
+    "description": "After a change"
   }
 }

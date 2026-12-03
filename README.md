@@ -15,7 +15,7 @@ on computers and on Android phones (and Astrelle, which bundles it). Everything 
   overhead estimate (+5% by default) covers what a browser never sees.
 - **Warnings** at 75%, 90% and 100%, and once a week if you're on pace to run out more than three
   days early. Clicking one opens Sip.
-- **Saving levels:** Light (heavy trackers), Balanced (also autoplay; the default) and Max
+- **Saving levels:** Light (data-heavy ads), Balanced (also autoplay; the default) and Max
   (also images), or Off to pause. Each saver can also be set on its own, and per site.
 - **YouTube quality** is the person's own choice (240p to 1080p, or no limit; 480p to start).
   Saving levels never change it.

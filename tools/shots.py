@@ -18,10 +18,10 @@ html,body{{margin:0}} .stage{{width:1280px;height:800px;display:flex;align-items
 font-family:system-ui,"Noto Sans Arabic",sans-serif;color:{fg};
 background:radial-gradient(ellipse at 0% 0%,{s1},transparent 60%),radial-gradient(ellipse at 100% 100%,{s3},transparent 60%),{s2}}}
 h1{{font-size:46px;line-height:1.15;margin:0 0 16px;max-width:520px;letter-spacing:-.01em}} p{{font-size:21px;line-height:1.5;margin:0;max-width:500px;opacity:.8}}
-img{{border-radius:16px;box-shadow:0 30px 70px rgba(10,40,50,.28),0 4px 14px rgba(10,40,50,.18)}}</style>
+img{{border-radius:16px;box-shadow:0 30px 70px rgba(30,30,80,.28),0 4px 14px rgba(30,30,80,.18)}}</style>
 <div class=stage id=stage><div><h1>{title}</h1><p>{text}</p></div><img src="data:image/png;base64,{img}"></div>"""
-LIGHT = dict(fg="#13242b", s1="#cdeee8", s2="#eaf0f6", s3="#e1e0fb")
-DARK = dict(fg="#e4eef0", s1="#0b2a2c", s2="#0f1820", s3="#18163a")
+LIGHT = dict(fg="#1d2033", s1="#dcf3fa", s2="#e3e5fc", s3="#eedff9")   # Astrelle's Nebula, as Sip's pages
+DARK = dict(fg="#e9eaf6", s1="#0b1424", s2="#141433", s3="#1f1236")
 
 
 def viewport(ctx, width, height):
@@ -60,10 +60,13 @@ def main():
         tab = lambda: ctx.chrome_js("""const { ExtensionParent } = ChromeUtils.importESModule('resource://gre/modules/ExtensionParent.sys.mjs');
           return ExtensionParent.apiManager.global.tabTracker.getId(gBrowser.selectedTab);""")
 
-        def popup(url):
+        def popup(url, panel=None):
             ctx.open_tab(url, wait=0.3)
             ctx.open_sip_page("popup", f"?tabId={tab()}")
             time.sleep(1.2)
+            if panel:
+                ctx.click(panel)
+                time.sleep(0.6)
             return element_shot(ctx)
 
         def stage(name, img, title, text, lang="en", dark=False):
@@ -79,23 +82,23 @@ def main():
           return true;""")
         month(ctx, early=1.7e9, recent=1.0e9, today=0.6e9)
         stage("1-popup", popup("http://asuracomic.net/"), "See what's left, at a glance",
-              "How much of your plan is left, where your pace ends by renewal, and today's fair share. Then the sites that used the most.")
-        stage("2-youtube", popup("http://www.youtube.com/watch?v=x"), "YouTube quality is your choice",
+              "What's left of your plan, and the site you're on with its savers. Top sites are one tap away.")
+        stage("2-youtube", popup("http://www.youtube.com/watch?v=x", "#yt-open"), "YouTube quality is your choice",
               "From 240p to 1080p, or no limit, with what an hour costs. Saving levels never change it.")
         month(ctx, early=1.9e9, recent=2.6e9, today=2.2e9)
         ctx.chrome_js("Services.prefs.setIntPref('ui.systemUsesDarkTheme', 1); return true;")
         stage("3-dark", popup("http://asuracomic.net/"), "A warning before you run out",
-              "At this pace you'd run out early, so Sip says when, and offers Max saving to stretch what's left.", dark=True)
+              "At this pace you'd run out early, so Sip says when, in time to slow down.", dark=True)
         ctx.chrome_js("Services.prefs.setIntPref('ui.systemUsesDarkTheme', 0); return true;")
         month(ctx, early=1.7e9, recent=1.0e9, today=0.6e9, settings={"opt.lang": "ar"})
         stage("4-arabic", popup("http://asuracomic.net/"), "بالعربية أيضًا",
-              "سِب يتحدث العربية من اليمين إلى اليسار، مع الأرقام والوحدات كما يكتبها مزوّد الخدمة.", lang="ar")
+              "رشفة تتحدث العربية من اليمين إلى اليسار، بالأرقام والوحدات كما تكتبها شركة الاتصالات.", lang="ar")
         ctx.set_sip_storage({"opt.lang": "en"})
         ctx.open_sip_page("options")
         time.sleep(1)
         viewport(ctx, 1280, 800)
         time.sleep(0.5)
-        ctx.page_js("document.getElementById('level').scrollIntoView({ block: 'start' }); window.scrollBy(0, -20); return true;")
+        ctx.page_js("document.getElementById('saving').scrollIntoView({ block: 'start' }); window.scrollBy(0, -20); return true;")
         time.sleep(0.4)
         ctx.m.context("content")
         try:

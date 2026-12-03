@@ -37,7 +37,7 @@ test('signed sizes, counts and dates', () => {
 
 test('Arabic uses its own units and Arabic-Indic digits', () => {
   const fmt = useLanguage('ar');
-  assert.equal(formatBytes(1.42e9, fmt), '١٫٤٢ جيجا');
+  assert.equal(formatBytes(1.42e9, fmt), '١٫٤٢ غيغابايت');
   assert.equal(formatBytes(512, fmt), '٥١٢ بايت');
   assert.match(formatDate('2026-12-01', fmt), /^١ /);
   assert.equal(makeFormatter('ar').locale, 'ar-u-nu-arab');

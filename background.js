@@ -9,7 +9,7 @@ import { badgeFor, notificationFor, summaryFrom } from './lib/summary.js';
 import { buildView } from './lib/view.js';
 import { MSG } from './lib/messages.js';
 import { applyImport, isLegacy, migrate, SCHEMA } from './lib/migrate.js';
-import { applyLevel, buildRules, buildScripts, effective, LEVEL_NAMES, wouldBlock } from './lib/savers.js';
+import { applyLevel, buildRules, buildScripts, effective, LEVEL_NAMES, withoutAds, wouldBlock } from './lib/savers.js';
 import { initI18n, t, uiLocale } from './lib/i18n.js';
 import { makeFormatter } from './lib/format.js';
 import { planRuleUpdate, planScriptUpdate } from './lib/apply.js';
@@ -34,6 +34,7 @@ let stats = { image: [0, 0], font: [0, 0], tracker: [0, 0] };
 let statsDirty = false;
 let ack = {};
 let hostMark = null;        // "astrelle" once Astrelle has said so
+let veil = false;           // Astrelle's Veil blocks ads: Sip's own ad list steps aside (withoutAds)
 let fmt = makeFormatter('en', t);
 let flushTimer = null;
 let held = null;            // while stored days are being replaced: requests to add afterwards
@@ -84,6 +85,7 @@ function load(stored) {
   stats = stored['stats.avg'] ?? { image: [0, 0], font: [0, 0], tracker: [0, 0] };
   ack = stored.ack ?? {};
   hostMark = stored.host ?? null;
+  veil = stored.veil === true;
 }
 
 const ready = (async () => {
@@ -191,7 +193,7 @@ function failed(d) {
   const exact = exactBytes(d);
   if (exact) add(siteOf(d, fallbackSite(d)), exact);
   if (d.error !== DNR_BLOCK_ERROR || exact || d.statusCode) return;
-  const saver = wouldBlock(d, settings);
+  const saver = wouldBlock(d, applied());
   if (!saver || seenBlocked(d)) return;
   const [n, total] = stats[AVG_KIND[saver]] ?? [0, 0];
   add(siteOf(d, fallbackSite(d)), 0, { req: 1, est: n >= MIN_SAMPLES ? Math.round(total / n) : 0 });
@@ -320,8 +322,10 @@ function rewrite(compute) {
 
 // ----- Settings -------------------------------------------------------------------------------
 
+const applied = () => (veil ? withoutAds(settings) : settings);
+
 async function applyNow() {
-  const rules = planRuleUpdate(await api.declarativeNetRequest.getDynamicRules(), buildRules(settings));
+  const rules = planRuleUpdate(await api.declarativeNetRequest.getDynamicRules(), buildRules(applied()));
   if (rules) {
     count('rules');
     await api.declarativeNetRequest.updateDynamicRules(rules);
@@ -404,6 +408,10 @@ api.storage.onChanged.addListener((changes, area) => {
     if (changes['cmd.import']?.newValue) handleImport(changes['cmd.import'].newValue);
     if (changes['cmd.carrier']?.newValue) handleCarrierCommand(changes['cmd.carrier'].newValue);
     if (changes.host) hostMark = changes.host.newValue ?? null;
+    if (changes.veil && (changes.veil.newValue === true) !== veil) {
+      veil = changes.veil.newValue === true;
+      reconcile();
+    }
   });
 });
 
@@ -423,7 +431,7 @@ async function makeView({ tabUrl, tabIncognito } = {}) {
   return buildView({
     settings, days, carrier, now: new Date(), fmt,
     tabUrl: typeof tabUrl === 'string' ? tabUrl : undefined, tabIncognito: !!tabIncognito,
-    privateAllowed, hostAccess, astrelle: managed || hostMark === 'astrelle',
+    privateAllowed, hostAccess, astrelle: managed || hostMark === 'astrelle', veil,
   });
 }
 

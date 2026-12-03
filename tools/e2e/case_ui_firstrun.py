@@ -1,4 +1,4 @@
-"""First run: a fresh install opens it, filling it in writes the keys, and opening settings
+"""First run: a fresh install opens it, its three steps write the keys, and opening settings
 again doesn't show it again."""
 import time
 from common import SIP_ORIGIN
@@ -15,12 +15,19 @@ def run(ctx):
     checks = {f"a fresh install opens first run ({url})": url.startswith(SIP_ORIGIN + "/options.html?first=1")}
     time.sleep(0.5)
     checks["it shows the setup, not the settings"] = ctx.page_js("return !document.getElementById('first-run').hidden && document.getElementById('page').hidden;")
+    # Three steps: the plan's size (a chip, or Other and a figure); the renewal; how hard to save.
+    ctx.click('#f-sizes [data-size="other"]')
     ctx.type("#f-budget", "50", enter=False)
+    ctx.click("#f-next")
+    time.sleep(0.4)
     ctx.type("#f-day", "7", enter=False)
     ctx.type("#f-used", "12", enter=False)
+    ctx.click("#f-next")
+    time.sleep(0.4)
+    checks["the last step says Done"] = ctx.page_js("return document.getElementById('f-next').textContent;") == "Done"
     ctx.click('#f-level [data-level="max"]')
-    ctx.click('#f-yt [data-q="720"]')
-    ctx.click("#f-done")
+    ctx.page_js("const s = document.getElementById('f-yt'); s.value = '720'; s.dispatchEvent(new Event('change')); return true;")
+    ctx.click("#f-next")
     time.sleep(1)
     stored = ctx.sip_storage()
     checks[f"filling it in writes the keys"] = (stored.get("opt.budgetGB") == 50 and stored.get("opt.period") == {"kind": "monthly", "day": 7}

@@ -1,7 +1,7 @@
 {
   "level_off": {
     "message": "オフ",
-    "description": "Saving level: saving paused"
+    "description": "Saving level"
   },
   "level_light": {
     "message": "ライト",
@@ -17,139 +17,139 @@
   },
   "level_custom": {
     "message": "カスタム",
-    "description": "Your own mix of savers, not one of the levels"
+    "description": "Saving level: the person's own mix"
   },
   "level_default": {
     "message": "標準",
-    "description": "Marks the default level"
+    "description": "Tag on the default level"
   },
   "level_off_desc": {
-    "message": "節約を一時停止しています。YouTube の画質制限はそのままです。",
-    "description": "What Off does"
+    "message": "数えるだけ。",
+    "description": "One line"
   },
   "level_light_desc": {
-    "message": "重いトラッカーをブロックします。ページの見た目や再生はいつもどおりです。",
-    "description": "What Light does"
+    "message": "通信量の多い広告をブロック。",
+    "description": "One line"
   },
   "level_balanced_desc": {
-    "message": "さらに、動画が勝手に再生・ダウンロードされるのを止めます。",
-    "description": "What Balanced does"
+    "message": "自動再生も止めます。",
+    "description": "One line"
   },
   "level_max_desc": {
-    "message": "さらに画像もブロックします。ページは未完成のように見えるので、必要なサイトでは画像を戻してください。",
-    "description": "What Max does"
+    "message": "画像もブロック。",
+    "description": "One line"
   },
   "level_custom_desc": {
     "message": "節約機能を自分で組み合わせた状態です。",
-    "description": "What Custom means"
+    "description": "One line"
   },
   "saver_autoplay_name": {
     "message": "自動再生を止める",
-    "description": "Saver name"
+    "description": "Saver"
   },
   "saver_autoplay_saves": {
-    "message": "再生ボタンを押すまで、動画や音声は再生もダウンロードもされません。",
-    "description": "What the autoplay saver saves"
+    "message": "再生を押すまで動画は待ちます。",
+    "description": "One line"
   },
   "saver_autoplay_breaks": {
-    "message": "プレーヤーによってはもう一度クリックが必要です。自分で開いた YouTube の動画は再生されます。",
-    "description": "What the autoplay saver may break"
+    "message": "プレーヤーによっては 2 回クリックが必要です。",
+    "description": "What it may break"
   },
   "saver_trackers_name": {
-    "message": "重いトラッカーをブロック",
-    "description": "Saver name"
+    "message": "通信量の多い広告をブロック",
+    "description": "Saver"
   },
   "saver_trackers_saves": {
-    "message": "ページを開くたびに読み込まれる広告や追跡スクリプト。",
-    "description": "What the trackers saver saves"
+    "message": "とくに重い広告・トラッキングのサーバーを避けます。",
+    "description": "One line"
   },
   "saver_trackers_breaks": {
-    "message": "問題が起きることはまれですが、「Facebook でログイン」ボタンが動かないことがあります。もっと多くをブロックするなら uBlock Origin を使ってください。",
-    "description": "What the trackers saver may break"
+    "message": "ほとんど影響はありませんが、「Facebook でログイン」が使えないことがあります。",
+    "description": "What it may break"
   },
   "saver_images_name": {
     "message": "画像をブロック",
-    "description": "Saver name"
+    "description": "Saver"
   },
   "saver_images_saves": {
-    "message": "写真や画像。ページの中でいちばん大きいことがよくあります。",
-    "description": "What the images saver saves"
+    "message": "いちばん節約できますが、ページは空っぽに見えます。",
+    "description": "One line"
   },
   "saver_images_breaks": {
-    "message": "ページが未完成のように見えます。サイトルールで、そのサイトの画像を戻せます。",
-    "description": "What the images saver may break"
+    "message": "ページが未完成に見えます。サイトルールでサイトごとに画像を許可できます。",
+    "description": "What it may break"
   },
   "saver_fonts_name": {
     "message": "Web フォントをブロック",
-    "description": "Saver name"
+    "description": "Saver"
   },
   "saver_fonts_saves": {
-    "message": "サイトに初めてアクセスしたときにダウンロードされるフォントファイル。",
-    "description": "What the fonts saver saves"
+    "message": "文字は端末のフォントで表示されます。",
+    "description": "One line"
   },
   "saver_fonts_breaks": {
-    "message": "アイコンが「menu」のような文字になったり、文字がシステムのフォントで表示されたりします。",
-    "description": "What the fonts saver may break"
+    "message": "一部のアイコンが「menu」のような文字で表示されることがあります。",
+    "description": "What it may break"
   },
   "saver_saveData_name": {
-    "message": "軽いページをサイトに頼む（Save-Data）",
-    "description": "Saver name"
+    "message": "軽いページを求める",
+    "description": "Saver"
   },
   "saver_saveData_saves": {
-    "message": "対応しているサイトは、小さめの画像や動画を送ってきます。",
-    "description": "What Save-Data saves"
+    "message": "対応サイトは小さめの画像や動画を送ります。",
+    "description": "One line"
   },
   "saver_saveData_breaks": {
-    "message": "対応しているサイトは少なく、ブラウザーがほかと少し見分けやすくなります。",
-    "description": "Save-Data's drawback (fingerprinting)"
+    "message": "対応サイトは少なく、ブラウザーが少し見分けやすくなります。",
+    "description": "What it may break"
   },
   "yt_choice_240": {
     "message": "240p",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_360": {
     "message": "360p",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_480": {
     "message": "480p",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_720": {
     "message": "720p（HD）",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_1080": {
     "message": "1080p（フル HD）",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_0": {
     "message": "制限なし",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_cost_240": {
     "message": "1 時間で ≈ 0.2 GB",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_360": {
     "message": "1 時間で ≈ 0.3–0.4 GB",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_480": {
     "message": "1 時間で ≈ 0.5–0.7 GB",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_720": {
     "message": "1 時間で ≈ 1–1.5 GB",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_1080": {
     "message": "1 時間で ≈ 1.5–3.3 GB",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_0": {
     "message": "1 時間で 3 GB 以上になることも",
-    "description": "What an hour of YouTube costs with no limit"
+    "description": "An hour's cost"
   },
   "yt_title": {
     "message": "YouTube の画質",
@@ -157,38 +157,14 @@
   },
   "yt_your_choice": {
     "message": "あなたの選択",
-    "description": "Marks the person's YouTube choice"
+    "description": "Badge"
   },
   "yt_applied_now": {
     "message": "すぐに適用",
-    "description": "After lowering the limit: the playing video changes now"
+    "description": "After a change"
   },
   "yt_from_next": {
     "message": "次の動画から適用",
-    "description": "After raising the limit: it applies from the next video"
-  },
-  "yt_levels_note": {
-    "message": "節約レベルで YouTube の画質が変わることはありません。",
-    "description": "Note under the YouTube choices"
-  },
-  "level_everything_light": {
-    "message": "「ライト」の内容すべて",
-    "description": "Max/Balanced card: includes the level below"
-  },
-  "level_everything_balanced": {
-    "message": "「バランス」の内容すべて",
-    "description": "Max card: includes Balanced"
-  },
-  "level_light_breaks": {
-    "message": "ほぼなし。ほかのサイトの「Facebook でログイン」",
-    "description": "What Light may break"
-  },
-  "level_balanced_breaks": {
-    "message": "プレーヤーによってはもう一度クリックが必要",
-    "description": "What Balanced may break"
-  },
-  "level_max_breaks": {
-    "message": "ページが簡素に。画像はサイトごとに戻せます",
-    "description": "What Max may break"
+    "description": "After a change"
   }
 }

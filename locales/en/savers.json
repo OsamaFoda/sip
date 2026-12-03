@@ -1,7 +1,7 @@
 {
   "level_off": {
     "message": "Off",
-    "description": "Saving level: saving paused"
+    "description": "Saving level"
   },
   "level_light": {
     "message": "Light",
@@ -17,139 +17,139 @@
   },
   "level_custom": {
     "message": "Custom",
-    "description": "Your own mix of savers, not one of the levels"
+    "description": "Saving level: the person's own mix"
   },
   "level_default": {
     "message": "Default",
-    "description": "Marks the default level"
+    "description": "Tag on the default level"
   },
   "level_off_desc": {
-    "message": "Saving is paused. Your YouTube limit stays on.",
-    "description": "What Off does"
+    "message": "Only counts.",
+    "description": "One line"
   },
   "level_light_desc": {
-    "message": "Blocks heavy trackers. Pages look and play as usual.",
-    "description": "What Light does"
+    "message": "Blocks data-heavy ads.",
+    "description": "One line"
   },
   "level_balanced_desc": {
-    "message": "Also stops videos from playing and downloading on their own.",
-    "description": "What Balanced does"
+    "message": "Also stops autoplay.",
+    "description": "One line"
   },
   "level_max_desc": {
-    "message": "Also blocks images. Pages look unfinished; turn images back on for a site you need.",
-    "description": "What Max does"
+    "message": "Also blocks images.",
+    "description": "One line"
   },
   "level_custom_desc": {
     "message": "Your own mix of savers.",
-    "description": "What Custom means"
+    "description": "One line"
   },
   "saver_autoplay_name": {
     "message": "Stop autoplay",
-    "description": "Saver name"
+    "description": "Saver"
   },
   "saver_autoplay_saves": {
-    "message": "Videos and sound don't play or download until you press play.",
-    "description": "What the autoplay saver saves"
+    "message": "Videos wait until you press play.",
+    "description": "One line"
   },
   "saver_autoplay_breaks": {
-    "message": "Some players need a second click. YouTube videos you open still play.",
-    "description": "What the autoplay saver may break"
+    "message": "Some players need a second click.",
+    "description": "What it may break"
   },
   "saver_trackers_name": {
-    "message": "Block heavy trackers",
-    "description": "Saver name"
+    "message": "Block data-heavy ads",
+    "description": "Saver"
   },
   "saver_trackers_saves": {
-    "message": "Ads and tracking scripts that load on page after page.",
-    "description": "What the trackers saver saves"
+    "message": "Skips the heaviest ad and tracking servers.",
+    "description": "One line"
   },
   "saver_trackers_breaks": {
-    "message": "Rarely breaks anything, though \"Log in with Facebook\" buttons may not work. For much more blocking, use uBlock Origin.",
-    "description": "What the trackers saver may break"
+    "message": "Rarely anything, though \"Log in with Facebook\" may not work.",
+    "description": "What it may break"
   },
   "saver_images_name": {
     "message": "Block images",
-    "description": "Saver name"
+    "description": "Saver"
   },
   "saver_images_saves": {
-    "message": "Photos and pictures, often the largest part of a page.",
-    "description": "What the images saver saves"
+    "message": "The biggest saving. Pages look bare.",
+    "description": "One line"
   },
   "saver_images_breaks": {
-    "message": "Pages look unfinished. Turn images back on for a site with a site rule.",
-    "description": "What the images saver may break"
+    "message": "Pages look unfinished. Allow images for a site under Site rules.",
+    "description": "What it may break"
   },
   "saver_fonts_name": {
     "message": "Block web fonts",
-    "description": "Saver name"
+    "description": "Saver"
   },
   "saver_fonts_saves": {
-    "message": "Font files a site downloads the first time you visit it.",
-    "description": "What the fonts saver saves"
+    "message": "Text uses your device's fonts.",
+    "description": "One line"
   },
   "saver_fonts_breaks": {
-    "message": "Icons may turn into words like \"menu\", and text uses your system's fonts.",
-    "description": "What the fonts saver may break"
+    "message": "Some icons may show as words, like \"menu\".",
+    "description": "What it may break"
   },
   "saver_saveData_name": {
-    "message": "Ask sites for lighter pages (Save-Data)",
-    "description": "Saver name"
+    "message": "Ask for lighter pages",
+    "description": "Saver"
   },
   "saver_saveData_saves": {
-    "message": "Sites that honour it send smaller images and video.",
-    "description": "What Save-Data saves"
+    "message": "Sites that support it send smaller images and video.",
+    "description": "One line"
   },
   "saver_saveData_breaks": {
-    "message": "Few sites honour it, and it makes your browser a little easier to tell apart from others.",
-    "description": "Save-Data's drawback (fingerprinting)"
+    "message": "Few sites support it, and it makes your browser slightly easier to recognise.",
+    "description": "What it may break"
   },
   "yt_choice_240": {
     "message": "240p",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_360": {
     "message": "360p",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_480": {
     "message": "480p",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_720": {
     "message": "720p (HD)",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_1080": {
     "message": "1080p (Full HD)",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_0": {
     "message": "No limit",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_cost_240": {
     "message": "≈ 0.2 GB an hour",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_360": {
     "message": "≈ 0.3–0.4 GB an hour",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_480": {
     "message": "≈ 0.5–0.7 GB an hour",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_720": {
     "message": "≈ 1–1.5 GB an hour",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_1080": {
     "message": "≈ 1.5–3.3 GB an hour",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_0": {
     "message": "up to 3 GB an hour or more",
-    "description": "What an hour of YouTube costs with no limit"
+    "description": "An hour's cost"
   },
   "yt_title": {
     "message": "YouTube quality",
@@ -157,38 +157,14 @@
   },
   "yt_your_choice": {
     "message": "Your choice",
-    "description": "Marks the person's YouTube choice"
+    "description": "Badge"
   },
   "yt_applied_now": {
     "message": "Applied now",
-    "description": "After lowering the limit: the playing video changes now"
+    "description": "After a change"
   },
   "yt_from_next": {
     "message": "From the next video",
-    "description": "After raising the limit: it applies from the next video"
-  },
-  "yt_levels_note": {
-    "message": "Saving levels never change your YouTube quality.",
-    "description": "Note under the YouTube choices"
-  },
-  "level_everything_light": {
-    "message": "Everything in Light",
-    "description": "Max/Balanced card: includes the level below"
-  },
-  "level_everything_balanced": {
-    "message": "Everything in Balanced",
-    "description": "Max card: includes Balanced"
-  },
-  "level_light_breaks": {
-    "message": "Rarely anything; \"Log in with Facebook\" on other sites",
-    "description": "What Light may break"
-  },
-  "level_balanced_breaks": {
-    "message": "Some players need a second click",
-    "description": "What Balanced may break"
-  },
-  "level_max_breaks": {
-    "message": "Pages look bare; show images again site by site",
-    "description": "What Max may break"
+    "description": "After a change"
   }
 }

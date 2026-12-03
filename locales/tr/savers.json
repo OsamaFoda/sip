@@ -1,7 +1,7 @@
 {
   "level_off": {
     "message": "Kapalı",
-    "description": "Saving level: saving paused"
+    "description": "Saving level"
   },
   "level_light": {
     "message": "Hafif",
@@ -17,139 +17,139 @@
   },
   "level_custom": {
     "message": "Özel",
-    "description": "Your own mix of savers, not one of the levels"
+    "description": "Saving level: the person's own mix"
   },
   "level_default": {
     "message": "Varsayılan",
-    "description": "Marks the default level"
+    "description": "Tag on the default level"
   },
   "level_off_desc": {
-    "message": "Tasarruf duraklatıldı. YouTube sınırınız açık kalır.",
-    "description": "What Off does"
+    "message": "Yalnızca sayar.",
+    "description": "One line"
   },
   "level_light_desc": {
-    "message": "Ağır izleyicileri engeller. Sayfalar her zamanki gibi görünür ve çalışır.",
-    "description": "What Light does"
+    "message": "Ağır reklamları engeller.",
+    "description": "One line"
   },
   "level_balanced_desc": {
-    "message": "Ayrıca videoların kendi kendine oynamasını ve inmesini durdurur.",
-    "description": "What Balanced does"
+    "message": "Otomatik oynatmayı da durdurur.",
+    "description": "One line"
   },
   "level_max_desc": {
-    "message": "Ayrıca resimleri engeller. Sayfalar yarım görünür; ihtiyacınız olan bir sitede resimleri yeniden açın.",
-    "description": "What Max does"
+    "message": "Resimleri de engeller.",
+    "description": "One line"
   },
   "level_custom_desc": {
     "message": "Kendi tasarruf özellikleri karışımınız.",
-    "description": "What Custom means"
+    "description": "One line"
   },
   "saver_autoplay_name": {
     "message": "Otomatik oynatmayı durdur",
-    "description": "Saver name"
+    "description": "Saver"
   },
   "saver_autoplay_saves": {
-    "message": "Video ve sesler siz oynat tuşuna basana kadar oynamaz ve inmez.",
-    "description": "What the autoplay saver saves"
+    "message": "Videolar siz oynata basana kadar bekler.",
+    "description": "One line"
   },
   "saver_autoplay_breaks": {
-    "message": "Bazı oynatıcılar ikinci bir tıklama ister. Açtığınız YouTube videoları yine oynar.",
-    "description": "What the autoplay saver may break"
+    "message": "Bazı oynatıcılar ikinci bir tıklama ister.",
+    "description": "What it may break"
   },
   "saver_trackers_name": {
-    "message": "Ağır izleyicileri engelle",
-    "description": "Saver name"
+    "message": "Ağır reklamları engelle",
+    "description": "Saver"
   },
   "saver_trackers_saves": {
-    "message": "Sayfa sayfa yüklenen reklam ve izleme betikleri.",
-    "description": "What the trackers saver saves"
+    "message": "En ağır reklam ve izleme sunucularını atlar.",
+    "description": "One line"
   },
   "saver_trackers_breaks": {
-    "message": "Nadiren bir şeyi bozar, ama \"Facebook ile giriş yap\" düğmeleri çalışmayabilir. Çok daha fazla engelleme için uBlock Origin kullanın.",
-    "description": "What the trackers saver may break"
+    "message": "Nadiren sorun çıkarır, ama “Facebook ile giriş yap” çalışmayabilir.",
+    "description": "What it may break"
   },
   "saver_images_name": {
     "message": "Resimleri engelle",
-    "description": "Saver name"
+    "description": "Saver"
   },
   "saver_images_saves": {
-    "message": "Fotoğraflar ve resimler; çoğu zaman bir sayfanın en büyük kısmı.",
-    "description": "What the images saver saves"
+    "message": "En büyük tasarruf. Sayfalar boş görünür.",
+    "description": "One line"
   },
   "saver_images_breaks": {
-    "message": "Sayfalar yarım görünür. Bir site kuralıyla o sitede resimleri yeniden açın.",
-    "description": "What the images saver may break"
+    "message": "Sayfalar eksik görünür. Bir sitenin resimlerine Site kuralları'ndan izin verin.",
+    "description": "What it may break"
   },
   "saver_fonts_name": {
     "message": "Web yazı tiplerini engelle",
-    "description": "Saver name"
+    "description": "Saver"
   },
   "saver_fonts_saves": {
-    "message": "Bir sitenin ilk ziyaretinizde indirdiği yazı tipi dosyaları.",
-    "description": "What the fonts saver saves"
+    "message": "Metin cihazınızın yazı tiplerini kullanır.",
+    "description": "One line"
   },
   "saver_fonts_breaks": {
-    "message": "Simgeler \"menu\" gibi kelimelere dönüşebilir ve metin sisteminizin yazı tipleriyle görünür.",
-    "description": "What the fonts saver may break"
+    "message": "Bazı simgeler “menu” gibi kelimeler olarak görünebilir.",
+    "description": "What it may break"
   },
   "saver_saveData_name": {
-    "message": "Sitelerden daha hafif sayfa iste (Save-Data)",
-    "description": "Saver name"
+    "message": "Daha hafif sayfalar iste",
+    "description": "Saver"
   },
   "saver_saveData_saves": {
-    "message": "Buna uyan siteler daha küçük resim ve video gönderir.",
-    "description": "What Save-Data saves"
+    "message": "Destekleyen siteler daha küçük resim ve video gönderir.",
+    "description": "One line"
   },
   "saver_saveData_breaks": {
-    "message": "Az site buna uyar ve tarayıcınızı diğerlerinden ayırt etmeyi biraz kolaylaştırır.",
-    "description": "Save-Data's drawback (fingerprinting)"
+    "message": "Az sayıda site destekler ve tarayıcınızı biraz daha tanınır yapar.",
+    "description": "What it may break"
   },
   "yt_choice_240": {
     "message": "240p",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_360": {
     "message": "360p",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_480": {
     "message": "480p",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_720": {
     "message": "720p (HD)",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_1080": {
     "message": "1080p (Full HD)",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_0": {
     "message": "Sınır yok",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_cost_240": {
     "message": "Saatte ≈ 0,2 GB",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_360": {
     "message": "Saatte ≈ 0,3–0,4 GB",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_480": {
     "message": "Saatte ≈ 0,5–0,7 GB",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_720": {
     "message": "Saatte ≈ 1–1,5 GB",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_1080": {
     "message": "Saatte ≈ 1,5–3,3 GB",
-    "description": "What an hour of YouTube costs at this quality"
+    "description": "An hour's cost"
   },
   "yt_cost_0": {
     "message": "saatte 3 GB veya daha fazla",
-    "description": "What an hour of YouTube costs with no limit"
+    "description": "An hour's cost"
   },
   "yt_title": {
     "message": "YouTube kalitesi",
@@ -157,38 +157,14 @@
   },
   "yt_your_choice": {
     "message": "Sizin seçiminiz",
-    "description": "Marks the person's YouTube choice"
+    "description": "Badge"
   },
   "yt_applied_now": {
     "message": "Hemen uygulandı",
-    "description": "After lowering the limit: the playing video changes now"
+    "description": "After a change"
   },
   "yt_from_next": {
     "message": "Sonraki videodan itibaren",
-    "description": "After raising the limit: it applies from the next video"
-  },
-  "yt_levels_note": {
-    "message": "Tasarruf seviyeleri YouTube kalitenizi asla değiştirmez.",
-    "description": "Note under the YouTube choices"
-  },
-  "level_everything_light": {
-    "message": "Hafif'teki her şey",
-    "description": "Max/Balanced card: includes the level below"
-  },
-  "level_everything_balanced": {
-    "message": "Dengeli'deki her şey",
-    "description": "Max card: includes Balanced"
-  },
-  "level_light_breaks": {
-    "message": "Neredeyse hiçbir şey; diğer sitelerde \"Facebook ile giriş yap\"",
-    "description": "What Light may break"
-  },
-  "level_balanced_breaks": {
-    "message": "Bazı oynatıcılar ikinci bir tıklama ister",
-    "description": "What Balanced may break"
-  },
-  "level_max_breaks": {
-    "message": "Sayfalar sade görünür; resimleri site site geri açın",
-    "description": "What Max may break"
+    "description": "After a change"
   }
 }

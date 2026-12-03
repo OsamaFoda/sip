@@ -1,11 +1,11 @@
 {
   "popup_level_label": {
     "message": "Уровень экономии",
-    "description": "The level control's name"
+    "description": "The saving level choices' name"
   },
   "popup_period_label": {
     "message": "Этот период",
-    "description": "The headline card's name"
+    "description": "The data card's name"
   },
   "popup_meter_label": {
     "message": "Трафик за этот период",
@@ -13,214 +13,210 @@
   },
   "popup_today": {
     "message": "Сегодня",
-    "description": "Today's line, and the top-sites switch"
+    "description": "Top sites: today"
   },
   "popup_this_period": {
     "message": "Этот период",
-    "description": "Top sites over the billing period"
+    "description": "Top sites: this period"
   },
-  "popup_tip_max": {
-    "message": "Растяните трафик с уровнем «Макс.».",
-    "description": "Tip when the pace is too fast"
+  "popup_word_left": {
+    "message": "осталось",
+    "description": "After the big figure: what's left of the plan"
   },
-  "popup_use_max": {
-    "message": "Включить «Макс.»",
-    "description": "Button: switch to the Max level"
+  "popup_word_over": {
+    "message": "сверх",
+    "description": "After the big figure: how far over the plan"
+  },
+  "popup_word_used": {
+    "message": "израсходовано",
+    "description": "After the big figure, with no plan set: used this period"
+  },
+  "popup_sub_budget": {
+    "message": "из $1 · $2",
+    "description": "Under the big figure. $1: the plan's size; $2: when it renews (popup_renews_in)"
+  },
+  "popup_renews_in__one": {
+    "message": "обновится через $1 день",
+    "description": "When the plan renews. $1: days"
+  },
+  "popup_renews_in__few": {
+    "message": "обновится через $1 дня",
+    "description": "When the plan renews. $1: days"
+  },
+  "popup_renews_in__many": {
+    "message": "обновится через $1 дней",
+    "description": "When the plan renews. $1: days"
+  },
+  "popup_renews_in__other": {
+    "message": "обновится через $1 дня",
+    "description": "When the plan renews. $1: days"
+  },
+  "popup_runs_out_on": {
+    "message": "В таком темпе закончится $1.",
+    "description": "Shown only when on pace to run out early. $1: a date"
   },
   "popup_over_carrier": {
-    "message": "Оператор может снизить скорость.",
-    "description": "Shown when the budget is used up"
+    "message": "Оператор может снизить скорость до обновления тарифа.",
+    "description": "Shown when the plan is used up"
   },
   "popup_renewed_today": {
     "message": "Пакет обновился сегодня",
-    "description": "Button: the plan renewed today"
+    "description": "Button: the plan renewed early, today"
   },
   "popup_confirm_again": {
     "message": "Нажмите ещё раз для подтверждения",
     "description": "A button asking for a second click"
   },
   "popup_set_budget": {
-    "message": "Укажите месячный трафик",
-    "description": "Link when there is no budget"
+    "message": "Указать тариф",
+    "description": "Link, when no plan is set"
   },
   "popup_hint_access": {
     "message": "Sip пока не видит трафик этого браузера.",
-    "description": "Shown without site access"
+    "description": "Shown when Sip can't see traffic"
   },
   "popup_grant": {
     "message": "Разрешить",
-    "description": "Button: grant access to all sites"
+    "description": "Button: give Sip access"
   },
   "popup_hint_setup": {
-    "message": "Расскажите Sip о своём тарифе, чтобы он вовремя предупредил вас.",
-    "description": "Shown until first run is done"
+    "message": "Укажите тариф, чтобы Sip вовремя предупредил вас.",
+    "description": "Shown until first-run setup is done"
   },
   "popup_finish_setup": {
-    "message": "Завершить настройку",
-    "description": "Button: open the first-run setup"
+    "message": "Настроить",
+    "description": "Button: open the setup"
   },
   "popup_site_label": {
     "message": "Этот сайт",
     "description": "The site card's name"
   },
-  "popup_yt_title": {
-    "message": "Качество видео · ваш выбор",
-    "description": "Heading of the YouTube switcher"
-  },
-  "popup_site_savers": {
-    "message": "Экономия на сайте",
-    "description": "Disclosure for a site's savers on YouTube"
-  },
-  "popup_saving_here": {
-    "message": "Экономия на этом сайте",
-    "description": "The saver chips' group name"
-  },
-  "popup_chip_trackers": {
-    "message": "Трекеры",
-    "description": "Saver chip"
-  },
-  "popup_chip_autoplay": {
-    "message": "Автозапуск",
-    "description": "Saver chip"
-  },
-  "popup_chip_images": {
-    "message": "Картинки",
-    "description": "Saver chip"
-  },
-  "popup_chip_fonts": {
-    "message": "Шрифты",
-    "description": "Saver chip"
-  },
-  "popup_site_rule": {
-    "message": "У этого сайта своё правило.",
-    "description": "Shown when a site rule applies"
-  },
-  "popup_reset_site": {
-    "message": "Сбросить",
-    "description": "Button: remove this site's rule"
-  },
-  "popup_reload": {
-    "message": "Перезагрузить",
-    "description": "Button: reload the tab after a change"
+  "popup_site_use": {
+    "message": "$1 за этот период",
+    "description": "Under the site's name. $1: data"
   },
   "popup_private_tab": {
     "message": "Приватное окно: учитывается без названий сайтов.",
-    "description": "On a private tab"
+    "description": "Under the site's name, in a private window"
+  },
+  "popup_yt_quality": {
+    "message": "Качество видео",
+    "description": "On YouTube: the quality row"
+  },
+  "popup_saving_here": {
+    "message": "Экономия на этом сайте",
+    "description": "The savers tiles' name"
+  },
+  "popup_veil_does": {
+    "message": "Этим занимается Veil",
+    "description": "Under the ads tile in Astrelle, when Veil blocks ads"
+  },
+  "popup_site_rule": {
+    "message": "У этого сайта своё правило.",
+    "description": "This site's savers differ from the usual"
+  },
+  "popup_reset_site": {
+    "message": "Сбросить",
+    "description": "Button: back to the usual savers"
+  },
+  "popup_reload": {
+    "message": "Перезагрузить",
+    "description": "Button: reload the page"
   },
   "popup_top_sites": {
     "message": "Больше всего тратят",
-    "description": "Heading"
+    "description": "Link and panel title"
   },
   "popup_no_sites": {
     "message": "Пока ничего не потрачено.",
-    "description": "Empty top-sites list"
+    "description": "Top sites, empty"
   },
   "popup_hint_private": {
     "message": "Приватные окна не учитываются.",
-    "description": "Shown when Sip can't run in private windows"
+    "description": "Top sites: private windows"
   },
   "popup_hint_private_how": {
     "message": "Как их учитывать",
-    "description": "Link to how to allow private windows"
+    "description": "Link"
   },
-  "popup_change": {
-    "message": "Изменить",
-    "description": "Link to the YouTube setting"
+  "popup_saving": {
+    "message": "Экономия",
+    "description": "Link to the saving level, followed by the level"
+  },
+  "popup_all_savers": {
+    "message": "Выбрать экономию самому",
+    "description": "Link to the savers in settings"
+  },
+  "popup_back": {
+    "message": "Назад",
+    "description": "Button: back to the popup's main view"
   },
   "popup_settings": {
     "message": "Настройки",
-    "description": "Button: open Sip's settings"
+    "description": "Button"
   },
-  "popup_used_period": {
-    "message": "потрачено за период",
-    "description": "After the headline figure, without a budget"
+  "popup_blocked__one": {
+    "message": "Заблокировано: $1",
+    "description": "Saved line. $1: requests"
   },
-  "popup_left_of": {
-    "message": "осталось из $1",
-    "description": "After the figure left; $1 the budget"
+  "popup_blocked__few": {
+    "message": "Заблокировано: $1",
+    "description": "Saved line. $1: requests"
   },
-  "popup_over_of": {
-    "message": "сверх ваших $1",
-    "description": "After the figure over; $1 the budget"
+  "popup_blocked__many": {
+    "message": "Заблокировано: $1",
+    "description": "Saved line. $1: requests"
   },
-  "popup_used": {
-    "message": "Потрачено $1",
-    "description": "Under the bar; $1 used this period"
-  },
-  "popup_today_share": {
-    "message": "$1 из $2 на день",
-    "description": "$1 used today, $2 today's share"
-  },
-  "popup_site_use": {
-    "message": "Сегодня $1 · за период $2",
-    "description": "This site's use"
+  "popup_blocked__other": {
+    "message": "Заблокировано: $1",
+    "description": "Saved line. $1: requests"
   },
   "opt_title": {
     "message": "Настройки Sip",
     "description": "Page title"
   },
-  "opt_subtitle": {
-    "message": "Только для этого браузера. Телефон и другие приложения тоже тратят трафик.",
-    "description": "Under the title"
-  },
-  "opt_saves_as_you_go": {
-    "message": "Изменения сохраняются сразу",
-    "description": "Note in the header"
-  },
   "opt_sections": {
     "message": "Разделы",
     "description": "The section list's name"
+  },
+  "opt_nav_plan": {
+    "message": "Тариф",
+    "description": "Section list"
+  },
+  "opt_nav_saving": {
+    "message": "Экономия",
+    "description": "Section list"
+  },
+  "opt_nav_youtube": {
+    "message": "YouTube",
+    "description": "Section list"
+  },
+  "opt_nav_sites": {
+    "message": "Сайты",
+    "description": "Section list"
+  },
+  "opt_nav_alerts": {
+    "message": "Уведомления",
+    "description": "Section list"
+  },
+  "opt_nav_more": {
+    "message": "Ещё",
+    "description": "Section list"
   },
   "opt_plan": {
     "message": "Ваш тариф",
     "description": "Section"
   },
-  "opt_level": {
-    "message": "Уровень экономии",
-    "description": "Section"
-  },
-  "opt_savers": {
-    "message": "Функции экономии",
-    "description": "Section"
-  },
-  "opt_sites": {
-    "message": "Правила для сайтов",
-    "description": "Section"
-  },
-  "opt_counting": {
-    "message": "Подсчёт",
-    "description": "Section"
-  },
-  "opt_notify": {
-    "message": "Уведомления",
-    "description": "Section"
-  },
-  "opt_private": {
-    "message": "Приватные окна",
-    "description": "Section"
-  },
-  "opt_language": {
-    "message": "Язык",
-    "description": "Section"
-  },
-  "opt_accuracy": {
-    "message": "Насколько это точно?",
-    "description": "Section"
-  },
-  "opt_data": {
-    "message": "Ваши данные",
-    "description": "Section"
-  },
   "opt_plan_lead": {
     "message": "$1 · $2",
-    "description": "$1 'Renews 1 Dec', $2 '18 days left'"
+    "description": "$1: when it renews; $2: days left"
   },
   "opt_budget": {
-    "message": "Трафик в месяц",
+    "message": "Объём тарифа",
     "description": "Field"
   },
   "opt_budget_hint": {
-    "message": "Объём вашего пакета или доля, которую может тратить этот браузер. Пусто — без ограничения.",
+    "message": "Оставьте пустым, если тарифа нет.",
     "description": "Field hint"
   },
   "opt_renews": {
@@ -229,39 +225,43 @@
   },
   "opt_period_monthly": {
     "message": "В определённый день месяца",
-    "description": "Period kind"
+    "description": "Choice"
   },
   "opt_period_days": {
     "message": "Раз в несколько дней",
-    "description": "Period kind"
+    "description": "Choice"
   },
   "opt_day": {
     "message": "День",
-    "description": "Day of the month"
+    "description": "Field"
   },
   "opt_every": {
     "message": "Каждые",
-    "description": "Every N days"
+    "description": "Field"
   },
   "opt_days_unit": {
     "message": "дн.",
-    "description": "After the number of days"
+    "description": "After a number"
   },
   "opt_from": {
     "message": "С",
-    "description": "Start date"
+    "description": "Field: a date"
+  },
+  "opt_correct": {
+    "message": "Оператор показывает другое число? Исправьте",
+    "description": "Opens the carrier fields"
   },
   "opt_used_so_far": {
-    "message": "Уже потрачено в этом периоде",
+    "message": "Израсходовано",
     "description": "Field"
   },
   "opt_used_so_far_hint": {
-    "message": "Сколько, по словам оператора, вы потратили, включая другие устройства. Дальше Sip считает сам.",
+    "message": "Сколько показывает оператор, с учётом других ваших устройств.",
     "description": "Field hint"
   },
   "opt_counted_elsewhere": {
     "message": "Учтено в другом месте: $1",
-    "description": "$1 the correction, e.g. +2.00 GB"
+    "description": "$1: data"
   },
   "opt_clear": {
     "message": "Очистить",
@@ -272,67 +272,71 @@
     "description": "Button"
   },
   "opt_left_now": {
-    "message": "Или: сколько осталось, по данным оператора",
+    "message": "Или сколько осталось",
     "description": "Field"
   },
   "opt_left_now_hint": {
-    "message": "Сначала укажите трафик в месяц выше.",
+    "message": "Нужен объём тарифа.",
     "description": "Field hint"
   },
   "opt_renewed_early": {
     "message": "Пакет обновился раньше?",
-    "description": "Field"
+    "description": "Row"
   },
   "opt_renewed_early_hint": {
-    "message": "Начинает новый период с сегодняшнего дня. История сохраняется.",
-    "description": "Field hint"
+    "message": "Новый период начнётся сегодня. История сохранится.",
+    "description": "Row hint"
   },
-  "opt_level_lead": {
-    "message": "Один выбор — насколько сильно экономит Sip. Ниже каждую функцию экономии всё равно можно настроить самому.",
+  "opt_saving": {
+    "message": "Экономия",
+    "description": "Section"
+  },
+  "opt_saving_lead": {
+    "message": "Насколько сильно экономит Sip. «Баланс» подходит большинству.",
     "description": "Section lead"
-  },
-  "opt_paused": {
-    "message": "Экономия на паузе.",
-    "description": "Shown while paused"
-  },
-  "opt_resume": {
-    "message": "Возобновить экономию",
-    "description": "Button"
   },
   "opt_custom_note": {
-    "message": "Функции экономии настроены вами по-своему, поэтому уровень не выбран.",
-    "description": "Shown for a custom mix"
+    "message": "Вы настроили экономию сами.",
+    "description": "Shown when the savers match no level"
   },
-  "opt_locked_note": {
-    "message": "Уровни никогда не меняют качество YouTube. Оно остаётся $1, как вы выбрали.",
-    "description": "$1 the chosen quality, e.g. 480p"
-  },
-  "opt_saves": {
-    "message": "Экономит",
-    "description": "Label before what a saver saves"
-  },
-  "opt_may_break": {
-    "message": "Может мешать",
-    "description": "Label before what a saver may break"
-  },
-  "opt_astrelle_autoplay": {
-    "message": "В Astrelle этой настройке следуют и собственные автовоспроизведение и предзагрузка браузера.",
-    "description": "Shown in Astrelle"
+  "opt_savers": {
+    "message": "Функции экономии",
+    "description": "Heading inside Saving"
   },
   "opt_savers_lead": {
-    "message": "Каждая по отдельности. Изменения применяются к страницам, которые вы откроете или перезагрузите.",
-    "description": "Section lead"
+    "message": "Изменения действуют на страницы, которые вы откроете или перезагрузите.",
+    "description": "Under the heading"
+  },
+  "opt_may_break": {
+    "message": "Может мешать:",
+    "description": "Before what a saver may break"
+  },
+  "opt_more_info": {
+    "message": "Чему может мешать «$1»",
+    "description": "The ⓘ button's name. $1: the saver"
+  },
+  "opt_veil_does": {
+    "message": "Этим занимается Veil",
+    "description": "Beside the ads saver in Astrelle, when Veil blocks ads"
+  },
+  "opt_astrelle_autoplay": {
+    "message": "В Astrelle этому следует и автовоспроизведение самого браузера.",
+    "description": "Under Stop autoplay, in Astrelle"
   },
   "opt_youtube_max": {
     "message": "Наибольшее качество YouTube",
     "description": "Section"
   },
   "opt_youtube_lead": {
-    "message": "Sip держит видео на этом качестве или ниже. Меняете его только вы, уровни экономии — никогда. Настройка есть и в окне Sip на YouTube.",
+    "message": "Меняете его только вы. Уровни экономии — никогда.",
     "description": "Section lead"
   },
+  "opt_sites": {
+    "message": "Правила для сайтов",
+    "description": "Section"
+  },
   "opt_sites_lead": {
-    "message": "Сайты, где вы изменили работу Sip. Настраивайте их в окне Sip, находясь на сайте, или здесь.",
+    "message": "Сайты, где вы изменили работу Sip. Их можно настроить и в окне Sip.",
     "description": "Section lead"
   },
   "opt_no_rules": {
@@ -349,23 +353,23 @@
   },
   "opt_add_what": {
     "message": "Что там изменить",
-    "description": "Select name"
+    "description": "Choice name"
   },
   "opt_add_all": {
     "message": "Выключить там всю экономию",
-    "description": "Preset"
+    "description": "Choice"
   },
   "opt_add_images": {
     "message": "Показывать его картинки",
-    "description": "Preset"
+    "description": "Choice"
   },
   "opt_add_autoplay": {
     "message": "Разрешить автозапуск видео",
-    "description": "Preset"
+    "description": "Choice"
   },
   "opt_add_block_images": {
     "message": "Блокировать его картинки",
-    "description": "Preset"
+    "description": "Choice"
   },
   "opt_add": {
     "message": "Добавить",
@@ -377,55 +381,59 @@
   },
   "opt_remove_site": {
     "message": "Удалить правила для $1",
-    "description": "$1 a site"
+    "description": "Button name. $1: a site"
   },
   "opt_rule_trackers_on": {
-    "message": "Трекеры заблокированы",
-    "description": "Rule state"
+    "message": "Реклама заблокирована",
+    "description": "A site rule's state"
   },
   "opt_rule_trackers_off": {
-    "message": "Трекеры разрешены",
-    "description": "Rule state"
+    "message": "Реклама разрешена",
+    "description": "A site rule's state"
   },
   "opt_rule_autoplay_on": {
     "message": "Автозапуск остановлен",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
   "opt_rule_autoplay_off": {
     "message": "Автозапуск разрешён",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
   "opt_rule_images_on": {
     "message": "Картинки заблокированы",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
   "opt_rule_images_off": {
     "message": "Картинки показаны",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
   "opt_rule_fonts_on": {
     "message": "Шрифты заблокированы",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
   "opt_rule_fonts_off": {
     "message": "Шрифты показаны",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
-  "opt_overhead": {
-    "message": "Служебный трафик сети (оценка)",
-    "description": "Field"
+  "opt_chip_trackers": {
+    "message": "Реклама",
+    "description": "A site rule's short name"
   },
-  "opt_overhead_hint": {
-    "message": "Оператор учитывает и шифрование, и заголовки пакетов, которых браузер никогда не видит. Sip добавляет эту долю только к расходу пакета; цифры по сайтам остаются как измерены.",
-    "description": "Field hint"
+  "opt_chip_autoplay": {
+    "message": "Автовоспроизведение",
+    "description": "A site rule's short name"
   },
-  "opt_units": {
-    "message": "Единицы",
-    "description": "Field"
+  "opt_chip_images": {
+    "message": "Изображения",
+    "description": "A site rule's short name"
   },
-  "opt_units_line": {
-    "message": "1 ГБ = 1 000 000 000 байт, как считают операторы.",
-    "description": "Read-only units line"
+  "opt_chip_fonts": {
+    "message": "Шрифты",
+    "description": "A site rule's short name"
+  },
+  "opt_notify": {
+    "message": "Уведомления",
+    "description": "Section"
   },
   "opt_notify_lead": {
     "message": "Нажмите на уведомление, чтобы открыть Sip.",
@@ -440,100 +448,140 @@
     "description": "Switch"
   },
   "opt_notify_pace_hint": {
-    "message": "Больше чем за 3 дня до обновления; не чаще раза в неделю.",
+    "message": "Не чаще раза в неделю.",
     "description": "Switch hint"
   },
   "opt_notify_sample": {
     "message": "Как оно выглядит",
-    "description": "Above the sample"
+    "description": "Above a sample alert"
   },
-  "opt_private_on": {
-    "message": "Учитываются одной суммой, без названий сайтов.",
-    "description": "Private windows allowed"
+  "opt_more": {
+    "message": "Ещё",
+    "description": "Section"
   },
-  "opt_private_off": {
-    "message": "Не учитываются. Чтобы учитывать их, откройте «Дополнения и темы», выберите Sip и разрешите его работу в приватных окнах.",
-    "description": "Private windows not allowed"
+  "opt_counting": {
+    "message": "Подсчёт",
+    "description": "Heading"
   },
-  "opt_private_off_android": {
-    "message": "Не учитываются. Чтобы учитывать их, откройте меню Firefox, затем «Расширения», выберите Sip и разрешите его работу в приватном режиме.",
-    "description": "Private tabs not allowed, on Firefox for Android"
+  "opt_overhead": {
+    "message": "Служебный трафик",
+    "description": "Slider"
   },
-  "opt_lang_auto": {
-    "message": "Автоматически",
-    "description": "Language: follow the browser"
+  "opt_overhead_hint": {
+    "message": "Операторы также считают шифрование и заголовки пакетов, которых браузер не видит. Sip добавляет это только к общему объёму тарифа.",
+    "description": "Slider hint"
+  },
+  "opt_units": {
+    "message": "Единицы",
+    "description": "Row"
+  },
+  "opt_units_line": {
+    "message": "1 ГБ = 1 000 000 000 байт, как считают операторы.",
+    "description": "Row"
+  },
+  "opt_accuracy": {
+    "message": "Насколько точен Sip?",
+    "description": "Opens the details"
   },
   "opt_accuracy_lead": {
-    "message": "Sip считает, что этот браузер отправляет и получает, по счётчикам байтов самого Firefox. Некоторые данные через него никогда не проходят.",
-    "description": "Section lead"
+    "message": "Sip считает то, что этот браузер отправляет и получает. Часть данных через него не проходит.",
+    "description": "Details lead"
   },
   "opt_counted": {
     "message": "Учитывается",
-    "description": "Heading"
+    "description": "List heading"
   },
   "opt_counted_pages": {
     "message": "Страницы, видео и загрузки",
-    "description": "Counted"
+    "description": "List"
   },
   "opt_counted_uploads": {
     "message": "Отправка файлов и заголовки",
-    "description": "Counted"
+    "description": "List"
   },
   "opt_counted_stopped": {
-    "message": "Прерванные передачи",
-    "description": "Counted"
+    "message": "Загрузки, прерванные на полпути",
+    "description": "List"
   },
   "opt_counted_private": {
     "message": "Приватные окна, если разрешено",
-    "description": "Counted"
+    "description": "List"
   },
   "opt_not_counted": {
     "message": "Не учитывается",
-    "description": "Heading"
+    "description": "List heading"
   },
   "opt_nc_other": {
     "message": "Другие приложения и устройства",
-    "description": "Not counted"
+    "description": "List"
   },
   "opt_nc_updates": {
     "message": "Обновления браузера и дополнений",
-    "description": "Not counted"
+    "description": "List"
   },
   "opt_nc_calls": {
     "message": "Видеозвонки и прямые соединения",
-    "description": "Not counted"
+    "description": "List"
   },
   "opt_nc_overhead": {
     "message": "Шифрование и пакеты",
-    "description": "Not counted"
+    "description": "List"
   },
   "opt_reads_low": {
     "message": "Sip насчитывает меньше",
-    "description": "Which way the error goes"
+    "description": "Beside a list item"
   },
   "opt_overhead_covers": {
-    "message": "это покрывает оценка служебного трафика",
-    "description": "Which way the error goes"
+    "message": "учтено в служебном трафике",
+    "description": "Beside a list item"
   },
   "opt_verdict": {
-    "message": "Sip скорее занижает. Официальный счётчик — у оператора: иногда сверяйтесь с ним и вводите его в разделе «Ваш тариф».",
-    "description": "Accuracy verdict"
+    "message": "Sip скорее занижает. Время от времени сверяйтесь со счётчиком оператора и вводите его в разделе «Ваш тариф».",
+    "description": "Under the lists"
+  },
+  "opt_private": {
+    "message": "Приватные окна",
+    "description": "Heading"
+  },
+  "opt_private_on": {
+    "message": "Учитываются одной суммой, без названий сайтов.",
+    "description": "Status"
+  },
+  "opt_private_off": {
+    "message": "Не учитываются. Чтобы учитывать их, откройте «Дополнения и темы», выберите Sip и разрешите его работу в приватных окнах.",
+    "description": "Status"
+  },
+  "opt_private_off_android": {
+    "message": "Не учитываются. Чтобы учитывать их, откройте меню Firefox, затем «Расширения», выберите Sip и разрешите его работу в приватном режиме.",
+    "description": "Status"
+  },
+  "opt_language": {
+    "message": "Язык",
+    "description": "Heading"
+  },
+  "opt_lang_auto": {
+    "message": "Автоматически",
+    "description": "Choice"
+  },
+  "opt_data": {
+    "message": "Ваши данные",
+    "description": "Heading"
   },
   "opt_history": {
     "message": "История расхода",
-    "description": "Field"
+    "description": "Row"
   },
   "opt_history_hint": {
     "message": "Два месяца дневных итогов по сайтам хранятся на этом устройстве. Sip ничего никуда не отправляет.",
-    "description": "Field hint"
+    "description": "Row hint"
   },
   "opt_delete_history": {
     "message": "Удалить историю",
     "description": "Button"
   },
   "opt_footer": {
-    "message": "Sip 1.1 · Свободная программа под лицензией MPL-2.0",
-    "description": "Footer"
+    "message": "Sip 1.2 · Свободная программа под лицензией MPL-2.0",
+    "description": "Page footer"
   },
   "opt_source": {
     "message": "Исходный код",
@@ -541,70 +589,82 @@
   },
   "first_title": {
     "message": "Добро пожаловать в Sip",
-    "description": "First-run heading"
+    "description": "Heading"
   },
-  "first_lead": {
-    "message": "Sip считает трафик этого браузера и экономит, где может. Пара вопросов — и всё готово.",
-    "description": "First-run lead"
+  "first_step": {
+    "message": "Шаг $1 из $2",
+    "description": "$1: this step; $2: how many"
   },
-  "first_budget_hint": {
-    "message": "Объём вашего пакета или доля, которую может тратить этот браузер. Оставьте пустым, если ограничение не нужно.",
-    "description": "Field hint"
+  "first_q_plan": {
+    "message": "Какой у вас месячный объём трафика?",
+    "description": "Question"
+  },
+  "first_q_plan_lead": {
+    "message": "Sip предупредит, пока он не закончился.",
+    "description": "Under the question"
+  },
+  "first_other": {
+    "message": "Другой…",
+    "description": "Choice: type a size"
+  },
+  "first_no_plan": {
+    "message": "Без тарифа",
+    "description": "Choice"
+  },
+  "first_no_plan_hint": {
+    "message": "Нет тарифа? Sip будет просто считать и экономить.",
+    "description": "Under the choices"
+  },
+  "first_q_renews": {
+    "message": "Когда он обновляется?",
+    "description": "Question"
   },
   "first_renews": {
-    "message": "Пакет обновляется в день",
+    "message": "День месяца",
     "description": "Field"
   },
-  "first_renews_hint": {
-    "message": "День месяца, когда ваш трафик начинается заново.",
-    "description": "Field hint"
-  },
   "first_used": {
-    "message": "Уже потрачено в этом периоде (необязательно)",
+    "message": "Уже израсходовано (необязательно)",
     "description": "Field"
   },
   "first_used_hint": {
-    "message": "Сколько, по словам оператора, вы потратили, чтобы счёт начался верно.",
+    "message": "Сколько показывает оператор, чтобы Sip начал с верного числа.",
     "description": "Field hint"
+  },
+  "first_q_level": {
+    "message": "Насколько сильно экономить?",
+    "description": "Question"
+  },
+  "first_q_level_lead": {
+    "message": "Это можно изменить в любой момент.",
+    "description": "Under the question"
   },
   "first_button": {
     "message": "Кнопка Sip — на панели инструментов: нажмите на неё, чтобы увидеть остаток.",
-    "description": "Note"
+    "description": "Tip"
   },
   "first_button_android": {
     "message": "Sip — в меню Firefox, в разделе «Расширения»: нажмите на него, чтобы увидеть остаток.",
-    "description": "Note, on Firefox for Android"
+    "description": "Tip"
   },
   "first_only_browser": {
     "message": "Sip видит только этот браузер. Телефон и другие приложения тоже тратят трафик.",
-    "description": "Note"
+    "description": "Tip"
+  },
+  "first_next": {
+    "message": "Далее",
+    "description": "Button"
+  },
+  "first_back": {
+    "message": "Назад",
+    "description": "Button"
+  },
+  "first_skip": {
+    "message": "Пропустить",
+    "description": "Button"
   },
   "first_done": {
     "message": "Готово",
     "description": "Button"
-  },
-  "popup_runs_out": {
-    "message": "Кончится ≈ $1, на $2 раньше",
-    "description": "Under the bar when the pace is too fast: $1 a date, $2 days"
-  },
-  "popup_projection": {
-    "message": "≈ $1 к $2",
-    "description": "Under the bar: $1 projected use by $2 the renewal date"
-  },
-  "popup_blocked__one": {
-    "message": "Заблокировано: $1",
-    "description": "What Sip saved: $1 requests blocked"
-  },
-  "popup_blocked__few": {
-    "message": "Заблокировано: $1",
-    "description": "What Sip saved: $1 requests blocked"
-  },
-  "popup_blocked__many": {
-    "message": "Заблокировано: $1",
-    "description": "What Sip saved: $1 requests blocked"
-  },
-  "popup_blocked__other": {
-    "message": "Заблокировано: $1",
-    "description": "What Sip saved: $1 requests blocked"
   }
 }

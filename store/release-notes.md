@@ -4,6 +4,24 @@
 Arabic listing text; the Arabic is for the GitHub release and the Astrelle notes). The other
 languages are ready for AMO's own fields in those languages, but the script sends English only.
 
+## 1.2.0
+
+**English:**
+A new look, and fewer words.
+- The popup shows two things: what's left of your plan, and the site you're on, with its three savers as tiles. Top sites, the saving level and YouTube quality open as panels inside it.
+- Settings are six sections instead of eleven. Each saver says what it does in one line; what it may break is one tap away.
+- The first-run setup is three short steps, and can be skipped.
+- "Block heavy trackers" is now "Block data-heavy ads", which says what it's for: saving data. In Astrelle, while Veil blocks ads, Sip's own list steps aside and says so.
+- Every language's wording is shorter and plainer. In Arabic, Sip has a name of its own: رشفة.
+
+**العربية:**
+شكل جديد وكلام أقل.
+- تعرض النافذة أمرين: ما تبقّى من باقتك، والموقع الذي أنت فيه مع أدوات التوفير الثلاث. أما أكثر المواقع استهلاكًا ومستوى التوفير وجودة يوتيوب فتُفتح داخلها.
+- صارت الإعدادات ستة أقسام بدل أحد عشر، ولكل أداة توفير سطر واحد، وما قد تعطّله على بُعد نقرة.
+- صار الإعداد الأول ثلاث خطوات قصيرة، ويمكن تخطيه.
+- صار اسم «حجب المتتبّعات الثقيلة» «حجب الإعلانات الثقيلة»، لأن هدفه توفير البيانات. وفي Astrelle، حين يحجب ستار الإعلانات، تتنحى قائمة رشفة وتقول ذلك.
+- صارت النصوص أقصر وأوضح في كل اللغات، وصار لـSip اسم عربي: رشفة.
+
 ## 1.1.0
 
 **English:**

@@ -96,15 +96,17 @@ export function radioKeys(group) {
   });
 }
 
-// The bar on every surface: the filled part is what's used, the hatched part where this pace
-// ends by renewal.
+// The bar: the filled part is what's used (and where it has one, a hatched part where this pace
+// ends by renewal).
 export function drawMeter(meter, summary) {
   const used = Math.min(1, Math.max(0, summary.ratio));
   const proj = summary.projRatio === null ? used : Math.min(1, Math.max(used, summary.projRatio));
   meter.querySelector('.used').style.width = `${used * 100}%`;
   const hatch = meter.querySelector('.proj');
-  hatch.style.insetInlineStart = `${used * 100}%`;
-  hatch.style.width = `${(proj - used) * 100}%`;
+  if (hatch) {
+    hatch.style.insetInlineStart = `${used * 100}%`;
+    hatch.style.width = `${(proj - used) * 100}%`;
+  }
   meter.classList.toggle('warn', summary.pace === 'fast' || summary.level === 'danger');
   meter.classList.toggle('danger', summary.level === 'over');
   meter.setAttribute('aria-valuenow', String(Math.round(Math.min(1, summary.ratio) * 1000) / 10));

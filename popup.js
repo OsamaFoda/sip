@@ -1,15 +1,16 @@
-// The popup: how much is left, today's share, this site's savers and YouTube quality, and the
-// sites that used the most. It paints first from the stored summary, then from the background's
-// view, and follows changes while it's open. Every change goes through the background.
+// The popup: what's left of the plan, and this site (its use and its savers, and on YouTube the
+// video quality). Top sites, the saving level and the quality choices open as panels inside it.
+// It paints first from the stored summary, then from the background's view, and follows changes
+// while it's open. Every change goes through the background.
 import { MSG } from './lib/messages.js';
 import { plural, t } from './lib/i18n.js';
 import { formatCount, formatDate } from './lib/format.js';
+import { YOUTUBE_CHOICES } from './lib/settings.js';
 import { localize } from './ui/i18n-dom.js';
-import { $, $$, budget, drawMeter, el, fill, formatter, PACE_CLASS, PHONE, radioKeys, send, setRadio, setSwitch, siteLabel, size, tile } from './ui/components.js';
+import { $, $$, budget, drawMeter, el, fill, formatter, radioKeys, send, setRadio, setSwitch, siteLabel, size, tile } from './ui/components.js';
 
 const api = globalThis.browser ?? globalThis.chrome;
-const MAX_HEIGHT = 520;
-const SAVERS = ['trackers', 'autoplay', 'images', 'fonts'];
+const TOP_SITES = 8;
 
 let view = null;
 let tab = null;
@@ -20,7 +21,6 @@ let ytNote = '';            // "Applied now" / "From the next video", after a ch
 const b = text => el('b', {}, text);
 const count = n => formatCount(n, formatter());
 const date = key => formatDate(key, formatter());
-const days = n => plural('sum_days', n, [count(n)]);
 
 async function activeTab() {
   try {
@@ -33,55 +33,30 @@ async function activeTab() {
   }
 }
 
-function renderHero(summary, savingLevel) {
+// ----- The main view --------------------------------------------------------------------------
+
+function renderHero(summary) {
   const has = summary.hasBudget;
   const over = has && summary.left < 0;
-  $('#renews').textContent = summary.text.renews + t('sum_join') + summary.text.days;
-  const pill = $('#pace');
-  pill.hidden = !summary.text.paceShort;
-  pill.textContent = summary.text.paceShort;
-  pill.className = `pill ${PACE_CLASS[summary.pace] ?? ''}`;
-
   const big = $('#big');
   big.textContent = size(has ? Math.abs(summary.left) : summary.used);
   big.classList.toggle('danger', over);
-  if (!has) $('#of').textContent = t('popup_used_period');
-  else fill($('#of'), over ? 'popup_over_of' : 'popup_left_of', [budget(summary.budget)]);
+  $('#word').textContent = t(!has ? 'popup_word_used' : over ? 'popup_word_over' : 'popup_word_left');
+  if (has) fill($('#sub'), 'popup_sub_budget', [budget(summary.budget), plural('popup_renews_in', summary.daysLeft, [count(summary.daysLeft)])]);
+  else $('#sub').textContent = summary.text.renews + t('sum_join') + summary.text.days;
 
   $('#meter').hidden = !has;
-  $('#scale').hidden = !has;
-  if (has) {
-    drawMeter($('#meter'), summary);
-    fill($('#used'), 'popup_used', [size(summary.used)]);
-    // The hatch's label: where this pace ends by renewal, or, when that's too far, the day it runs out.
-    const projection = $('#projection');
-    const fast = summary.pace === 'fast' && summary.runOut;
-    if (fast) fill(projection, 'popup_runs_out', [date(summary.runOut), days(summary.daysEarly)]);
-    else if (summary.projected !== null) fill(projection, 'popup_projection', [size(summary.projected), date(summary.renew)]);
-    else projection.replaceChildren();
-    projection.title = fast ? summary.text.pace : summary.text.projection;
-    projection.classList.toggle('warn', !!fast);
-  }
-
-  const value = $('#today');
-  const mini = $('#today-mini');
-  mini.hidden = !has || summary.overToday > 0;
-  value.classList.toggle('warn', summary.overToday > 0);
-  mini.classList.toggle('warn', summary.overToday > 0);
-  if (!has) value.replaceChildren(b(size(summary.today)));
-  else if (summary.overToday > 0) value.replaceChildren(b(size(summary.today)), t('sum_join'), summary.text.over);
-  else fill(value, 'popup_today_share', [b(size(summary.today)), size(summary.share)]);
-  mini.firstElementChild.style.width = `${summary.share ? Math.min(100, (summary.today / summary.share) * 100) : 100}%`;
-
-  $('#tip-over').hidden = summary.level !== 'over';
-  $('#tip-max').hidden = !has || summary.level === 'over' || !(summary.pace === 'fast' || summary.overToday > 0) || savingLevel === 'max' || savingLevel === null;
+  if (has) drawMeter($('#meter'), summary);
+  // Only when it matters: on pace to run out early, or run out.
+  const fast = has && !over && summary.pace === 'fast' && summary.runOut;
+  $('#pace').hidden = !fast;
+  if (fast) fill($('#pace'), 'popup_runs_out_on', [date(summary.runOut)]);
+  $('#over').hidden = summary.level !== 'over';
   $('#set-budget').hidden = has;
 }
 
-function renderLevel() {
-  const level = view.savingLevel;
-  setRadio($('#level'), 'level', level);
-  $('#custom').hidden = level !== 'custom';
+function renderLevelLink() {
+  $('#level-now').textContent = t(`level_${view.savingLevel}`);
 }
 
 function renderSite() {
@@ -93,23 +68,19 @@ function renderSite() {
   $('#site-tile').replaceChildren(tile(site.host));
   $('#site-host').textContent = site.host;
   if (site.private) $('#site-use').replaceChildren();
-  else fill($('#site-use'), 'popup_site_use', [b(size(site.today)), size(site.period)]);
+  else fill($('#site-use'), 'popup_site_use', [b(size(site.period))]);
   $('#site-private').hidden = !site.private;
 
-  $('#yt').hidden = !site.isYoutube;
-  if (site.isYoutube) {
-    setRadio($('#yt-choices'), 'q', settings.youtube);
-    $('#yt-cost').textContent = t(`yt_cost_${settings.youtube}`);
-    $('#yt-applied').textContent = ytNote;
-    $('#yt-applied').hidden = !ytNote;
-  }
-  const savers = $('#site-savers');
-  savers.classList.toggle('collapsible', site.isYoutube);
-  if (!site.isYoutube) savers.open = true;
-  for (const chip of $$('.chip')) {
-    const saver = chip.dataset.saver;
-    setSwitch(chip, site.effective[saver], paused);
-    chip.classList.toggle('rule', !!site.overrides && saver in site.overrides);
+  $('#yt-open').hidden = !site.isYoutube;
+  $('#yt-now').textContent = settings.youtube ? `${settings.youtube}p` : t('yt_choice_0');
+  for (const node of $$('.tile')) {
+    const saver = node.dataset.saver;
+    // In Astrelle with Veil on, Veil blocks ads; Sip's own list steps aside.
+    const veil = saver === 'trackers' && view.veil;
+    setSwitch(node, !veil && site.effective[saver], paused || veil);
+    node.classList.toggle('veil', veil);
+    node.querySelector('.veil-note')?.toggleAttribute('hidden', !veil);
+    node.classList.toggle('rule', !veil && !!site.overrides && saver in site.overrides);
   }
   $('#site-actions').hidden = !site.overridden && !changedHere;
   $('#site-rule').hidden = !site.overridden;
@@ -117,9 +88,11 @@ function renderSite() {
   $('#site-reload').hidden = !changedHere;
 }
 
+// ----- The panels -----------------------------------------------------------------------------
+
 function renderSites() {
   const list = $('#site-list');
-  const rows = (span === 'today' ? view.todaySites : view.periodSites).slice(0, view.site?.isYoutube ? 2 : 5);
+  const rows = (span === 'today' ? view.todaySites : view.periodSites).slice(0, TOP_SITES);
   const top = rows[0]?.[1] || 1;
   list.replaceChildren(...rows.map(([site, bytes]) => el('li', { class: site === view.site?.host ? 'cur' : '' },
     tile(site),
@@ -139,35 +112,47 @@ function renderSaved(saved) {
   const line = $('#saved');
   line.hidden = !parts.length;
   line.replaceChildren(...parts.flatMap((part, i) => (i ? [t('sum_join'), part] : [part])));
-  line.title = line.textContent;
+}
+
+function renderLevel() {
+  const level = view.savingLevel;
+  setRadio($('#level'), 'level', level);
+  $('#custom').hidden = level !== 'custom';
+}
+
+function renderYoutube() {
+  setRadio($('#yt-choices'), 'q', view.settings.youtube);
+  $('#yt-applied').textContent = ytNote;
+  $('#yt-applied').hidden = !ytNote;
+}
+
+function buildYoutube() {
+  $('#yt-choices').replaceChildren(...YOUTUBE_CHOICES.map(q => el('button', { class: 'choice', role: 'radio', dataset: { q: String(q) } },
+    el('b', { class: 'num' }, t(`yt_choice_${q}`)), el('span', {}, t(`yt_cost_${q}`)))));
 }
 
 function render() {
   const { summary } = view;
-  renderLevel();
-  renderHero(summary, view.savingLevel);
+  renderHero(summary);
+  renderLevelLink();
   renderSite();
   renderSites();
+  renderSaved(summary.saved);
+  renderLevel();
+  renderYoutube();
   $('#hint-access').hidden = view.hostAccess;
   $('#hint-setup').hidden = !view.firstRun;
   $('#hint-private').hidden = view.privateAllowed;
-  renderSaved(summary.saved);
-  $('#yt-line').textContent = summary.text.youtube;
-  $('#yt-row').hidden = !!view.site?.isYoutube;   // the switcher above already shows it
-  fit();
 }
 
-// Firefox cuts popups off at 600 px; Sip keeps to 520 by showing fewer sites, then fewer hints.
-// Firefox for Android opens the popup as a page of its own, as wide as the phone, which scrolls:
-// nothing is cut there.
-function fit() {
-  if (PHONE) return;
-  const list = $('#site-list');
-  const tall = () => document.body.scrollHeight > MAX_HEIGHT;
-  const keep = view.site?.isYoutube ? 2 : 3;
-  while (tall() && list.children.length > keep) list.lastElementChild.remove();
-  if (tall()) $('#hint-private').hidden = true;
-  while (tall() && list.children.length > 1) list.lastElementChild.remove();
+// One view at a time: the main one, or a panel sliding in over it. Back (or Escape) returns.
+function showView(id) {
+  for (const node of $$('.view')) node.hidden = node.id !== id;
+  const shown = $(`#${id}`);
+  shown.classList.remove('enter', 'leave');
+  void shown.offsetWidth;
+  shown.classList.add(id === 'main' ? 'leave' : 'enter');
+  shown.querySelector(id === 'main' ? '#open-sites' : '[data-back]')?.focus({ preventScroll: true });
 }
 
 async function refresh() {
@@ -207,23 +192,33 @@ function confirmTwice(button, run) {
 }
 
 function wire() {
+  $('#open-sites').addEventListener('click', () => showView('panel-sites'));
+  $('#open-level').addEventListener('click', () => showView('panel-level'));
+  $('#yt-open').addEventListener('click', () => showView('panel-yt'));
+  for (const back of $$('[data-back]')) back.addEventListener('click', () => showView('main'));
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !$('#main').hidden) return;
+    event.preventDefault();
+    showView('main');
+  });
+
   for (const radio of $$('#level [role="radio"]')) {
     radio.addEventListener('click', () => act({ type: MSG.LEVEL_SET, level: radio.dataset.level }));
   }
   radioKeys($('#level'));
-  $('#use-max').addEventListener('click', () => act({ type: MSG.LEVEL_SET, level: 'max' }));
   confirmTwice($('#renewed'), () => act({ type: MSG.RENEW_TODAY }));
   $('#set-budget').addEventListener('click', () => openPage('options.html#plan'));
   $('#setup').addEventListener('click', () => openPage('options.html?first=1'));
+  $('#all-savers').addEventListener('click', () => openPage('options.html#saving'));
   $('#grant').addEventListener('click', async () => {
     await api.permissions.request({ origins: ['<all_urls>'] }).catch(() => false);
     await refresh();
   });
-  for (const chip of $$('.chip')) {
-    chip.addEventListener('click', () => {
+  for (const node of $$('.tile')) {
+    node.addEventListener('click', () => {
       const site = view?.site;
-      if (!site || !view.settings.saver) return;
-      const saver = chip.dataset.saver;
+      if (!site || !view.settings.saver || node.getAttribute('aria-disabled') === 'true') return;
+      const saver = node.dataset.saver;
       changedHere = true;
       act({ type: MSG.SITE_SET, host: site.overrideHost ?? site.host, overrides: { ...(site.overrides ?? {}), [saver]: !site.effective[saver] } });
     });
@@ -237,6 +232,7 @@ function wire() {
     changedHere = false;
     renderSite();
   });
+  buildYoutube();
   for (const choice of $$('#yt-choices [role="radio"]')) {
     choice.addEventListener('click', () => {
       const next = Number(choice.dataset.q);
@@ -252,10 +248,8 @@ function wire() {
     button.addEventListener('click', () => {
       span = button.dataset.span;
       renderSites();
-      fit();
     });
   }
-  $('#yt-change').addEventListener('click', () => openPage('options.html#youtube'));
   $('#private-how').addEventListener('click', () => openPage('options.html#private'));
   $('#settings').addEventListener('click', () => {
     api.runtime.openOptionsPage();
@@ -264,7 +258,7 @@ function wire() {
 
   let pending = null;
   api.storage.onChanged.addListener((changes, area) => {
-    if (area !== 'local' || !Object.keys(changes).some(key => key === 'summary' || key.startsWith('opt.'))) return;
+    if (area !== 'local' || !Object.keys(changes).some(key => key === 'summary' || key === 'veil' || key.startsWith('opt.'))) return;
     clearTimeout(pending);
     pending = setTimeout(refresh, 150);
   });
@@ -274,7 +268,7 @@ async function start() {
   await localize();
   wire();
   const { summary } = await api.storage.local.get('summary');
-  if (summary) renderHero(summary, null);
+  if (summary) renderHero(summary);
   tab = await activeTab();
   await refresh();
 }

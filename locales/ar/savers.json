@@ -1,7 +1,7 @@
 {
   "level_off": {
-    "message": "إيقاف",
-    "description": "Saving level: saving paused"
+    "message": "متوقف",
+    "description": "Saving level"
   },
   "level_light": {
     "message": "خفيف",
@@ -16,140 +16,140 @@
     "description": "Saving level"
   },
   "level_custom": {
-    "message": "مخصّص",
-    "description": "Your own mix of savers, not one of the levels"
+    "message": "مخصص",
+    "description": "Saving level: the person's own mix"
   },
   "level_default": {
     "message": "الافتراضي",
-    "description": "Marks the default level"
+    "description": "Tag on the default level"
   },
   "level_off_desc": {
-    "message": "التوفير متوقف مؤقتًا، وحدّ جودة يوتيوب يبقى كما هو.",
-    "description": "What Off does"
+    "message": "العدّ فقط.",
+    "description": "One line"
   },
   "level_light_desc": {
-    "message": "يحجب المتتبّعات الثقيلة، وتظهر الصفحات وتعمل كالمعتاد.",
-    "description": "What Light does"
+    "message": "يحجب الإعلانات الثقيلة.",
+    "description": "One line"
   },
   "level_balanced_desc": {
-    "message": "ويوقف أيضًا تشغيل الفيديو وتحميله من تلقاء نفسه.",
-    "description": "What Balanced does"
+    "message": "ويمنع التشغيل التلقائي أيضًا.",
+    "description": "One line"
   },
   "level_max_desc": {
-    "message": "ويحجب الصور أيضًا. تبدو الصفحات ناقصة، فأعد الصور لأي موقع تحتاجه.",
-    "description": "What Max does"
+    "message": "ويحجب الصور أيضًا.",
+    "description": "One line"
   },
   "level_custom_desc": {
-    "message": "مزيج اختياراتك من أدوات التوفير.",
-    "description": "What Custom means"
+    "message": "مزيجك الخاص من أدوات التوفير.",
+    "description": "One line"
   },
   "saver_autoplay_name": {
-    "message": "إيقاف التشغيل التلقائي",
-    "description": "Saver name"
+    "message": "منع التشغيل التلقائي",
+    "description": "Saver"
   },
   "saver_autoplay_saves": {
-    "message": "لا يعمل الفيديو أو الصوت ولا يُحمَّل حتى تضغط تشغيل.",
-    "description": "What the autoplay saver saves"
+    "message": "لا تعمل الفيديوهات حتى تضغط تشغيل.",
+    "description": "One line"
   },
   "saver_autoplay_breaks": {
-    "message": "بعض المشغلات تحتاج نقرة ثانية. فيديوهات يوتيوب التي تفتحها تعمل كالمعتاد.",
-    "description": "What the autoplay saver may break"
+    "message": "بعض المشغّلات تحتاج إلى نقرة ثانية.",
+    "description": "What it may break"
   },
   "saver_trackers_name": {
-    "message": "حجب المتتبّعات الثقيلة",
-    "description": "Saver name"
+    "message": "حجب الإعلانات الثقيلة",
+    "description": "Saver"
   },
   "saver_trackers_saves": {
-    "message": "الإعلانات وسكربتات التتبّع التي تُحمَّل في صفحة بعد صفحة.",
-    "description": "What the trackers saver saves"
+    "message": "يتخطى أثقل خوادم الإعلانات والتتبّع.",
+    "description": "One line"
   },
   "saver_trackers_breaks": {
-    "message": "نادرًا ما يعطّل شيئًا، لكن أزرار «تسجيل الدخول بفيسبوك» قد لا تعمل. لحجب أكثر بكثير استخدم uBlock Origin.",
-    "description": "What the trackers saver may break"
+    "message": "نادرًا ما يعطّل شيئًا، لكن زر «تسجيل الدخول بفيسبوك» قد لا يعمل.",
+    "description": "What it may break"
   },
   "saver_images_name": {
     "message": "حجب الصور",
-    "description": "Saver name"
+    "description": "Saver"
   },
   "saver_images_saves": {
-    "message": "الصور، وهي غالبًا أكبر جزء من الصفحة.",
-    "description": "What the images saver saves"
+    "message": "أكبر توفير، لكن الصفحات تبدو فارغة.",
+    "description": "One line"
   },
   "saver_images_breaks": {
-    "message": "تبدو الصفحات ناقصة. أعِد الصور لأي موقع بقاعدة خاصة به.",
-    "description": "What the images saver may break"
+    "message": "تبدو الصفحات ناقصة. اسمح بالصور لموقع معيّن من «قواعد المواقع».",
+    "description": "What it may break"
   },
   "saver_fonts_name": {
     "message": "حجب خطوط الويب",
-    "description": "Saver name"
+    "description": "Saver"
   },
   "saver_fonts_saves": {
-    "message": "ملفات الخطوط التي يحمّلها الموقع في أول زيارة له.",
-    "description": "What the fonts saver saves"
+    "message": "تظهر النصوص بخطوط جهازك.",
+    "description": "One line"
   },
   "saver_fonts_breaks": {
-    "message": "قد تتحول الأيقونات إلى كلمات مثل «menu»، ويظهر النص بخطوط جهازك.",
-    "description": "What the fonts saver may break"
+    "message": "قد تظهر بعض الأيقونات ككلمات، مثل «menu».",
+    "description": "What it may break"
   },
   "saver_saveData_name": {
-    "message": "اطلب صفحات أخف (Save-Data)",
-    "description": "Saver name"
+    "message": "طلب صفحات أخف",
+    "description": "Saver"
   },
   "saver_saveData_saves": {
-    "message": "المواقع التي تدعمه ترسل صورًا وفيديو أصغر.",
-    "description": "What Save-Data saves"
+    "message": "المواقع التي تدعمه ترسل صورًا وفيديوهات أصغر.",
+    "description": "One line"
   },
   "saver_saveData_breaks": {
-    "message": "قليل من المواقع يدعمه، ويجعل متصفحك أسهل تمييزًا عن غيره قليلًا.",
-    "description": "Save-Data's drawback (fingerprinting)"
+    "message": "قلّة من المواقع تدعمه، ويجعل التعرّف على متصفحك أسهل قليلًا.",
+    "description": "What it may break"
   },
   "yt_choice_240": {
     "message": "240p",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_360": {
     "message": "360p",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_480": {
     "message": "480p",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_720": {
     "message": "720p (HD)",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_1080": {
     "message": "1080p (Full HD)",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_choice_0": {
     "message": "بلا حد",
-    "description": "YouTube quality choice"
+    "description": "Quality"
   },
   "yt_cost_240": {
-    "message": "≈ ٠٫٢ جيجا في الساعة",
-    "description": "What an hour of YouTube costs at this quality"
+    "message": "≈ ٠٫٢ غيغابايت في الساعة",
+    "description": "An hour's cost"
   },
   "yt_cost_360": {
-    "message": "≈ ٠٫٣–٠٫٤ جيجا في الساعة",
-    "description": "What an hour of YouTube costs at this quality"
+    "message": "≈ ٠٫٣–٠٫٤ غيغابايت في الساعة",
+    "description": "An hour's cost"
   },
   "yt_cost_480": {
-    "message": "≈ ٠٫٥–٠٫٧ جيجا في الساعة",
-    "description": "What an hour of YouTube costs at this quality"
+    "message": "≈ ٠٫٥–٠٫٧ غيغابايت في الساعة",
+    "description": "An hour's cost"
   },
   "yt_cost_720": {
-    "message": "≈ ١–١٫٥ جيجا في الساعة",
-    "description": "What an hour of YouTube costs at this quality"
+    "message": "≈ ١–١٫٥ غيغابايت في الساعة",
+    "description": "An hour's cost"
   },
   "yt_cost_1080": {
-    "message": "≈ ١٫٥–٣٫٣ جيجا في الساعة",
-    "description": "What an hour of YouTube costs at this quality"
+    "message": "≈ ١٫٥–٣٫٣ غيغابايت في الساعة",
+    "description": "An hour's cost"
   },
   "yt_cost_0": {
-    "message": "حتى ٣ جيجا في الساعة أو أكثر",
-    "description": "What an hour of YouTube costs with no limit"
+    "message": "حتى ٣ غيغابايت في الساعة أو أكثر",
+    "description": "An hour's cost"
   },
   "yt_title": {
     "message": "جودة يوتيوب",
@@ -157,38 +157,14 @@
   },
   "yt_your_choice": {
     "message": "اختيارك",
-    "description": "Marks the person's YouTube choice"
+    "description": "Badge"
   },
   "yt_applied_now": {
-    "message": "طُبّق الآن",
-    "description": "After lowering the limit: the playing video changes now"
+    "message": "طُبّقت الآن",
+    "description": "After a change"
   },
   "yt_from_next": {
     "message": "من الفيديو التالي",
-    "description": "After raising the limit: it applies from the next video"
-  },
-  "yt_levels_note": {
-    "message": "مستويات التوفير لا تغيّر جودة يوتيوب أبدًا.",
-    "description": "Note under the YouTube choices"
-  },
-  "level_everything_light": {
-    "message": "كل ما في الخفيف",
-    "description": "Max/Balanced card: includes the level below"
-  },
-  "level_everything_balanced": {
-    "message": "كل ما في المتوازن",
-    "description": "Max card: includes Balanced"
-  },
-  "level_light_breaks": {
-    "message": "نادرًا أي شيء؛ وأزرار «تسجيل الدخول بفيسبوك» في المواقع الأخرى",
-    "description": "What Light may break"
-  },
-  "level_balanced_breaks": {
-    "message": "بعض المشغلات تحتاج نقرة ثانية",
-    "description": "What Balanced may break"
-  },
-  "level_max_breaks": {
-    "message": "تبدو الصفحات خالية؛ أعد الصور موقعًا موقعًا",
-    "description": "What Max may break"
+    "description": "After a change"
   }
 }

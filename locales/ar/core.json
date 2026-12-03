@@ -1,18 +1,18 @@
 {
   "ext_name": {
-    "message": "سِب — موفّر البيانات",
+    "message": "رشفة — توفير البيانات",
     "description": "Add-on name"
   },
   "ext_short": {
-    "message": "سِب",
+    "message": "رشفة",
     "description": "Short add-on name"
   },
   "ext_description": {
-    "message": "اعرف كم يستهلك كل موقع من بياناتك، والتزم بباقتك الشهرية، ووفّر الهدر: التشغيل التلقائي والمتتبّعات وغيرها.",
+    "message": "اعرف كم يستهلك كل موقع من باقتك، والتزم بحدّك الشهري، وتخلّص من الهدر: التشغيل التلقائي والإعلانات الثقيلة وغيرها.",
     "description": "Add-on description in the add-ons manager"
   },
   "ext_action_title": {
-    "message": "سِب",
+    "message": "رشفة",
     "description": "Toolbar button tooltip before Sip has started"
   },
   "locale_code": {
@@ -28,15 +28,15 @@
     "description": "Kilobytes (1,000 bytes)"
   },
   "unit_MB": {
-    "message": "ميجا",
+    "message": "ميغابايت",
     "description": "Megabytes"
   },
   "unit_GB": {
-    "message": "جيجا",
+    "message": "غيغابايت",
     "description": "Gigabytes (1,000,000,000 bytes)"
   },
   "unit_TB": {
-    "message": "تيرا",
+    "message": "تيرابايت",
     "description": "Terabytes"
   },
   "fmt_size": {
@@ -104,27 +104,27 @@
     "description": "$1 days left in the period"
   },
   "sum_hero_left": {
-    "message": "متبقٍ $1 · $2",
+    "message": "المتبقي $1 · $2",
     "description": "Popup headline: $1 data left, $2 days left (e.g. 17 days)"
   },
   "sum_hero_over": {
-    "message": "تجاوزت بـ $1 · $2",
+    "message": "تجاوزت الباقة بمقدار $1 · $2",
     "description": "Popup headline when over budget: $1 over, $2 days left"
   },
   "sum_hero_used": {
-    "message": "استهلاك هذه الفترة: $1",
+    "message": "المُستهلَك في هذه الفترة: $1",
     "description": "Headline without a budget: $1 used"
   },
   "sum_left": {
-    "message": "متبقٍ $1 من $2",
+    "message": "المتبقي $1 من $2",
     "description": "$1 left of a $2 budget"
   },
   "sum_over_by": {
-    "message": "تجاوزت الباقة بـ $1",
+    "message": "تجاوزت الباقة بمقدار $1",
     "description": "$1 over the budget"
   },
   "sum_today_share": {
-    "message": "اليوم $1 من حصة $2",
+    "message": "اليوم $1 من أصل $2",
     "description": "$1 used today, $2 today's fair share of what's left"
   },
   "sum_today": {
@@ -132,7 +132,7 @@
     "description": "$1 used today (no budget)"
   },
   "sum_over_tomorrow": {
-    "message": "$1 فوق الحصة · غدًا ≈ $2",
+    "message": "$1 فوق حصة اليوم · غدًا ≈ $2",
     "description": "$1 over today's share; $2 tomorrow's share if today ends here"
   },
   "sum_over_today": {
@@ -144,15 +144,15 @@
     "description": "$1 the date the data renews, e.g. 1 Dec"
   },
   "sum_pace": {
-    "message": "بهذا المعدل ستنفد الباقة نحو $1 (قبل موعدها بـ $2)",
+    "message": "بهذا المعدل تنفد الباقة نحو $1 (قبل موعدها بـ$2)",
     "description": "$1 a date; $2 days early, e.g. 5 days"
   },
   "sum_pace_ok": {
-    "message": "في الحدود",
+    "message": "ضمن الحد",
     "description": "Pace pill: the projection stays within the budget"
   },
   "sum_pace_fast": {
-    "message": "أسرع من اللازم",
+    "message": "استهلاك سريع",
     "description": "Pace pill: at this pace the data runs out before renewal"
   },
   "sum_pace_over": {
@@ -212,7 +212,7 @@
     "description": "What Sip saved: $1 videos stopped from playing on their own"
   },
   "sum_saved_est": {
-    "message": "وُفّر ≈ $1",
+    "message": "وفّرت ≈ $1",
     "description": "An estimate of the data saved, $1"
   },
   "sum_join": {
@@ -232,11 +232,11 @@
     "description": "Notification title: $1 percent used"
   },
   "notif_level_body": {
-    "message": "متبقٍ $1 لمدة $2. أكثر ما استهلك: $3 ($4).",
+    "message": "تبقّى $1 لمدة $2. أكثر موقع استهلاكًا: $3 ($4).",
     "description": "$1 data left, $2 days left, $3 top site, $4 its use"
   },
   "notif_level_body_plain": {
-    "message": "متبقٍ $1 لمدة $2.",
+    "message": "تبقّى $1 لمدة $2.",
     "description": "$1 data left, $2 days left"
   },
   "notif_full_title": {
@@ -244,7 +244,7 @@
     "description": "$1 the budget, e.g. 50 GB"
   },
   "notif_full_body": {
-    "message": "قد يبطئ مزوّد الخدمة سرعتك أو يحاسبك على الزيادة حتى التجديد في $1. شغّل التوفير الأقصى في سِب.",
+    "message": "قد تُبطئ شركة الاتصالات سرعتك أو تحاسبك على الاستهلاك الزائد حتى تجديد الباقة في $1. فعّل أقصى توفير في رشفة.",
     "description": "$1 the renewal date"
   },
   "notif_pace_title": {
@@ -252,19 +252,19 @@
     "description": "Weekly pace warning title"
   },
   "notif_pace_body": {
-    "message": "بهذا المعدل تنفد نحو $1، قبل التجديد بـ $2. أكثر ما استهلك في هذه الفترة: $3.",
+    "message": "بهذا المعدل تنفد نحو $1، أي قبل التجديد بـ$2. أكثر موقع استهلاكًا في هذه الفترة: $3.",
     "description": "$1 run-out date, $2 days early, $3 top site"
   },
   "notif_pace_body_plain": {
-    "message": "بهذا المعدل تنفد نحو $1، قبل التجديد بـ $2.",
+    "message": "بهذا المعدل تنفد نحو $1، أي قبل التجديد بـ$2.",
     "description": "$1 run-out date, $2 days early"
   },
   "badge_title_budget": {
-    "message": "سِب: $1",
+    "message": "رشفة: $1",
     "description": "Toolbar tooltip: $1 the headline, e.g. 15.8 GB left · 17 days"
   },
   "badge_title_today": {
-    "message": "سِب: $1 اليوم",
+    "message": "رشفة: $1 اليوم",
     "description": "Toolbar tooltip without a budget: $1 used today"
   },
   "badge_paused": {

@@ -1,11 +1,11 @@
 {
   "popup_level_label": {
     "message": "省流级别",
-    "description": "The level control's name"
+    "description": "The saving level choices' name"
   },
   "popup_period_label": {
     "message": "本周期",
-    "description": "The headline card's name"
+    "description": "The data card's name"
   },
   "popup_meter_label": {
     "message": "本周期已用流量",
@@ -13,214 +13,186 @@
   },
   "popup_today": {
     "message": "今天",
-    "description": "Today's line, and the top-sites switch"
+    "description": "Top sites: today"
   },
   "popup_this_period": {
     "message": "本周期",
-    "description": "Top sites over the billing period"
+    "description": "Top sites: this period"
   },
-  "popup_tip_max": {
-    "message": "用“最大”级别让流量撑得更久。",
-    "description": "Tip when the pace is too fast"
+  "popup_word_left": {
+    "message": "剩余",
+    "description": "After the big figure: what's left of the plan"
   },
-  "popup_use_max": {
-    "message": "使用“最大”",
-    "description": "Button: switch to the Max level"
+  "popup_word_over": {
+    "message": "超出",
+    "description": "After the big figure: how far over the plan"
+  },
+  "popup_word_used": {
+    "message": "已用",
+    "description": "After the big figure, with no plan set: used this period"
+  },
+  "popup_sub_budget": {
+    "message": "共 $1 · $2",
+    "description": "Under the big figure. $1: the plan's size; $2: when it renews (popup_renews_in)"
+  },
+  "popup_renews_in__other": {
+    "message": "$1 天后重置",
+    "description": "When the plan renews. $1: days"
+  },
+  "popup_runs_out_on": {
+    "message": "按这个速度，将在 $1 用完。",
+    "description": "Shown only when on pace to run out early. $1: a date"
   },
   "popup_over_carrier": {
-    "message": "运营商可能会降速。",
-    "description": "Shown when the budget is used up"
+    "message": "在重置前，运营商可能会限速。",
+    "description": "Shown when the plan is used up"
   },
   "popup_renewed_today": {
     "message": "今天已重置",
-    "description": "Button: the plan renewed today"
+    "description": "Button: the plan renewed early, today"
   },
   "popup_confirm_again": {
     "message": "再点一次以确认",
     "description": "A button asking for a second click"
   },
   "popup_set_budget": {
-    "message": "设置每月流量",
-    "description": "Link when there is no budget"
+    "message": "填写套餐",
+    "description": "Link, when no plan is set"
   },
   "popup_hint_access": {
     "message": "Sip 暂时还看不到这个浏览器的流量。",
-    "description": "Shown without site access"
+    "description": "Shown when Sip can't see traffic"
   },
   "popup_grant": {
     "message": "允许",
-    "description": "Button: grant access to all sites"
+    "description": "Button: give Sip access"
   },
   "popup_hint_setup": {
-    "message": "告诉 Sip 你的套餐，它就能及时提醒你。",
-    "description": "Shown until first run is done"
+    "message": "告诉 Sip 你的套餐，它才能及时提醒你。",
+    "description": "Shown until first-run setup is done"
   },
   "popup_finish_setup": {
-    "message": "完成设置",
-    "description": "Button: open the first-run setup"
+    "message": "设置",
+    "description": "Button: open the setup"
   },
   "popup_site_label": {
     "message": "此网站",
     "description": "The site card's name"
   },
-  "popup_yt_title": {
-    "message": "视频画质 · 你的选择",
-    "description": "Heading of the YouTube switcher"
-  },
-  "popup_site_savers": {
-    "message": "此网站的省流",
-    "description": "Disclosure for a site's savers on YouTube"
-  },
-  "popup_saving_here": {
-    "message": "在此网站省流",
-    "description": "The saver chips' group name"
-  },
-  "popup_chip_trackers": {
-    "message": "跟踪器",
-    "description": "Saver chip"
-  },
-  "popup_chip_autoplay": {
-    "message": "自动播放",
-    "description": "Saver chip"
-  },
-  "popup_chip_images": {
-    "message": "图片",
-    "description": "Saver chip"
-  },
-  "popup_chip_fonts": {
-    "message": "字体",
-    "description": "Saver chip"
-  },
-  "popup_site_rule": {
-    "message": "此网站有自己的规则。",
-    "description": "Shown when a site rule applies"
-  },
-  "popup_reset_site": {
-    "message": "恢复默认",
-    "description": "Button: remove this site's rule"
-  },
-  "popup_reload": {
-    "message": "重新加载以生效",
-    "description": "Button: reload the tab after a change"
+  "popup_site_use": {
+    "message": "本周期 $1",
+    "description": "Under the site's name. $1: data"
   },
   "popup_private_tab": {
     "message": "隐私窗口：计入流量，但不记录网站名称。",
-    "description": "On a private tab"
+    "description": "Under the site's name, in a private window"
+  },
+  "popup_yt_quality": {
+    "message": "视频画质",
+    "description": "On YouTube: the quality row"
+  },
+  "popup_saving_here": {
+    "message": "在此网站省流",
+    "description": "The savers tiles' name"
+  },
+  "popup_veil_does": {
+    "message": "由 Veil 负责",
+    "description": "Under the ads tile in Astrelle, when Veil blocks ads"
+  },
+  "popup_site_rule": {
+    "message": "此网站有自己的规则。",
+    "description": "This site's savers differ from the usual"
+  },
+  "popup_reset_site": {
+    "message": "重置",
+    "description": "Button: back to the usual savers"
+  },
+  "popup_reload": {
+    "message": "重新加载以生效",
+    "description": "Button: reload the page"
   },
   "popup_top_sites": {
     "message": "用量最多的网站",
-    "description": "Heading"
+    "description": "Link and panel title"
   },
   "popup_no_sites": {
     "message": "还没有用量。",
-    "description": "Empty top-sites list"
+    "description": "Top sites, empty"
   },
   "popup_hint_private": {
     "message": "隐私窗口没有计入。",
-    "description": "Shown when Sip can't run in private windows"
+    "description": "Top sites: private windows"
   },
   "popup_hint_private_how": {
     "message": "如何计入",
-    "description": "Link to how to allow private windows"
+    "description": "Link"
   },
-  "popup_change": {
-    "message": "更改",
-    "description": "Link to the YouTube setting"
+  "popup_saving": {
+    "message": "节省",
+    "description": "Link to the saving level, followed by the level"
+  },
+  "popup_all_savers": {
+    "message": "自己选择节省项",
+    "description": "Link to the savers in settings"
+  },
+  "popup_back": {
+    "message": "返回",
+    "description": "Button: back to the popup's main view"
   },
   "popup_settings": {
     "message": "设置",
-    "description": "Button: open Sip's settings"
+    "description": "Button"
   },
-  "popup_used_period": {
-    "message": "本周期已用",
-    "description": "After the headline figure, without a budget"
-  },
-  "popup_left_of": {
-    "message": "剩余（共 $1）",
-    "description": "After the figure left; $1 the budget"
-  },
-  "popup_over_of": {
-    "message": "超出你的 $1",
-    "description": "After the figure over; $1 the budget"
-  },
-  "popup_used": {
-    "message": "已用 $1",
-    "description": "Under the bar; $1 used this period"
-  },
-  "popup_today_share": {
-    "message": "$1 / 额度 $2",
-    "description": "$1 used today, $2 today's share"
-  },
-  "popup_site_use": {
-    "message": "今天 $1 · 本周期 $2",
-    "description": "This site's use"
+  "popup_blocked__other": {
+    "message": "已拦截 $1",
+    "description": "Saved line. $1: requests"
   },
   "opt_title": {
     "message": "Sip 设置",
     "description": "Page title"
   },
-  "opt_subtitle": {
-    "message": "仅适用于这个浏览器。你的手机和其他应用也会用流量。",
-    "description": "Under the title"
-  },
-  "opt_saves_as_you_go": {
-    "message": "更改会自动保存",
-    "description": "Note in the header"
-  },
   "opt_sections": {
     "message": "栏目",
     "description": "The section list's name"
+  },
+  "opt_nav_plan": {
+    "message": "套餐",
+    "description": "Section list"
+  },
+  "opt_nav_saving": {
+    "message": "节省",
+    "description": "Section list"
+  },
+  "opt_nav_youtube": {
+    "message": "YouTube",
+    "description": "Section list"
+  },
+  "opt_nav_sites": {
+    "message": "网站",
+    "description": "Section list"
+  },
+  "opt_nav_alerts": {
+    "message": "提醒",
+    "description": "Section list"
+  },
+  "opt_nav_more": {
+    "message": "更多",
+    "description": "Section list"
   },
   "opt_plan": {
     "message": "你的套餐",
     "description": "Section"
   },
-  "opt_level": {
-    "message": "省流级别",
-    "description": "Section"
-  },
-  "opt_savers": {
-    "message": "省流功能",
-    "description": "Section"
-  },
-  "opt_sites": {
-    "message": "网站规则",
-    "description": "Section"
-  },
-  "opt_counting": {
-    "message": "计量",
-    "description": "Section"
-  },
-  "opt_notify": {
-    "message": "通知",
-    "description": "Section"
-  },
-  "opt_private": {
-    "message": "隐私窗口",
-    "description": "Section"
-  },
-  "opt_language": {
-    "message": "语言",
-    "description": "Section"
-  },
-  "opt_accuracy": {
-    "message": "这准确吗？",
-    "description": "Section"
-  },
-  "opt_data": {
-    "message": "你的数据",
-    "description": "Section"
-  },
   "opt_plan_lead": {
     "message": "$1 · $2",
-    "description": "$1 'Renews 1 Dec', $2 '18 days left'"
+    "description": "$1: when it renews; $2: days left"
   },
   "opt_budget": {
-    "message": "每月流量",
+    "message": "套餐大小",
     "description": "Field"
   },
   "opt_budget_hint": {
-    "message": "你的套餐大小，或你希望这个浏览器用掉的份额。留空表示不设上限。",
+    "message": "没有套餐就留空。",
     "description": "Field hint"
   },
   "opt_renews": {
@@ -229,39 +201,43 @@
   },
   "opt_period_monthly": {
     "message": "每月某一天",
-    "description": "Period kind"
+    "description": "Choice"
   },
   "opt_period_days": {
     "message": "每隔几天",
-    "description": "Period kind"
+    "description": "Choice"
   },
   "opt_day": {
     "message": "日期",
-    "description": "Day of the month"
+    "description": "Field"
   },
   "opt_every": {
     "message": "每",
-    "description": "Every N days"
+    "description": "Field"
   },
   "opt_days_unit": {
     "message": "天",
-    "description": "After the number of days"
+    "description": "After a number"
   },
   "opt_from": {
     "message": "起始",
-    "description": "Start date"
+    "description": "Field: a date"
+  },
+  "opt_correct": {
+    "message": "运营商显示的数字不同？去更正",
+    "description": "Opens the carrier fields"
   },
   "opt_used_so_far": {
-    "message": "本周期已用",
+    "message": "已用流量",
     "description": "Field"
   },
   "opt_used_so_far_hint": {
-    "message": "运营商显示你已用的流量，包括其他设备。之后的部分由 Sip 接着计算。",
+    "message": "运营商显示的用量，包括你的其他设备。",
     "description": "Field hint"
   },
   "opt_counted_elsewhere": {
     "message": "其他地方计入：$1",
-    "description": "$1 the correction, e.g. +2.00 GB"
+    "description": "$1: data"
   },
   "opt_clear": {
     "message": "清除",
@@ -272,67 +248,71 @@
     "description": "Button"
   },
   "opt_left_now": {
-    "message": "或者：运营商显示的剩余流量",
+    "message": "或剩余流量",
     "description": "Field"
   },
   "opt_left_now_hint": {
-    "message": "需要先在上面填写每月流量。",
+    "message": "需要先填写套餐大小。",
     "description": "Field hint"
   },
   "opt_renewed_early": {
     "message": "提前重置了？",
-    "description": "Field"
+    "description": "Row"
   },
   "opt_renewed_early_hint": {
-    "message": "从今天开始新的周期。历史记录会保留。",
-    "description": "Field hint"
+    "message": "从今天开始新的周期，记录会保留。",
+    "description": "Row hint"
   },
-  "opt_level_lead": {
-    "message": "一个选项决定 Sip 省得多狠。你仍可以在下面单独设置每项省流功能。",
+  "opt_saving": {
+    "message": "节省",
+    "description": "Section"
+  },
+  "opt_saving_lead": {
+    "message": "Sip 节省的力度。“均衡”适合大多数人。",
     "description": "Section lead"
-  },
-  "opt_paused": {
-    "message": "已暂停省流。",
-    "description": "Shown while paused"
-  },
-  "opt_resume": {
-    "message": "恢复省流",
-    "description": "Button"
   },
   "opt_custom_note": {
-    "message": "你的省流功能是自己搭配的，所以没有选中任何级别。",
-    "description": "Shown for a custom mix"
+    "message": "你自己设置了节省项。",
+    "description": "Shown when the savers match no level"
   },
-  "opt_locked_note": {
-    "message": "级别不会改变你的 YouTube 画质。它会按你的选择保持在 $1。",
-    "description": "$1 the chosen quality, e.g. 480p"
-  },
-  "opt_saves": {
-    "message": "节省",
-    "description": "Label before what a saver saves"
-  },
-  "opt_may_break": {
-    "message": "可能影响",
-    "description": "Label before what a saver may break"
-  },
-  "opt_astrelle_autoplay": {
-    "message": "在 Astrelle 中，浏览器自身的自动播放和预加载也会跟随这项设置。",
-    "description": "Shown in Astrelle"
+  "opt_savers": {
+    "message": "省流功能",
+    "description": "Heading inside Saving"
   },
   "opt_savers_lead": {
-    "message": "每项单独生效。更改适用于你之后打开或重新加载的网页。",
-    "description": "Section lead"
+    "message": "更改对你之后打开或重新加载的页面生效。",
+    "description": "Under the heading"
+  },
+  "opt_may_break": {
+    "message": "可能影响：",
+    "description": "Before what a saver may break"
+  },
+  "opt_more_info": {
+    "message": "“$1”可能影响什么",
+    "description": "The ⓘ button's name. $1: the saver"
+  },
+  "opt_veil_does": {
+    "message": "由 Veil 负责",
+    "description": "Beside the ads saver in Astrelle, when Veil blocks ads"
+  },
+  "opt_astrelle_autoplay": {
+    "message": "在 Astrelle 中，浏览器自身的自动播放也会遵循此设置。",
+    "description": "Under Stop autoplay, in Astrelle"
   },
   "opt_youtube_max": {
     "message": "YouTube 最高画质",
     "description": "Section"
   },
   "opt_youtube_lead": {
-    "message": "Sip 会让视频保持在这个画质或更低。只有你能更改它，省流级别永远不会。在 YouTube 上时，Sip 的弹出窗口里也有这个选项。",
+    "message": "只有你能更改。节省级别永远不会改动它。",
     "description": "Section lead"
   },
+  "opt_sites": {
+    "message": "网站规则",
+    "description": "Section"
+  },
   "opt_sites_lead": {
-    "message": "你更改过 Sip 行为的网站。可以在网站上通过 Sip 的弹出窗口设置，也可以在这里设置。",
+    "message": "你更改过 Sip 行为的网站。也可以在 Sip 窗口中设置。",
     "description": "Section lead"
   },
   "opt_no_rules": {
@@ -349,23 +329,23 @@
   },
   "opt_add_what": {
     "message": "在那里改变什么",
-    "description": "Select name"
+    "description": "Choice name"
   },
   "opt_add_all": {
     "message": "在那里关闭所有省流功能",
-    "description": "Preset"
+    "description": "Choice"
   },
   "opt_add_images": {
     "message": "显示它的图片",
-    "description": "Preset"
+    "description": "Choice"
   },
   "opt_add_autoplay": {
     "message": "允许它的视频自动播放",
-    "description": "Preset"
+    "description": "Choice"
   },
   "opt_add_block_images": {
     "message": "拦截它的图片",
-    "description": "Preset"
+    "description": "Choice"
   },
   "opt_add": {
     "message": "添加",
@@ -377,58 +357,62 @@
   },
   "opt_remove_site": {
     "message": "移除 $1 的规则",
-    "description": "$1 a site"
+    "description": "Button name. $1: a site"
   },
   "opt_rule_trackers_on": {
-    "message": "已拦截跟踪器",
-    "description": "Rule state"
+    "message": "已拦截广告",
+    "description": "A site rule's state"
   },
   "opt_rule_trackers_off": {
-    "message": "允许跟踪器",
-    "description": "Rule state"
+    "message": "允许广告",
+    "description": "A site rule's state"
   },
   "opt_rule_autoplay_on": {
     "message": "已阻止自动播放",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
   "opt_rule_autoplay_off": {
     "message": "允许自动播放",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
   "opt_rule_images_on": {
     "message": "已拦截图片",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
   "opt_rule_images_off": {
     "message": "显示图片",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
   "opt_rule_fonts_on": {
     "message": "已拦截字体",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
   "opt_rule_fonts_off": {
     "message": "显示字体",
-    "description": "Rule state"
+    "description": "A site rule's state"
   },
-  "opt_overhead": {
-    "message": "网络额外开销（估算）",
-    "description": "Field"
+  "opt_chip_trackers": {
+    "message": "广告",
+    "description": "A site rule's short name"
   },
-  "opt_overhead_hint": {
-    "message": "运营商还会计入加密和数据包头，这些浏览器看不到。Sip 只在计算套餐用量时加上这部分；各网站的数字保持实测值。",
-    "description": "Field hint"
+  "opt_chip_autoplay": {
+    "message": "自动播放",
+    "description": "A site rule's short name"
   },
-  "opt_units": {
-    "message": "单位",
-    "description": "Field"
+  "opt_chip_images": {
+    "message": "图片",
+    "description": "A site rule's short name"
   },
-  "opt_units_line": {
-    "message": "1 GB = 1,000,000,000 字节，和运营商的算法一样。",
-    "description": "Read-only units line"
+  "opt_chip_fonts": {
+    "message": "字体",
+    "description": "A site rule's short name"
+  },
+  "opt_notify": {
+    "message": "提醒",
+    "description": "Section"
   },
   "opt_notify_lead": {
-    "message": "点击通知即可打开 Sip。",
+    "message": "点击提醒即可打开 Sip。",
     "description": "Section lead"
   },
   "opt_notify_levels": {
@@ -440,100 +424,140 @@
     "description": "Switch"
   },
   "opt_notify_pace_hint": {
-    "message": "距重置超过 3 天时；每周最多一次。",
+    "message": "每周最多一次。",
     "description": "Switch hint"
   },
   "opt_notify_sample": {
     "message": "通知示例",
-    "description": "Above the sample"
+    "description": "Above a sample alert"
   },
-  "opt_private_on": {
-    "message": "已计入，作为一个总数，不记录网站名称。",
-    "description": "Private windows allowed"
+  "opt_more": {
+    "message": "更多",
+    "description": "Section"
   },
-  "opt_private_off": {
-    "message": "没有计入。要计入，请打开“扩展和主题”，选择 Sip，并允许它在隐私窗口中运行。",
-    "description": "Private windows not allowed"
+  "opt_counting": {
+    "message": "计量",
+    "description": "Heading"
   },
-  "opt_private_off_android": {
-    "message": "没有计入。要计入，请打开 Firefox 菜单，再打开“扩展”，选择 Sip，并允许它在隐私浏览中运行。",
-    "description": "Private tabs not allowed, on Firefox for Android"
+  "opt_overhead": {
+    "message": "网络开销",
+    "description": "Slider"
   },
-  "opt_lang_auto": {
-    "message": "自动",
-    "description": "Language: follow the browser"
+  "opt_overhead_hint": {
+    "message": "运营商还会计算浏览器看不到的加密和数据包头。Sip 只把它加到套餐总量里。",
+    "description": "Slider hint"
+  },
+  "opt_units": {
+    "message": "单位",
+    "description": "Row"
+  },
+  "opt_units_line": {
+    "message": "1 GB = 1,000,000,000 字节，和运营商的算法一样。",
+    "description": "Row"
+  },
+  "opt_accuracy": {
+    "message": "Sip 有多准？",
+    "description": "Opens the details"
   },
   "opt_accuracy_lead": {
-    "message": "Sip 根据 Firefox 自己的字节计数，统计这个浏览器收发的数据。有些数据从不经过它。",
-    "description": "Section lead"
+    "message": "Sip 统计这个浏览器发送和接收的数据。有些数据从不经过它。",
+    "description": "Details lead"
   },
   "opt_counted": {
     "message": "计入",
-    "description": "Heading"
+    "description": "List heading"
   },
   "opt_counted_pages": {
     "message": "网页、视频和下载",
-    "description": "Counted"
+    "description": "List"
   },
   "opt_counted_uploads": {
     "message": "上传和请求头",
-    "description": "Counted"
+    "description": "List"
   },
   "opt_counted_stopped": {
-    "message": "中途停止的传输",
-    "description": "Counted"
+    "message": "中途停止的下载",
+    "description": "List"
   },
   "opt_counted_private": {
     "message": "隐私窗口（如已允许）",
-    "description": "Counted"
+    "description": "List"
   },
   "opt_not_counted": {
     "message": "不计入",
-    "description": "Heading"
+    "description": "List heading"
   },
   "opt_nc_other": {
     "message": "其他应用和设备",
-    "description": "Not counted"
+    "description": "List"
   },
   "opt_nc_updates": {
     "message": "浏览器和扩展更新",
-    "description": "Not counted"
+    "description": "List"
   },
   "opt_nc_calls": {
     "message": "视频通话和实时连接",
-    "description": "Not counted"
+    "description": "List"
   },
   "opt_nc_overhead": {
     "message": "加密和数据包",
-    "description": "Not counted"
+    "description": "List"
   },
   "opt_reads_low": {
     "message": "Sip 计得偏少",
-    "description": "Which way the error goes"
+    "description": "Beside a list item"
   },
   "opt_overhead_covers": {
-    "message": "额外开销估算会补上",
-    "description": "Which way the error goes"
+    "message": "已由网络开销涵盖",
+    "description": "Beside a list item"
   },
   "opt_verdict": {
-    "message": "Sip 的数字往往偏低。运营商的计数才是准的：时常查看一下，并填到“你的套餐”里。",
-    "description": "Accuracy verdict"
+    "message": "Sip 往往统计偏低。请不时查看运营商的计数，并填入“你的套餐”。",
+    "description": "Under the lists"
+  },
+  "opt_private": {
+    "message": "隐私窗口",
+    "description": "Heading"
+  },
+  "opt_private_on": {
+    "message": "已计入，作为一个总数，不记录网站名称。",
+    "description": "Status"
+  },
+  "opt_private_off": {
+    "message": "没有计入。要计入，请打开“扩展和主题”，选择 Sip，并允许它在隐私窗口中运行。",
+    "description": "Status"
+  },
+  "opt_private_off_android": {
+    "message": "没有计入。要计入，请打开 Firefox 菜单，再打开“扩展”，选择 Sip，并允许它在隐私浏览中运行。",
+    "description": "Status"
+  },
+  "opt_language": {
+    "message": "语言",
+    "description": "Heading"
+  },
+  "opt_lang_auto": {
+    "message": "自动",
+    "description": "Choice"
+  },
+  "opt_data": {
+    "message": "你的数据",
+    "description": "Heading"
   },
   "opt_history": {
     "message": "用量记录",
-    "description": "Field"
+    "description": "Row"
   },
   "opt_history_hint": {
     "message": "按网站保存两个月的每日总量，只存在这台设备上。Sip 不会把任何东西发到任何地方。",
-    "description": "Field hint"
+    "description": "Row hint"
   },
   "opt_delete_history": {
     "message": "删除记录",
     "description": "Button"
   },
   "opt_footer": {
-    "message": "Sip 1.1 · 基于 MPL-2.0 的自由软件",
-    "description": "Footer"
+    "message": "Sip 1.2 · 采用 MPL-2.0 许可的自由软件",
+    "description": "Page footer"
   },
   "opt_source": {
     "message": "源代码",
@@ -541,58 +565,82 @@
   },
   "first_title": {
     "message": "欢迎使用 Sip",
-    "description": "First-run heading"
+    "description": "Heading"
   },
-  "first_lead": {
-    "message": "Sip 会统计这个浏览器用掉的流量，并尽量帮你节省。回答几个问题就好。",
-    "description": "First-run lead"
+  "first_step": {
+    "message": "第 $1 步，共 $2 步",
+    "description": "$1: this step; $2: how many"
   },
-  "first_budget_hint": {
-    "message": "你的套餐大小，或这个浏览器可以用的份额。留空表示不设上限。",
-    "description": "Field hint"
+  "first_q_plan": {
+    "message": "你的月套餐有多大？",
+    "description": "Question"
+  },
+  "first_q_plan_lead": {
+    "message": "Sip 会在用完之前提醒你。",
+    "description": "Under the question"
+  },
+  "first_other": {
+    "message": "其他…",
+    "description": "Choice: type a size"
+  },
+  "first_no_plan": {
+    "message": "没有套餐",
+    "description": "Choice"
+  },
+  "first_no_plan_hint": {
+    "message": "没有套餐？Sip 只负责统计和节省。",
+    "description": "Under the choices"
+  },
+  "first_q_renews": {
+    "message": "什么时候重置？",
+    "description": "Question"
   },
   "first_renews": {
-    "message": "每月重置日",
+    "message": "每月几号",
     "description": "Field"
   },
-  "first_renews_hint": {
-    "message": "每个月流量重新开始的那一天。",
-    "description": "Field hint"
-  },
   "first_used": {
-    "message": "本周期已用（可选）",
+    "message": "已用流量（可选）",
     "description": "Field"
   },
   "first_used_hint": {
-    "message": "运营商显示你已用的流量，让计算从正确的数字开始。",
+    "message": "运营商显示的用量，让 Sip 从正确的数字开始。",
     "description": "Field hint"
+  },
+  "first_q_level": {
+    "message": "Sip 要节省到什么程度？",
+    "description": "Question"
+  },
+  "first_q_level_lead": {
+    "message": "随时可以更改。",
+    "description": "Under the question"
   },
   "first_button": {
     "message": "Sip 的按钮在工具栏上：点一下就能看到还剩多少。",
-    "description": "Note"
+    "description": "Tip"
   },
   "first_button_android": {
     "message": "Sip 在 Firefox 菜单的“扩展”里：点一下就能看到还剩多少。",
-    "description": "Note, on Firefox for Android"
+    "description": "Tip"
   },
   "first_only_browser": {
     "message": "Sip 只能看到这个浏览器。你的手机和其他应用也会用流量。",
-    "description": "Note"
+    "description": "Tip"
+  },
+  "first_next": {
+    "message": "下一步",
+    "description": "Button"
+  },
+  "first_back": {
+    "message": "返回",
+    "description": "Button"
+  },
+  "first_skip": {
+    "message": "跳过",
+    "description": "Button"
   },
   "first_done": {
     "message": "完成",
     "description": "Button"
-  },
-  "popup_runs_out": {
-    "message": "约 $1 用完，提前 $2",
-    "description": "Under the bar when the pace is too fast: $1 a date, $2 days"
-  },
-  "popup_projection": {
-    "message": "到 $2 约 $1",
-    "description": "Under the bar: $1 projected use by $2 the renewal date"
-  },
-  "popup_blocked__other": {
-    "message": "已拦截 $1",
-    "description": "What Sip saved: $1 requests blocked"
   }
 }
